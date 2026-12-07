@@ -1,2 +1,8 @@
 xyz_downloads/
 archive/
+
+# secrets — never commit
+.env
+.env.*
+*.pem
+credentials*.json
