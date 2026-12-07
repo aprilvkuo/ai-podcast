@@ -78,7 +78,107 @@ header p { color:#666; font-size:14px; line-height:1.6; }
     </div>
   </header>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep148-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" data-index="0">
+      <div class="thumb" style="background:linear-gradient(135deg,hsl(210,80%,72%),hsl(210,70%,60%))">特</div>
+      <div class="info">
+        <h3 class="ep-title">AI 与 RSI 每周论文速听（2026 年 12 月第 1 期）：评测轨迹审计、具身动作流形与后训练闭环</h3>
+        <span class="source">每日观察 · 蛋播每周论文速听 第 1 期</span>
+        <p class="desc">基于 brief.egguo.com 本周 8 篇高分论文的中文口播速听：Claw-Eval、AgentLeak、Mobile-Agent-v3.5、LingBot-Map、ABot-M0、Harness VLA、OPD 奖励外推与 FrontierCS 2，三主题串讲加实操避坑总结。</p>
+        <div class="meta"><span class="ep-date">2026-12-07</span><span class="meta-dot">·</span><span class="dur">20:24</span></div>
+      </div>
+      <div class="actions">
+        <button class="play-btn" onclick="playEp(this, 'https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3')">▶</button>
+      </div>
+      <button class="expand-btn" onclick="toggleNote(this)">📖 笔记</button>
+      <div class="note-content" style="display:none">
+        <div class="note-inner">
+<h3>开场白</h3>
+<p>大家好，欢迎收听《每日观察 · AI 与 RSI 每周论文速听》。</p>
+<p>这一周这批高分论文，如果只看标题，会觉得它们分散在三维重建、GUI Agent、VLA、评测基准、后训练和科研自动化几条线上。但把它们放在一起看，主线其实很清楚：第一，Agent 评测正在从“看最终答案对不对”，转向“审计完整轨迹证据”；第二，具身智能不再迷信一个端到端大模型吃掉所有环节，而是开始强调动作原语、动作流形和几何状态管理；第三，后训练与自动化科研正在走向闭环，重点不只是模型会不会答题，而是能不能在真实环境里改动系统、接受反馈、并被可靠评估。</p>
+<p>这一期我们会按三个主题串讲八篇高分论文，重点展开 LingBot-Map、FrontierCS 2、ABot-M0 以及后训练的奖励外推 OPD，再把其余几篇穿插对比。</p>
+<p>好，我们开始。</p>
+<h3>精讲板块</h3>
+<p>第一部分，先聊三维与具身智能。这里我想把三篇放在一起看：LingBot-Map、ABot-M0，还有 Harness VLA。它们共同指向一个判断：机器人和空间智能的核心，不只是“视觉识别得更准”，而是能不能把状态稳住，把动作约束到可执行的空间里。</p>
+<p>先看 LingBot-Map，这也是本期分数最高的一篇，82 分，条目标注为 ECCV 2026。</p>
+<p>它处理的痛点非常工程化：流式三维重建。也就是说，模型在第 t 帧做推理时，只能看到当前帧和过去帧，不能偷看未来帧。这个设定和离线 SfM、VGGT 那类重建不一样。离线方法可以等所有图像都到齐以后再全局优化，而在线系统必须一边跑，一边保持 camera pose、depth 或者 point cloud 的几何精度。</p>
+<p>难点就在这里。帧数一长，坐标系统容易漂；历史信息全都缓存，计算和存储都扛不住；如果把历史压成一个单一状态，又可能丢掉长程结构。换句话说，这不是一个单纯“模型容量够不够”的问题，而是一个状态管理问题。</p>
+<p>这篇的核心巧思，是把类似 SLAM 的状态分层写进 Transformer。材料里提到，作者提出 GCA，也就是 Geometric Context Attention，用三类上下文替代“全量缓存历史”和“单一压缩状态”：anchor context、pose-reference window，还有 trajectory memory。</p>
+<p>用工程语言讲，anchor context 可以理解成一组相对稳定的锚点，帮你把全局坐标框架拉住；pose-reference window 更像短期参考窗口，负责当前附近几帧的局部几何一致性；trajectory memory 则是更长程的轨迹记忆，用来减少长时间运行时的漂移。它再配合 Context Parallelism 和 Relative Loss，意图很明确：让模型在在线推理时，既有局部精度，又有长期一致性，还要尽量控制每帧计算量。</p>
+<p>这篇值得我们借鉴的地方，是它把“历史”拆成了不同时间尺度。做在线系统时，不一定非要在“全都要”和“全丢掉”之间二选一。你可以有锚点、有滑动窗口、有长期摘要，让不同模块承担不同稳定性任务。这个思路对具身导航、在线建图、长视频几何理解都很自然。</p>
+<p>但边界也要说清楚。材料给出的性能是作者自报：在 518×378 输入上大约 20 FPS，并且可以跑超过 10,000 帧。可信度信号里，证据等级标成 A，也有官方实现和多源趋势收录；但同时，T2_peer_review 是 0，risk_flags 里标了 preprint only，而且 OpenReview、PwC、alphaXiv 正文未提供。所以这里的实验结论，目前更适合按“作者自报、待核”来看，而不是当成已经被独立复现的结论。</p>
+<p>接着看 ABot-M0，71 分。它关注的是具身领域那句老话：“one brain, many forms”，也就是一个通用具身大脑适配多种机器人本体。</p>
+<p>它的痛点可以拆成三层。第一，具身数据还是不够多，而且采集昂贵。第二，不同数据源之间非常不一致，动作表示、坐标系、控制频率、指令质量都可能不同。第三，很多 VLA 是从 VLM 出发的，视觉表征偏语义识别，但机器人真正要做的是三维结构理解、物理动力学和底层控制精度。</p>
+<p>这篇的巧思不是某一个模块，而是一条从数据到训练目标的系统链路。材料里说，作者整合六个开源数据集，构建 UniACT-dataset：超过 600 万条轨迹、9500 多小时、20 多个本体。作者称它是非私有领域当前最大的集合。然后做清洗、标准化、采样平衡和动作空间对齐，把异构数据变成统一训练基础。</p>
+<p>更有意思的是它提出 Action Manifold Hypothesis。简单说，有效机器人动作不是随便散落在高维动作空间里，而是位于由物理规律、任务约束和环境约束塑造的低维光滑流形上。于是它的 Action Manifold Learning，用 DiT backbone 直接预测干净、连续的动作序列，把学习目标从传统的 epsilon-prediction 或 v-prediction，转成更接近“投影到可行动作流形”的形式。</p>
+<p>这对工程团队有什么启发？我觉得有两点。第一，跨本体训练的第一步往往不是换更大的模型，而是先把数据口径和动作空间统一。数据治理在具身智能里不是脏活，它就是核心能力。第二，如果动作天然受物理和任务约束，那么让模型直接输出连续、干净、结构化的动作序列，可能比让它从噪声里一步步去噪更贴近控制需求。</p>
+<p>当然，ABot-M0 也主要是作者自报实验和开源、引用信号，完整实验仍待核验。尤其是这么大规模的数据治理，真实贡献到底来自数据统一、动作流形目标，还是双流几何感知，需要后续更细的消融来拆开。</p>
+<p>同一主题下，Harness VLA 是一篇 68 分的论文，它像一个很重要的对照。</p>
+<p>它指出，端到端 VLA 在局部视觉运动控制上很强，比如抓取不规则物体、紧容差放置、操作关节件这类接触密集任务。但一旦遇到语义重定向、目标重新绑定、空间布局变化，或者局部接触失稳，它就容易退化。另一边，LLM coding agent 擅长语言 grounding、组合推理和工具调用，但纯解析原语在复杂接触场景里又不够稳。</p>
+<p>Harness VLA 的做法很聪明：它不是继续扩大技能库，而是保持一个小的、固定的 primitive library，让 planner 学会这些原语的适用边界。冻结的 VLA 被暴露成一个叫 vla_act 的短时、可重试接触专家；而目标 grounding、非接触搬运、姿态调整、移动基座 staging、失败后重新摆位和 release 这些结构化环节，交给带记忆的 agentic planner。</p>
+<p>这里特别值得学的是“可重试接触原语”这个概念。工程上，我们未必需要让大模型每次都端到端完成长程任务。更稳的做法，是把最容易失败的接触段封装成短时专家动作，允许重试、记录和恢复；把长程结构、失败模型和执行轨迹交给上层 planner。这其实是一种很务实的分层架构。</p>
+<p>局限同样很明显：材料提示完整实验待核验。它给出的架构直觉很有价值，但还不能把性能边界当成定论。</p>
+<p>第二部分，我们转到 Agent 评测和架构。这里三篇论文分别是 Claw-Eval、AgentLeak 和 Mobile-Agent-v3.5。它们共同说明一件事：当 Agent 真的开始调用工具、跨应用操作、多智能体协作时，只看最终输出已经不够了。</p>
+<p>Claw-Eval，69 分，核心是把 Agent 评测从“结果评测”推进到“轨迹审计”。</p>
+<p>它指出的第一个痛点是 trajectory-opaque grading。也就是很多基准只看最终输出，不系统审计执行过程。这样很难区分真实执行、伪造中间步骤，以及靠 shortcut 完成任务的行为，也给 reward hacking 留下空间。</p>
+<p>第二个痛点是安全和鲁棒性定义太窄。安全经常是独立题库，而不是嵌入普通工作流；面对 timeout、rate limit 这类扰动时的鲁棒性，也少被纳入端到端任务。</p>
+<p>第三个痛点是任务覆盖太窄。很多 benchmark 只覆盖文本工具调用、shell 执行，或者 GUI navigation 中的一种，但真实部署往往是跨模态、多轮、跨服务的。</p>
+<p>Claw-Eval 的核心巧思，是用同一套声明式任务定义，把轨迹审计、细粒度 rubric、错误注入、Pass@k 和 Pass^k、environment snapshots 组织起来。材料里提到，作者报告它包含 300 个任务、2159 个 rubric，并通过三次运行指标，暴露出轨迹盲评漏掉的安全与鲁棒性问题。</p>
+<p>工程上最值得带走的是：以后做 Agent 评测，不要只存 final answer。你要存工具调用链、环境快照、中间状态、错误注入后的表现，还要把安全要求嵌进普通任务里。否则你测到的可能只是“模型会不会交一份看起来像样的答案”，而不是“系统在扰动下能不能可靠达成目标”。</p>
+<p>当然，材料也明确说，这只是基于公开摘要和局部页面解读，完整实验还需要完整论文和独立复现确认。</p>
+<p>AgentLeak，69 分，把类似的轨迹审计思路带到了多智能体隐私。</p>
+<p>现在很多隐私评测看的是用户可见输出，或者测试模型对隐私规范的知识与态度。但多智能体系统里，敏感信息未必出现在最终回答中，它可能出现在 inter-agent messages、shared memory，或者其他内部通道里。</p>
+<p>这篇最反直觉的点是：作者自报发现“最终输出更少泄露，系统整体却更暴露”。换句话说，如果只看用户看到的回答，你可能以为系统是安全的；但内部协作链路里，信息可能已经传得到处都是。</p>
+<p>它的方法关键词包括 Seven-Channel Instrumentation、coordinator-worker topology、canary matching、structured field extraction 和 LLM-as-Judge。材料也把它和“leaky thoughts”这条脉络连起来：单个模型的推理链可能在最终回答安全时泄露敏感信息，而 AgentLeak 想把这个审计对象，从单模型内部思考推进到多智能体内部协调。</p>
+<p>对我们的启发很直接：多 Agent 系统必须把内部消息和共享内存当成一等审计对象。可以放 canary，可以做结构化字段抽取，也要把 LLM-as-Judge 用在内部通道风险判断上。隐私审计的对象，不该只是回答，而应该是执行轨迹上的数据流。</p>
+<p>它同样有证据边界。外部交叉证据能确认论文、代码和引用信号存在，但不能替代完整实验和独立复现。</p>
+<p>Mobile-Agent-v3.5，70 分，更偏架构和工程闭环。</p>
+<p>它要解决的问题是：GUI Agent 从单平台自动化走向 desktop、mobile、browser 甚至 in-vehicle system 时，系统复杂度会爆掉。真实轨迹数据采集成本高，需要复杂 agentic workflow、人工标注和异常场景处理；模型还要支持 edge–cloud collaboration、多设备协同和实时交互。更进一步，实用 Agent 不能只会 click、type、scroll，还要支持 Tool 或 MCP invocation、短期和长期 memory、multi-agent adaptation，以及 human–agent interaction。</p>
+<p>材料里说，它提出 GUI-Owl-1.5，基于 Qwen3-VL，提供 instruct 和 thinking 两类变体，覆盖 2B、4B、8B、32B、235B-A22B 等规模。小模型面向边缘部署、低延迟和隐私敏感场景；大模型面向复杂规划、反思和云端多 agent 协作。</p>
+<p>我觉得这篇的价值不是某个单点算法，而是系统性工程闭环：Data Flywheel、DAG Synthesis、CoT Synthesis、World Modeling 和 MRPO。也就是说，它试图把数据生成、任务合成、推理链合成、世界建模和训练优化串成一条流水线。这对做 GUI Agent 的团队很关键，因为真正的瓶颈往往不是模型不会点按钮，而是数据从哪来、异常怎么补、跨平台怎么泛化、边缘和云端怎么分工。</p>
+<p>边界也写了：给定材料没有公开审稿记录和完整实验表，所以这篇文章更适合看成架构线索，而不是已经完全验证的配方。</p>
+<p>第三部分，是自动化科研与后训练闭环。这里重点讲 FrontierCS 2，并顺带把 OPD 奖励外推这条后训练线接上。</p>
+<p>FrontierCS 2，71 分，是我觉得这批里最值得 Agent 评测团队认真看的一篇。</p>
+<p>它瞄准的场景非常具体：一个研究生或研究员接手一篇论文的代码库，替换关键组件，重跑论文工作负载，再判断有没有超过原始结果。这类事情在真实科研和工程迭代里很常见，但传统 benchmark 很难模拟。很多基准只给 problem statement，只收一个最终程序，或者只用 unit test、leaderboard、rubric、re-implementation 来评判。这些方式都离“在真实代码库里改进已有研究系统”有点远。</p>
+<p>FrontierCS 2 的设计是：从已发表论文仓库中删除关键贡献代码，让 Agent 在真实 repo 中把它“写回并超越”。它不只收最终答案，而是允许任意时刻 patch 提交；不是没有硬基线，而是把作者释放的代码作为门槛；还加入开发集反馈、隐藏工作负载、沙箱隔离和成本约束评测。</p>
+<p>和 FrontierCS 1 相比，材料里说，它的增量集中在评测机制：从“问题陈述加单一程序”，变成“真实 repo 加任意时刻 patch”；从“无已知最优”，变成“作者代码作为硬基线”；从无过程反馈，变成开发集打分；覆盖范围也从 algorithms 加六个研究领域，扩展到 13 个 CS domains，并新增 pass rate、mean score 和 FCI 等指标。</p>
+<p>材料显示，最高通过率是 28/48。这里要注意，这个数字来自 BAIR 页面和交叉元数据层面，不等于独立复现。但即便按作者自报口径看，它也说明这类任务远不是“给 Agent 一个仓库就能轻松改好”的玩具题。这个 benchmark 真正有价值的地方，是它把科研 R&amp;D 中很关键的能力拆出来了：读代码、定位关键贡献、做补丁、用反馈迭代、在隐藏工作负载上验证，同时还要受成本和沙箱约束。</p>
+<p>工程上的借鉴非常明确。如果你要评估一个“科研 Agent”或“代码 Agent”，不要只让它做算法题。更接近真实价值的方式，是给它真实 repo、明确基线、可提交的过程补丁、隔离环境、隐藏评测，以及成本上限。这样你测出来的才是工程闭环能力，而不是单次答题能力。</p>
+<p>再聊后训练这条线。材料里给出的代表是“奖励外推让 OPD 越过教师边界”，68 分。</p>
+<p>它想解决的问题是：传统 off-policy distillation 依赖 teacher 生成的轨迹，再做 KL 对齐或 SFT，但 student 在测试时面对的是自己生成的状态分布，这里存在分布错配。on-policy distillation，也就是 OPD，让 student 自己生成轨迹，再在这些轨迹上对齐 teacher logits，因此同时具备 on-policy 和 dense credit assignment 的优势。</p>
+<p>但作者认为，OPD 虽然经验上有效，机制理解还不够。于是这篇把 OPD 统一到 dense RL 视角下，推导标准 OPD 可以看成一种特殊的 KL-constrained RL：奖励函数和 KL 正则化始终等权，reference model 可以任意选择。在这个视角下，论文提出奖励外推版本，材料里称为 ExOPD，让 reward scaling factor 大于 1。</p>
+<p>作者自报的关键结论是：ExOPD 能优于标准 OPD，并在多教师合并场景中，让学生超过领域教师。这个方向很有意思，因为它不是说“学生模仿老师越像越好”，而是说，当你把蒸馏放进奖励和约束的框架里，就可以重新调节奖励项和 KL 正则项的相对权重，让学生有机会越过单一教师的边界。</p>
+<p>但这里一定要克制。材料没有给出完整数值表、消融细节和算力预算，所以“超过教师”这个结论目前要按作者自报来看。真正落地时，你需要自己验证 reward scaling、KL 强度和 reference model 选择是不是稳定，不能只照搬一句“放大奖励就能超过老师”。</p>
+<p>这里再补一次材料边界：说明里提到的 73 分零和自博弈论文，没有出现在这次给出的八条素材中。所以本期不会讲它的具体方法、结果或作者信息。就这批材料而言，后训练闭环能讲清楚的是：从 teacher imitation 走向 reward-constrained optimization，从固定基线走向可外推目标。</p>
+<h3>本周工程落地与避坑总结</h3>
+<p>最后，给大家三条可以直接带走的实操启发。</p>
+<p>第一条，Agent 评测一定要从 final output 升级到轨迹证据。至少保存四类东西：工具调用链、环境快照、内部消息和共享内存、任务过程中的状态变化。Claw-Eval 提醒我们，只看结果会漏掉 shortcut 和 reward hacking；AgentLeak 提醒我们，最终回答安全不代表系统内部安全；FrontierCS 2 则提醒我们，真实科研 Agent 的价值藏在 patch 过程和隐藏工作负载里。</p>
+<p>第二条，具身系统要把“状态”和“动作”分层设计。状态层不要把所有历史一股脑塞给模型，可以像 LingBot-Map 那样分成锚点、短期窗口和长期轨迹记忆。动作层不要放任模型输出任意高维动作，可以像 ABot-M0 那样做动作空间对齐和流动形约束；接触密集、容易失败的局部环节，可以像 Harness VLA 那样封装成可重试原语，让上层 planner 负责恢复和重排。</p>
+<p>第三条，后训练和自动化科研要按闭环标准审计。不要只问“模型分数涨没涨”，还要问：训练分布是不是 student 自己的分布？奖励项和正则项的权重有没有讲清楚？基线是不是足够硬？反馈是不是来自真实环境或隐藏工作负载？评测有没有成本约束和沙箱隔离？如果没有这些，很多看起来漂亮的结论，可能只是 setup 里的假象。</p>
+<h3>结束语</h3>
+<p>好，这一期就到这里。</p>
+<p>如果用一句话收束本周观察：Agent 正在被要求拿出过程证据，具身模型正在被要求把动作放进可执行约束里，后训练和科研自动化正在从单次答题走向可验证闭环。</p>
+<p>更多完整论文笔记，以及 brief.egguo.com 上的 100 分评分卡，大家可以到网站查看。我们下期继续。</p>
+<h3>本期参考论文清单</h3>
+<p>[82分 · ECCV 2026] LingBot-Map：把 SLAM 式状态管理写进 Transformer 的流式 3D 重建</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2604-14141.html">https://brief.egguo.com/articles/rsi-2604-14141.html</a></p>
+<p>[69分] Claw-Eval：用轨迹证据重构Agent评测可信度</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2604-06132.html">https://brief.egguo.com/articles/rsi-2604-06132.html</a></p>
+<p>[70分] Mobile-Agent-v3.5：多平台GUI Agent基座</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-16855.html">https://brief.egguo.com/articles/rsi-2602-16855.html</a></p>
+<p>[68分] Harness VLA：冻结策略变可重试接触原语</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2607-08448.html">https://brief.egguo.com/articles/rsi-2607-08448.html</a></p>
+<p>[68分] 奖励外推让 OPD 越过教师边界</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-12125.html">https://brief.egguo.com/articles/rsi-2602-12125.html</a></p>
+<p>[69分] AgentLeak：多智能体隐私泄露藏在内部通道</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-11510.html">https://brief.egguo.com/articles/rsi-2602-11510.html</a></p>
+<p>[71分] ABot-M0：把动作预测改写为流形投影</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-11236.html">https://brief.egguo.com/articles/rsi-2602-11236.html</a></p>
+<p>[71分] FrontierCS 2：让 Agent 重写论文贡献并超越作者代码</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2610-29932.html">https://brief.egguo.com/articles/rsi-2610-29932.html</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep148-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(210,80%,72%),hsl(210,70%,60%))">#148</div>
       <div class="info">
         <h3 class="ep-title">对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”</h3>
@@ -215,7 +315,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep149-neolabs-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep149-neolabs-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(280,80%,72%),hsl(280,70%,60%))">#149</div>
       <div class="info">
         <h3 class="ep-title">亲历中美neo labs资本狂潮，和清华刘子鸣聊：AI for AI、机制可解释性和Max Tegmark</h3>
@@ -338,7 +438,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep150-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep150-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(160,80%,72%),hsl(160,70%,60%))">#150</div>
       <div class="info">
         <h3 class="ep-title">对英伟达研究副总裁刘洺堉的4小时访谈：功夫、Cosmos 3、开源世界模型、黄仁勋、你不需要击败所有对手</h3>
@@ -418,7 +518,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep151-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep151-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(40,80%,72%),hsl(40,70%,60%))">#151</div>
       <div class="info">
         <h3 class="ep-title">17岁被2026年ICML收录论文的小少年：我bet开心！开心！开心！</h3>
@@ -530,7 +630,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep152-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep152-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(320,80%,72%),hsl(320,70%,60%))">#152</div>
       <div class="info">
         <h3 class="ep-title">领读Kimi K3技术报告：从架构创新聊起，注意力美学、多教师蒸馏和开源MoE</h3>
@@ -1062,7 +1162,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep153-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep153-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(90,80%,72%),hsl(90,70%,60%))">#153</div>
       <div class="info">
         <h3 class="ep-title">和曾鸣聊产业史观：残酷的真相、会消亡的公司、优秀≠卓越、“OAI、Anth大概率不是原生时代大赢家”</h3>
@@ -1249,7 +1349,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep154-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep154-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(200,80%,72%),hsl(200,70%,60%))">#154</div>
       <div class="info">
         <h3 class="ep-title">对Dyna创始人Lindon的3小时访谈：机器人世界的迷雾、分歧与抉择，修心、《沉思录》与王阳明</h3>
@@ -1464,7 +1564,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep155-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep155-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(18,80%,72%),hsl(18,70%,60%))">#155</div>
       <div class="info">
         <h3 class="ep-title">和科沃斯钱程聊，父与子、企二代接班的样本与肌理、机器人，和我内心的追寻</h3>
@@ -1637,7 +1737,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep156-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep156-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(260,80%,72%),hsl(260,70%,60%))">#156</div>
       <div class="info">
         <h3 class="ep-title">对影之刃零梁其伟6小时访谈：3A游戏、15年创业路上斩妖除魔、命运——"世界没有敌人，只有你和另一个自己"</h3>
@@ -1796,7 +1896,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep157-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep157-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(140,80%,72%),hsl(140,70%,60%))">#157</div>
       <div class="info">
         <h3 class="ep-title">复盘Personal Agent集体诞生背后：和蔡伟聊AI产品史、需求真伪、入口与未来想象</h3>
@@ -2040,7 +2140,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep158-dual-20261207.mp3" data-index="0">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep158-dual-20261207.mp3" data-index="1">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(30,80%,72%),hsl(30,70%,60%))">#158</div>
       <div class="info">
         <h3 class="ep-title">【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图</h3>
@@ -2208,7 +2308,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep159-dual-20261207.mp3" data-index="11">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep159-dual-20261207.mp3" data-index="12">
       <div class="thumb" style="background:linear-gradient(135deg,hsl(18,85%,72%),hsl(18,75%,60%))">#159</div>
       <div class="info">
         <h3 class="ep-title">最后一届"纯人类"菲尔兹奖得主？——对数学家邓煜的3小时访谈解读</h3>
@@ -2337,7 +2437,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
         </div>
       </div>
     </div>
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep149-dual-20260729.mp3" data-index="12">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep149-dual-20260729.mp3" data-index="13">
       <div class="thumb" style="background:linear-gradient(0deg, hsl(18, 72%, 86%), hsl(58, 78%, 66%))">#20</div>
       <div class="info">
         <h3 class="ep-title">22580：从 GPT-2 到 Kimi K3 的架构演进</h3>
@@ -2463,7 +2563,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep19-liang-wenfeng-meeting-dual-20260726.mp3" data-index="13">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep19-liang-wenfeng-meeting-dual-20260726.mp3" data-index="14">
       <div class="thumb" style="background:linear-gradient(29deg, hsl(210, 72%, 89%), hsl(250, 78%, 70%))">#19</div>
       <div class="info">
         <h3 class="ep-title">梁文锋4小时投资人会议——克制、开源与AGI路线图</h3>
@@ -2760,7 +2860,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep02-embodied-ai-dual-20260725.mp3" data-index="14">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep02-embodied-ai-dual-20260725.mp3" data-index="15">
       <div class="thumb" style="background:linear-gradient(58deg, hsl(160, 72%, 92%), hsl(200, 78%, 74%))">#18</div>
       <div class="info">
         <h3 class="ep-title">具身智能：给机器人装一个注意力机制——蚂蚁灵波沈宇军访谈解读</h3>
@@ -3143,7 +3243,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep03-pi-interview-dual-20260725.mp3" data-index="15">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep03-pi-interview-dual-20260725.mp3" data-index="16">
       <div class="thumb" style="background:linear-gradient(87deg, hsl(280, 72%, 95%), hsl(320, 78%, 78%))">#17</div>
       <div class="info">
         <h3 class="ep-title">Pi 柯丽一鸣 4 小时访谈解读：机器人的江湖、族谱与主角</h3>
@@ -3528,7 +3628,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep17-dual-20260725.mp3" data-index="16">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep17-dual-20260725.mp3" data-index="17">
       <div class="thumb" style="background:linear-gradient(116deg, hsl(40, 72%, 86%), hsl(80, 78%, 82%))">#16</div>
       <div class="info">
         <h3 class="ep-title">SpaceX前高管洪力德——马斯克用人观</h3>
@@ -3876,7 +3976,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep145-dual-20260728.mp3" data-index="17">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep145-dual-20260728.mp3" data-index="18">
       <div class="thumb" style="background:linear-gradient(145deg, hsl(320, 72%, 89%), hsl(0, 78%, 66%))">#145</div>
       <div class="info">
         <h3 class="ep-title">145. 口述SpaceX开发史：和前高管洪力德聊，马斯克用人观、最大IPO、太空与AI、人类文明扩张前奏？</h3>
@@ -4241,7 +4341,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep144-dual-20260731.mp3" data-index="18">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep144-dual-20260731.mp3" data-index="19">
       <div class="thumb" style="background:linear-gradient(174deg, hsl(90, 72%, 92%), hsl(130, 78%, 70%))">#144</div>
       <div class="info">
         <h3 class="ep-title">144. 对阳萌的4小时访谈：消费电子死与生、第三类公司、端侧模型、产品方法、游戏模式</h3>
@@ -4539,7 +4639,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep143-dual-20260729.mp3" data-index="19">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep143-dual-20260729.mp3" data-index="20">
       <div class="thumb" style="background:linear-gradient(203deg, hsl(200, 72%, 95%), hsl(240, 78%, 74%))">#143</div>
       <div class="info">
         <h3 class="ep-title">143. 对何小鹏的第二次访谈：更大赌注、人形机器人Iron诞生、那场意外、技术剧变下CEO、GX和缝合怪</h3>
@@ -4862,7 +4962,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep142-dual-20260728.mp3" data-index="20">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep142-dual-20260728.mp3" data-index="21">
       <div class="thumb" style="background:linear-gradient(232deg, hsl(18, 72%, 86%), hsl(58, 78%, 78%))">#142</div>
       <div class="info">
         <h3 class="ep-title">142. 雨森的创投观察第2集：Harness、下一个字节、2026大机会和Stanley Druckenmiller</h3>
@@ -5183,7 +5283,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep20-freda-token-economics-dual-20260725.mp3" data-index="21">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep20-freda-token-economics-dual-20260725.mp3" data-index="22">
       <div class="thumb" style="background:linear-gradient(261deg, hsl(210, 72%, 89%), hsl(250, 78%, 82%))">#15</div>
       <div class="info">
         <h3 class="ep-title">Freda投资札记2——Token经济学与AI软件</h3>
@@ -5483,7 +5583,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep141-dual-20260728.mp3" data-index="22">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep141-dual-20260728.mp3" data-index="23">
       <div class="thumb" style="background:linear-gradient(290deg, hsl(160, 72%, 92%), hsl(200, 78%, 66%))">#141</div>
       <div class="info">
         <h3 class="ep-title">141. Freda的投资札记第2集：Tokenmaxxing、把电机塞进蒸汽机、接力赛变篮球赛、孤独、人的连接</h3>
@@ -5800,7 +5900,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep04-yao-shunyu-interview-dual-20260725.mp3" data-index="23">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep04-yao-shunyu-interview-dual-20260725.mp3" data-index="24">
       <div class="thumb" style="background:linear-gradient(319deg, hsl(280, 72%, 95%), hsl(320, 78%, 70%))">#14</div>
       <div class="info">
         <h3 class="ep-title">姚顺宇4小时访谈解读：预训练没到头、AI本质是简单的、集体主义胜利</h3>
@@ -6090,7 +6190,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep13-dual-20260725.mp3" data-index="24">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep13-dual-20260725.mp3" data-index="25">
       <div class="thumb" style="background:linear-gradient(348deg, hsl(40, 72%, 86%), hsl(80, 78%, 74%))">#13</div>
       <div class="info">
         <h3 class="ep-title">苏煜Agent技术综述</h3>
@@ -6545,7 +6645,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep139-dual-20260728.mp3" data-index="25">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep139-dual-20260728.mp3" data-index="26">
       <div class="thumb" style="background:linear-gradient(17deg, hsl(320, 72%, 89%), hsl(0, 78%, 78%))">#139</div>
       <div class="info">
         <h3 class="ep-title">139. 【Agent的综述】和苏煜聊Agent技术史、OpenClaw Moment、边界的消弭和社会的辐射</h3>
@@ -7039,7 +7139,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep01-attention-mechanism-dual-20260724.mp3" data-index="26">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep01-attention-mechanism-dual-20260724.mp3" data-index="27">
       <div class="thumb" style="background:linear-gradient(46deg, hsl(90, 72%, 92%), hsl(130, 78%, 82%))">#12</div>
       <div class="info">
         <h3 class="ep-title">大模型 Attention 机制深度调研：从 MLA 到混合稀疏（双人版）</h3>
@@ -7356,7 +7456,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep137-dual-20260731.mp3" data-index="27">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep137-dual-20260731.mp3" data-index="28">
       <div class="thumb" style="background:linear-gradient(75deg, hsl(200, 72%, 95%), hsl(240, 78%, 66%))">#137</div>
       <div class="info">
         <h3 class="ep-title">137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的</h3>
@@ -7661,7 +7761,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep16-dual-20260725.mp3" data-index="28">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep16-dual-20260725.mp3" data-index="29">
       <div class="thumb" style="background:linear-gradient(104deg, hsl(18, 72%, 86%), hsl(58, 78%, 70%))">#11</div>
       <div class="info">
         <h3 class="ep-title">大模型季报9——Coding是AGI第二幕</h3>
@@ -7976,7 +8076,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep136-dual-20260728.mp3" data-index="29">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep136-dual-20260728.mp3" data-index="30">
       <div class="thumb" style="background:linear-gradient(133deg, hsl(210, 72%, 89%), hsl(250, 78%, 74%))">#136</div>
       <div class="info">
         <h3 class="ep-title">136. 全球大模型季报第9集：和广密聊，Coding是AGI第二幕、硅谷御三家真相、模型正成为新一代OS</h3>
@@ -8535,7 +8635,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep135-dual-20260729.mp3" data-index="30">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep135-dual-20260729.mp3" data-index="31">
       <div class="thumb" style="background:linear-gradient(162deg, hsl(160, 72%, 92%), hsl(200, 78%, 78%))">#135</div>
       <div class="info">
         <h3 class="ep-title">135. 和自然选择创始人Tristan聊，Elys、赛博分身、灵魂、Context的获取与流动和AI社交网络</h3>
@@ -8849,7 +8949,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep134-dual-20260729.mp3" data-index="31">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep134-dual-20260729.mp3" data-index="32">
       <div class="thumb" style="background:linear-gradient(191deg, hsl(280, 72%, 95%), hsl(320, 78%, 82%))">#134</div>
       <div class="info">
         <h3 class="ep-title">134. 【数据的综述】和谢晨聊，新时代的石油、历史、版图、数据金字塔、定价与Recipe</h3>
@@ -9382,7 +9482,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep15-dual-20260725.mp3" data-index="32">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep15-dual-20260725.mp3" data-index="33">
       <div class="thumb" style="background:linear-gradient(220deg, hsl(40, 72%, 86%), hsl(80, 78%, 66%))">#10</div>
       <div class="info">
         <h3 class="ep-title">谢赛宁7小时访谈——研究方法论</h3>
@@ -9696,7 +9796,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep133-dual-20260728.mp3" data-index="33">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep133-dual-20260728.mp3" data-index="34">
       <div class="thumb" style="background:linear-gradient(249deg, hsl(320, 72%, 89%), hsl(0, 78%, 70%))">#133</div>
       <div class="info">
         <h3 class="ep-title">133. 对谢赛宁的7小时马拉松访谈：世界模型、逃出硅谷、AMI Labs、两次拒绝Ilya、杨立昆、李飞飞和42</h3>
@@ -10043,7 +10143,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep132-dual-20260729.mp3" data-index="34">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep132-dual-20260729.mp3" data-index="35">
       <div class="thumb" style="background:linear-gradient(278deg, hsl(90, 72%, 92%), hsl(130, 78%, 74%))">#132</div>
       <div class="info">
         <h3 class="ep-title">132. 对星海图创始人高继扬的3小时访谈：鲶鱼、曾国藩、Waymo与Momenta的两面、一只狼与许华哲的离开</h3>
@@ -10466,7 +10566,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep14-dual-20260725.mp3" data-index="35">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep14-dual-20260725.mp3" data-index="36">
       <div class="thumb" style="background:linear-gradient(307deg, hsl(200, 72%, 95%), hsl(240, 78%, 78%))">#09</div>
       <div class="info">
         <h3 class="ep-title">印奇阶跃星辰——从AI1.0到2.0</h3>
@@ -10771,7 +10871,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep131-dual-20260728.mp3" data-index="36">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep131-dual-20260728.mp3" data-index="37">
       <div class="thumb" style="background:linear-gradient(336deg, hsl(18, 72%, 86%), hsl(58, 78%, 82%))">#131</div>
       <div class="info">
         <h3 class="ep-title">131. 印奇出任阶跃星辰董事长的访谈：聪明人的诱惑、取舍、超长链路残酷淘汰赛、阶跃函数和超多元方程</h3>
@@ -11115,7 +11215,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep130-dual-20260729.mp3" data-index="37">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep130-dual-20260729.mp3" data-index="38">
       <div class="thumb" style="background:linear-gradient(5deg, hsl(210, 72%, 89%), hsl(250, 78%, 66%))">#130</div>
       <div class="info">
         <h3 class="ep-title">130. 张月光创业两年首次访谈：妙鸭不是AI Native产品、流程到上下文设计、One Way Door和乙女游戏</h3>
@@ -11559,7 +11659,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep129-dual-20260729.mp3" data-index="38">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep129-dual-20260729.mp3" data-index="39">
       <div class="thumb" style="background:linear-gradient(34deg, hsl(160, 72%, 92%), hsl(200, 78%, 70%))">#129</div>
       <div class="info">
         <h3 class="ep-title">129. 全球大模型第一股的上市访谈，和智谱CEO张鹏聊：敢问路在何方？</h3>
@@ -12097,7 +12197,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep08-manus-dual-20260725.mp3" data-index="39">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep08-manus-dual-20260725.mp3" data-index="40">
       <div class="thumb" style="background:linear-gradient(63deg, hsl(280, 72%, 95%), hsl(320, 78%, 74%))">#08</div>
       <div class="info">
         <h3 class="ep-title">Manus出售前最后访谈——纪超的奇幻漂流</h3>
@@ -12400,7 +12500,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep128.mp3" data-index="40">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep128.mp3" data-index="41">
       <div class="thumb" style="background:linear-gradient(92deg, hsl(40, 72%, 86%), hsl(80, 78%, 78%))">#128</div>
       <div class="info">
         <h3 class="ep-title">128. Manus决定出售前最后的访谈：啊，这奇幻的2025年漂流啊…</h3>
@@ -12732,7 +12832,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep12-dual-20260725.mp3" data-index="41">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep12-dual-20260725.mp3" data-index="42">
       <div class="thumb" style="background:linear-gradient(121deg, hsl(320, 72%, 89%), hsl(0, 78%, 82%))">#07</div>
       <div class="info">
         <h3 class="ep-title">大模型季报8——AI War与第三范式</h3>
@@ -13038,7 +13138,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep127.mp3" data-index="42">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep127.mp3" data-index="43">
       <div class="thumb" style="background:linear-gradient(150deg, hsl(90, 72%, 92%), hsl(130, 78%, 66%))">#127</div>
       <div class="info">
         <h3 class="ep-title">127. 大模型季报跨年对谈：和广密预言一场AI War、两大联盟和第三个范式Online Learning</h3>
@@ -13307,7 +13407,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep126-dual-20260729.mp3" data-index="43">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep126-dual-20260729.mp3" data-index="44">
       <div class="thumb" style="background:linear-gradient(179deg, hsl(200, 72%, 95%), hsl(240, 78%, 70%))">#126</div>
       <div class="info">
         <h3 class="ep-title">126. 和红杉郑庆生聊：经济史的流量革命、人类行为模式的不可预期，与创始人性格</h3>
@@ -13612,7 +13712,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep125.mp3" data-index="44">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep125.mp3" data-index="45">
       <div class="thumb" style="background:linear-gradient(208deg, hsl(18, 72%, 86%), hsl(58, 78%, 74%))">#125</div>
       <div class="info">
         <h3 class="ep-title">125. Freda的投资札记第1集：下注OpenAI、Robinhood往事，美国资本坏小孩、算盘与泡沫</h3>
@@ -13959,7 +14059,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep11-1-year-of-r-dual-20260725.mp3" data-index="45">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep11-1-year-of-r-dual-20260725.mp3" data-index="46">
       <div class="thumb" style="background:linear-gradient(237deg, hsl(210, 72%, 89%), hsl(250, 78%, 78%))">#06</div>
       <div class="info">
         <h3 class="ep-title">雨森创投观察1——Year of R</h3>
@@ -14263,7 +14363,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep124.mp3" data-index="46">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep124.mp3" data-index="47">
       <div class="thumb" style="background:linear-gradient(266deg, hsl(160, 72%, 92%), hsl(200, 78%, 82%))">#124</div>
       <div class="info">
         <h3 class="ep-title">124. 雨森的创投观察第1集：2026年预期、The Year of R、回调、我们如何下注</h3>
@@ -14602,7 +14702,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep123-dual-20260729.mp3" data-index="47">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep123-dual-20260729.mp3" data-index="48">
       <div class="thumb" style="background:linear-gradient(295deg, hsl(280, 72%, 95%), hsl(320, 78%, 66%))">#123</div>
       <div class="info">
         <h3 class="ep-title">123. 对ONE2X创始人王冠3小时访谈：生成系统、没有中间商赚差价、内容平台的权力分配</h3>
@@ -14979,7 +15079,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep122-dual-20260729.mp3" data-index="48">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep122-dual-20260729.mp3" data-index="49">
       <div class="thumb" style="background:linear-gradient(324deg, hsl(40, 72%, 86%), hsl(80, 78%, 70%))">#122</div>
       <div class="info">
         <h3 class="ep-title">122. 朱啸虎现实主义故事的第三次连载：人工智能的盛筵与泡泡</h3>
@@ -15439,7 +15539,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep10-deepmind-sim-to-real-dual-20260725.mp3" data-index="49">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep10-deepmind-sim-to-real-dual-20260725.mp3" data-index="50">
       <div class="thumb" style="background:linear-gradient(353deg, hsl(320, 72%, 89%), hsl(0, 78%, 74%))">#05</div>
       <div class="info">
         <h3 class="ep-title">DeepMind谭捷——机器人世界模型与Sim-to-Real</h3>
@@ -15747,7 +15847,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep121.mp3" data-index="50">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep121.mp3" data-index="51">
       <div class="thumb" style="background:linear-gradient(22deg, hsl(90, 72%, 92%), hsl(130, 78%, 78%))">#121</div>
       <div class="info">
         <h3 class="ep-title">121. 对DeepMind谭捷的访谈：机器人、跨本体、世界模型、Gemini Robotics 1.5和Google</h3>
@@ -16058,7 +16158,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep120-dual-20260729.mp3" data-index="51">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep120-dual-20260729.mp3" data-index="52">
       <div class="thumb" style="background:linear-gradient(51deg, hsl(200, 72%, 95%), hsl(240, 78%, 82%))">#120</div>
       <div class="info">
         <h3 class="ep-title">120. 小鹏新上任的刘先明首次访谈：Language是毒药、拆掉L、简单即美、换帅、小鹏的AI转型</h3>
@@ -16376,7 +16476,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep119-dual-20260729.mp3" data-index="52">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep119-dual-20260729.mp3" data-index="53">
       <div class="thumb" style="background:linear-gradient(80deg, hsl(18, 72%, 86%), hsl(58, 78%, 66%))">#119</div>
       <div class="info">
         <h3 class="ep-title">119. Kimi Linear、Minimax M2？和杨松琳考古算法变种史，并预演未来架构改进方案</h3>
@@ -16660,7 +16760,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep118-dual-20260729.mp3" data-index="53">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep118-dual-20260729.mp3" data-index="54">
       <div class="thumb" style="background:linear-gradient(109deg, hsl(210, 72%, 89%), hsl(250, 78%, 70%))">#118</div>
       <div class="info">
         <h3 class="ep-title">118. 对李想的第二次3小时访谈：CEO大模型、MoE、梁文锋、VLA、能量、记忆、对抗人性、亲密关系、人类的智慧</h3>
@@ -16987,7 +17087,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep117-dual-20260731.mp3" data-index="54">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep117-dual-20260731.mp3" data-index="55">
       <div class="thumb" style="background:linear-gradient(138deg, hsl(160, 72%, 92%), hsl(200, 78%, 74%))">#117</div>
       <div class="info">
         <h3 class="ep-title">117. 开源一段论文探索之旅：模型范式、Infra和数据、语言、多模态的完整变迁史</h3>
@@ -17517,7 +17617,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep116-dual-20260729.mp3" data-index="55">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep116-dual-20260729.mp3" data-index="56">
       <div class="thumb" style="background:linear-gradient(167deg, hsl(280, 72%, 95%), hsl(320, 78%, 78%))">#116</div>
       <div class="info">
         <h3 class="ep-title">116. 吴明辉口述19年史：漫长的沉浮、痛苦急转、企业级Agentic Model、现实世界的数值游戏、IPO</h3>
@@ -17819,7 +17919,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep09-agent-6openai-dual-20260725.mp3" data-index="56">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep09-agent-6openai-dual-20260725.mp3" data-index="57">
       <div class="thumb" style="background:linear-gradient(196deg, hsl(40, 72%, 86%), hsl(80, 78%, 82%))">#04</div>
       <div class="info">
         <h3 class="ep-title">姚顺雨Agent研究——6年OpenAI研究之路</h3>
@@ -18113,7 +18213,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep115.mp3" data-index="57">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep115.mp3" data-index="58">
       <div class="thumb" style="background:linear-gradient(225deg, hsl(320, 72%, 89%), hsl(0, 78%, 66%))">#115</div>
       <div class="info">
         <h3 class="ep-title">115. 对OpenAI姚顺雨3小时访谈：6年Agent研究、人与系统、吞噬的边界、既单极又多元的世界</h3>
@@ -18407,7 +18507,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep114-dual-20260729.mp3" data-index="58">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep114-dual-20260729.mp3" data-index="59">
       <div class="thumb" style="background:linear-gradient(254deg, hsl(90, 72%, 92%), hsl(130, 78%, 70%))">#114</div>
       <div class="info">
         <h3 class="ep-title">114. 与殷一、欧迪聊聊萨洛蒙：中国意外的增长阀门、小众越野跑与少女故事</h3>
@@ -19058,7 +19158,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep21-1-k2-agentic-llm-dual-20260729.mp3" data-index="59">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep21-1-k2-agentic-llm-dual-20260729.mp3" data-index="60">
       <div class="thumb" style="background:linear-gradient(283deg, hsl(200, 72%, 95%), hsl(240, 78%, 74%))">#01</div>
       <div class="info">
         <h3 class="ep-title">和杨植麟时隔1年的对话：K2、Agentic LLM、缸中之脑和站在无限的开端</h3>
@@ -19211,7 +19311,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep112-dual-20260729.mp3" data-index="60">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep112-dual-20260729.mp3" data-index="61">
       <div class="thumb" style="background:linear-gradient(312deg, hsl(18, 72%, 86%), hsl(58, 78%, 78%))">#112</div>
       <div class="info">
         <h3 class="ep-title">112. 和广密聊大模型季报：分化与收敛、全家桶与垂直整合、L4体验与挖矿窗口</h3>
@@ -19512,7 +19612,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep111-dual-20260729.mp3" data-index="61">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep111-dual-20260729.mp3" data-index="62">
       <div class="thumb" style="background:linear-gradient(341deg, hsl(210, 72%, 89%), hsl(250, 78%, 82%))">#111</div>
       <div class="info">
         <h3 class="ep-title">111. 李一帆口述激光雷达11年创业史：你仔细想行业的机会来自哪？是国家、民族的机会</h3>
@@ -19964,7 +20064,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep110-dual-20260729.mp3" data-index="62">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep110-dual-20260729.mp3" data-index="63">
       <div class="thumb" style="background:linear-gradient(10deg, hsl(160, 72%, 92%), hsl(200, 78%, 66%))">#110</div>
       <div class="info">
         <h3 class="ep-title">110. 逐段讲解Kimi K2报告并对照ChatGPT Agent、Qwen3-Coder等：“系统工程的力量”</h3>
@@ -20431,7 +20531,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep109-dual-20260729.mp3" data-index="63">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep109-dual-20260729.mp3" data-index="64">
       <div class="thumb" style="background:linear-gradient(39deg, hsl(280, 72%, 95%), hsl(320, 78%, 70%))">#109</div>
       <div class="info">
         <h3 class="ep-title">109. 机器人遭遇数据荒？与谢晨聊：仿真与合成数据、Meta天价收购和Alexandr Wang</h3>
@@ -20892,7 +20992,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep108-dual-20260729.mp3" data-index="64">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep108-dual-20260729.mp3" data-index="65">
       <div class="thumb" style="background:linear-gradient(68deg, hsl(40, 72%, 86%), hsl(80, 78%, 74%))">#108</div>
       <div class="info">
         <h3 class="ep-title">108. 余凯口述30年史：世界不止刀光剑影，是一部人来人往的江湖故事</h3>
@@ -21183,7 +21283,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep107-dual-20260729.mp3" data-index="65">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep107-dual-20260729.mp3" data-index="66">
       <div class="thumb" style="background:linear-gradient(97deg, hsl(320, 72%, 89%), hsl(0, 78%, 78%))">#107</div>
       <div class="info">
         <h3 class="ep-title">107. 和梦秋的catch-up：创投挺无聊，也聊聊旅行读书和女性主义</h3>
@@ -21467,7 +21567,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep106-dual-20260729.mp3" data-index="66">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep106-dual-20260729.mp3" data-index="67">
       <div class="thumb" style="background:linear-gradient(126deg, hsl(90, 72%, 92%), hsl(130, 78%, 82%))">#106</div>
       <div class="info">
         <h3 class="ep-title">106. 和王鹤聊，具身智能的学术边缘史和资本轰炸后的人为乱象</h3>
@@ -21826,7 +21926,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep105-dual-20260728.mp3" data-index="67">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep105-dual-20260728.mp3" data-index="68">
       <div class="thumb" style="background:linear-gradient(155deg, hsl(200, 72%, 95%), hsl(240, 78%, 66%))">#105</div>
       <div class="info">
         <h3 class="ep-title">105. 和奔驰王忻聊，产业大转折下的德国汽车、话语权和技术battle</h3>
@@ -22290,7 +22390,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep104-dual-20260729.mp3" data-index="68">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep104-dual-20260729.mp3" data-index="69">
       <div class="thumb" style="background:linear-gradient(184deg, hsl(18, 72%, 86%), hsl(58, 78%, 70%))">#104</div>
       <div class="info">
         <h3 class="ep-title">104. 和Rokid祝铭明聊，吴妈、阿里、硬件创业黑森林的第11年</h3>
@@ -22656,7 +22756,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep103-dual-20260728.mp3" data-index="69">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep103-dual-20260728.mp3" data-index="70">
       <div class="thumb" style="background:linear-gradient(213deg, hsl(210, 72%, 89%), hsl(250, 78%, 74%))">#103</div>
       <div class="info">
         <h3 class="ep-title">103. Lovart创始人陈冕复盘应用创业这两年：这一刻就是好爽啊！！哈哈哈哈哈</h3>
@@ -23085,7 +23185,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep102-dual-20260728.mp3" data-index="70">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep102-dual-20260728.mp3" data-index="71">
       <div class="thumb" style="background:linear-gradient(242deg, hsl(160, 72%, 92%), hsl(200, 78%, 78%))">#102</div>
       <div class="info">
         <h3 class="ep-title">102. 和张祥雨聊，多模态研究的挣扎史和未来两年的2个“GPT-4时刻”</h3>
@@ -23422,7 +23522,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep101-dual-20260728.mp3" data-index="71">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep101-dual-20260728.mp3" data-index="72">
       <div class="thumb" style="background:linear-gradient(271deg, hsl(280, 72%, 95%), hsl(320, 78%, 82%))">#101</div>
       <div class="info">
         <h3 class="ep-title">101. 对YouWare创始人明超平3小时访谈：今天Agent像大猩猩刚拿起一根烧火棍</h3>
@@ -23845,7 +23945,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep100-dual-20260728.mp3" data-index="72">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep100-dual-20260728.mp3" data-index="73">
       <div class="thumb" style="background:linear-gradient(300deg, hsl(40, 72%, 86%), hsl(80, 78%, 66%))">#100</div>
       <div class="info">
         <h3 class="ep-title">100. 对话奔驰全球CEO康林松：转型期CEO和转型之中的139岁奔驰</h3>
@@ -24160,7 +24260,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep99-dual-20260728.mp3" data-index="73">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep99-dual-20260728.mp3" data-index="74">
       <div class="thumb" style="background:linear-gradient(329deg, hsl(320, 72%, 89%), hsl(0, 78%, 70%))">#99</div>
       <div class="info">
         <h3 class="ep-title">99. 对能量奇点创始人杨钊3小时访谈：人类驯服可控核聚变还有多少路程？</h3>
@@ -24567,7 +24667,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/epVLA-dual-20260731.mp3" data-index="74">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/epVLA-dual-20260731.mp3" data-index="75">
       <div class="thumb" style="background:linear-gradient(358deg, hsl(90, 72%, 92%), hsl(130, 78%, 74%))">#VLA</div>
       <div class="info">
         <h3 class="ep-title">逐篇解析机器人基座模型和VLA经典论文（含投屏版）——“人就是最智能的VLA”</h3>
@@ -24877,7 +24977,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep98-dual-20260728.mp3" data-index="75">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep98-dual-20260728.mp3" data-index="76">
       <div class="thumb" style="background:linear-gradient(27deg, hsl(200, 72%, 95%), hsl(240, 78%, 78%))">#98</div>
       <div class="info">
         <h3 class="ep-title">98. 逐篇讲解机器人基座模型和VLA经典论文——“人就是最智能的VLA”</h3>
@@ -25187,7 +25287,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep97-dual-20260728.mp3" data-index="76">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep97-dual-20260728.mp3" data-index="77">
       <div class="thumb" style="background:linear-gradient(56deg, hsl(18, 72%, 86%), hsl(58, 78%, 82%))">#97</div>
       <div class="info">
         <h3 class="ep-title">97. 25年Q1大模型季报：和广密聊当下最大非共识、AGI的主线与主峰</h3>
@@ -25602,7 +25702,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep96-dual-20260728.mp3" data-index="77">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep96-dual-20260728.mp3" data-index="78">
       <div class="thumb" style="background:linear-gradient(85deg, hsl(210, 72%, 89%), hsl(250, 78%, 66%))">#96</div>
       <div class="info">
         <h3 class="ep-title">96. 和郎咸朋聊，自动驾驶10年演进史、关键技术细节和特斯拉</h3>
@@ -25931,7 +26031,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep95-dual-20260728.mp3" data-index="78">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep95-dual-20260728.mp3" data-index="79">
       <div class="thumb" style="background:linear-gradient(114deg, hsl(160, 72%, 92%), hsl(200, 78%, 70%))">#95</div>
       <div class="info">
         <h3 class="ep-title">95. 对Manus创始人肖弘的3小时访谈：世界不是线性外推，做博弈中的重要变量</h3>
@@ -26232,7 +26332,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep07-deepseek-9-dual-20260725.mp3" data-index="79">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep07-deepseek-9-dual-20260725.mp3" data-index="80">
       <div class="thumb" style="background:linear-gradient(143deg, hsl(280, 72%, 95%), hsl(320, 78%, 74%))">#03</div>
       <div class="info">
         <h3 class="ep-title">DeepSeek 9篇论文解读——用十分之一成本追赶世界最强</h3>
@@ -26555,7 +26655,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep91-dual-20260728.mp3" data-index="80">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep91-dual-20260728.mp3" data-index="81">
       <div class="thumb" style="background:linear-gradient(172deg, hsl(40, 72%, 86%), hsl(80, 78%, 78%))">#91</div>
       <div class="info">
         <h3 class="ep-title">91. 逐篇讲解DeepSeek关键9篇论文及创新点——“勇敢者的游戏”</h3>
@@ -26878,7 +26978,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep81-dual-20260728.mp3" data-index="81">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep81-dual-20260728.mp3" data-index="82">
       <div class="thumb" style="background:linear-gradient(201deg, hsl(320, 72%, 89%), hsl(0, 78%, 82%))">#81</div>
       <div class="info">
         <h3 class="ep-title">81. 和李开复聊聊：如果美国形成AGI霸权，我们应该怎么办？</h3>
@@ -27177,7 +27277,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep06-openaio1-dual-20260725.mp3" data-index="82">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep06-openaio1-dual-20260725.mp3" data-index="83">
       <div class="thumb" style="background:linear-gradient(230deg, hsl(90, 72%, 92%), hsl(130, 78%, 66%))">#02</div>
       <div class="info">
         <h3 class="ep-title">OpenAI前研究员吴翼解读o1——强化学习开启第二座金矿</h3>
@@ -27508,7 +27608,7 @@ header p { color:#666; font-size:14px; line-height:1.6; }
       </div>
     </div>
 
-    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep75-dual-20260728.mp3" data-index="83">
+    <div class="ep" data-url="https://aprilvkuo.github.io/ai-podcast/episodes/ep75-dual-20260728.mp3" data-index="84">
       <div class="thumb" style="background:linear-gradient(259deg, hsl(200, 72%, 95%), hsl(240, 78%, 70%))">#75</div>
       <div class="info">
         <h3 class="ep-title">75. 和OpenAI前研究员吴翼解读o1：吹响了开挖第二座金矿的号角</h3>

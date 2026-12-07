@@ -8,6 +8,104 @@
     <description>Egg 的 AI 技术播客，用类比和原理剖析理解前沿技术</description>
     <itunes:image href="https://aprilvkuo.github.io/ai-podcast//cover.jpg"/>
     <item>
+      <title>AI 与 RSI 每周论文速听（2026 年 12 月第 1 期）：评测轨迹审计、具身动作流形与后训练闭环</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">weekly-paper-20261207.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" length="7344668" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 蛋播每周论文速听 第 1 期</itunes:subtitle>
+      <description>基于 brief.egguo.com 本周 8 篇高分论文的中文口播速听：Claw-Eval、AgentLeak、Mobile-Agent-v3.5、LingBot-Map、ABot-M0、Harness VLA、OPD 奖励外推与 FrontierCS 2，三主题串讲加实操避坑总结。</description>
+      <content:encoded>
+<![CDATA[<b>📌 原始来源</b>：每日观察 brief.egguo.com 本周高分论文（100 分评分卡）
+<b>🎙️ 形式</b>：单人旁白口播，free-pool 撰稿 + edge-tts 合成
+<hr/>
+<h3>开场白</h3>
+<p>大家好，欢迎收听《每日观察 · AI 与 RSI 每周论文速听》。</p>
+<p>这一周这批高分论文，如果只看标题，会觉得它们分散在三维重建、GUI Agent、VLA、评测基准、后训练和科研自动化几条线上。但把它们放在一起看，主线其实很清楚：第一，Agent 评测正在从“看最终答案对不对”，转向“审计完整轨迹证据”；第二，具身智能不再迷信一个端到端大模型吃掉所有环节，而是开始强调动作原语、动作流形和几何状态管理；第三，后训练与自动化科研正在走向闭环，重点不只是模型会不会答题，而是能不能在真实环境里改动系统、接受反馈、并被可靠评估。</p>
+<p>这一期我们会按三个主题串讲八篇高分论文，重点展开 LingBot-Map、FrontierCS 2、ABot-M0 以及后训练的奖励外推 OPD，再把其余几篇穿插对比。</p>
+<p>好，我们开始。</p>
+<h3>精讲板块</h3>
+<p>第一部分，先聊三维与具身智能。这里我想把三篇放在一起看：LingBot-Map、ABot-M0，还有 Harness VLA。它们共同指向一个判断：机器人和空间智能的核心，不只是“视觉识别得更准”，而是能不能把状态稳住，把动作约束到可执行的空间里。</p>
+<p>先看 LingBot-Map，这也是本期分数最高的一篇，82 分，条目标注为 ECCV 2026。</p>
+<p>它处理的痛点非常工程化：流式三维重建。也就是说，模型在第 t 帧做推理时，只能看到当前帧和过去帧，不能偷看未来帧。这个设定和离线 SfM、VGGT 那类重建不一样。离线方法可以等所有图像都到齐以后再全局优化，而在线系统必须一边跑，一边保持 camera pose、depth 或者 point cloud 的几何精度。</p>
+<p>难点就在这里。帧数一长，坐标系统容易漂；历史信息全都缓存，计算和存储都扛不住；如果把历史压成一个单一状态，又可能丢掉长程结构。换句话说，这不是一个单纯“模型容量够不够”的问题，而是一个状态管理问题。</p>
+<p>这篇的核心巧思，是把类似 SLAM 的状态分层写进 Transformer。材料里提到，作者提出 GCA，也就是 Geometric Context Attention，用三类上下文替代“全量缓存历史”和“单一压缩状态”：anchor context、pose-reference window，还有 trajectory memory。</p>
+<p>用工程语言讲，anchor context 可以理解成一组相对稳定的锚点，帮你把全局坐标框架拉住；pose-reference window 更像短期参考窗口，负责当前附近几帧的局部几何一致性；trajectory memory 则是更长程的轨迹记忆，用来减少长时间运行时的漂移。它再配合 Context Parallelism 和 Relative Loss，意图很明确：让模型在在线推理时，既有局部精度，又有长期一致性，还要尽量控制每帧计算量。</p>
+<p>这篇值得我们借鉴的地方，是它把“历史”拆成了不同时间尺度。做在线系统时，不一定非要在“全都要”和“全丢掉”之间二选一。你可以有锚点、有滑动窗口、有长期摘要，让不同模块承担不同稳定性任务。这个思路对具身导航、在线建图、长视频几何理解都很自然。</p>
+<p>但边界也要说清楚。材料给出的性能是作者自报：在 518×378 输入上大约 20 FPS，并且可以跑超过 10,000 帧。可信度信号里，证据等级标成 A，也有官方实现和多源趋势收录；但同时，T2_peer_review 是 0，risk_flags 里标了 preprint only，而且 OpenReview、PwC、alphaXiv 正文未提供。所以这里的实验结论，目前更适合按“作者自报、待核”来看，而不是当成已经被独立复现的结论。</p>
+<p>接着看 ABot-M0，71 分。它关注的是具身领域那句老话：“one brain, many forms”，也就是一个通用具身大脑适配多种机器人本体。</p>
+<p>它的痛点可以拆成三层。第一，具身数据还是不够多，而且采集昂贵。第二，不同数据源之间非常不一致，动作表示、坐标系、控制频率、指令质量都可能不同。第三，很多 VLA 是从 VLM 出发的，视觉表征偏语义识别，但机器人真正要做的是三维结构理解、物理动力学和底层控制精度。</p>
+<p>这篇的巧思不是某一个模块，而是一条从数据到训练目标的系统链路。材料里说，作者整合六个开源数据集，构建 UniACT-dataset：超过 600 万条轨迹、9500 多小时、20 多个本体。作者称它是非私有领域当前最大的集合。然后做清洗、标准化、采样平衡和动作空间对齐，把异构数据变成统一训练基础。</p>
+<p>更有意思的是它提出 Action Manifold Hypothesis。简单说，有效机器人动作不是随便散落在高维动作空间里，而是位于由物理规律、任务约束和环境约束塑造的低维光滑流形上。于是它的 Action Manifold Learning，用 DiT backbone 直接预测干净、连续的动作序列，把学习目标从传统的 epsilon-prediction 或 v-prediction，转成更接近“投影到可行动作流形”的形式。</p>
+<p>这对工程团队有什么启发？我觉得有两点。第一，跨本体训练的第一步往往不是换更大的模型，而是先把数据口径和动作空间统一。数据治理在具身智能里不是脏活，它就是核心能力。第二，如果动作天然受物理和任务约束，那么让模型直接输出连续、干净、结构化的动作序列，可能比让它从噪声里一步步去噪更贴近控制需求。</p>
+<p>当然，ABot-M0 也主要是作者自报实验和开源、引用信号，完整实验仍待核验。尤其是这么大规模的数据治理，真实贡献到底来自数据统一、动作流形目标，还是双流几何感知，需要后续更细的消融来拆开。</p>
+<p>同一主题下，Harness VLA 是一篇 68 分的论文，它像一个很重要的对照。</p>
+<p>它指出，端到端 VLA 在局部视觉运动控制上很强，比如抓取不规则物体、紧容差放置、操作关节件这类接触密集任务。但一旦遇到语义重定向、目标重新绑定、空间布局变化，或者局部接触失稳，它就容易退化。另一边，LLM coding agent 擅长语言 grounding、组合推理和工具调用，但纯解析原语在复杂接触场景里又不够稳。</p>
+<p>Harness VLA 的做法很聪明：它不是继续扩大技能库，而是保持一个小的、固定的 primitive library，让 planner 学会这些原语的适用边界。冻结的 VLA 被暴露成一个叫 vla_act 的短时、可重试接触专家；而目标 grounding、非接触搬运、姿态调整、移动基座 staging、失败后重新摆位和 release 这些结构化环节，交给带记忆的 agentic planner。</p>
+<p>这里特别值得学的是“可重试接触原语”这个概念。工程上，我们未必需要让大模型每次都端到端完成长程任务。更稳的做法，是把最容易失败的接触段封装成短时专家动作，允许重试、记录和恢复；把长程结构、失败模型和执行轨迹交给上层 planner。这其实是一种很务实的分层架构。</p>
+<p>局限同样很明显：材料提示完整实验待核验。它给出的架构直觉很有价值，但还不能把性能边界当成定论。</p>
+<p>第二部分，我们转到 Agent 评测和架构。这里三篇论文分别是 Claw-Eval、AgentLeak 和 Mobile-Agent-v3.5。它们共同说明一件事：当 Agent 真的开始调用工具、跨应用操作、多智能体协作时，只看最终输出已经不够了。</p>
+<p>Claw-Eval，69 分，核心是把 Agent 评测从“结果评测”推进到“轨迹审计”。</p>
+<p>它指出的第一个痛点是 trajectory-opaque grading。也就是很多基准只看最终输出，不系统审计执行过程。这样很难区分真实执行、伪造中间步骤，以及靠 shortcut 完成任务的行为，也给 reward hacking 留下空间。</p>
+<p>第二个痛点是安全和鲁棒性定义太窄。安全经常是独立题库，而不是嵌入普通工作流；面对 timeout、rate limit 这类扰动时的鲁棒性，也少被纳入端到端任务。</p>
+<p>第三个痛点是任务覆盖太窄。很多 benchmark 只覆盖文本工具调用、shell 执行，或者 GUI navigation 中的一种，但真实部署往往是跨模态、多轮、跨服务的。</p>
+<p>Claw-Eval 的核心巧思，是用同一套声明式任务定义，把轨迹审计、细粒度 rubric、错误注入、Pass@k 和 Pass^k、environment snapshots 组织起来。材料里提到，作者报告它包含 300 个任务、2159 个 rubric，并通过三次运行指标，暴露出轨迹盲评漏掉的安全与鲁棒性问题。</p>
+<p>工程上最值得带走的是：以后做 Agent 评测，不要只存 final answer。你要存工具调用链、环境快照、中间状态、错误注入后的表现，还要把安全要求嵌进普通任务里。否则你测到的可能只是“模型会不会交一份看起来像样的答案”，而不是“系统在扰动下能不能可靠达成目标”。</p>
+<p>当然，材料也明确说，这只是基于公开摘要和局部页面解读，完整实验还需要完整论文和独立复现确认。</p>
+<p>AgentLeak，69 分，把类似的轨迹审计思路带到了多智能体隐私。</p>
+<p>现在很多隐私评测看的是用户可见输出，或者测试模型对隐私规范的知识与态度。但多智能体系统里，敏感信息未必出现在最终回答中，它可能出现在 inter-agent messages、shared memory，或者其他内部通道里。</p>
+<p>这篇最反直觉的点是：作者自报发现“最终输出更少泄露，系统整体却更暴露”。换句话说，如果只看用户看到的回答，你可能以为系统是安全的；但内部协作链路里，信息可能已经传得到处都是。</p>
+<p>它的方法关键词包括 Seven-Channel Instrumentation、coordinator-worker topology、canary matching、structured field extraction 和 LLM-as-Judge。材料也把它和“leaky thoughts”这条脉络连起来：单个模型的推理链可能在最终回答安全时泄露敏感信息，而 AgentLeak 想把这个审计对象，从单模型内部思考推进到多智能体内部协调。</p>
+<p>对我们的启发很直接：多 Agent 系统必须把内部消息和共享内存当成一等审计对象。可以放 canary，可以做结构化字段抽取，也要把 LLM-as-Judge 用在内部通道风险判断上。隐私审计的对象，不该只是回答，而应该是执行轨迹上的数据流。</p>
+<p>它同样有证据边界。外部交叉证据能确认论文、代码和引用信号存在，但不能替代完整实验和独立复现。</p>
+<p>Mobile-Agent-v3.5，70 分，更偏架构和工程闭环。</p>
+<p>它要解决的问题是：GUI Agent 从单平台自动化走向 desktop、mobile、browser 甚至 in-vehicle system 时，系统复杂度会爆掉。真实轨迹数据采集成本高，需要复杂 agentic workflow、人工标注和异常场景处理；模型还要支持 edge–cloud collaboration、多设备协同和实时交互。更进一步，实用 Agent 不能只会 click、type、scroll，还要支持 Tool 或 MCP invocation、短期和长期 memory、multi-agent adaptation，以及 human–agent interaction。</p>
+<p>材料里说，它提出 GUI-Owl-1.5，基于 Qwen3-VL，提供 instruct 和 thinking 两类变体，覆盖 2B、4B、8B、32B、235B-A22B 等规模。小模型面向边缘部署、低延迟和隐私敏感场景；大模型面向复杂规划、反思和云端多 agent 协作。</p>
+<p>我觉得这篇的价值不是某个单点算法，而是系统性工程闭环：Data Flywheel、DAG Synthesis、CoT Synthesis、World Modeling 和 MRPO。也就是说，它试图把数据生成、任务合成、推理链合成、世界建模和训练优化串成一条流水线。这对做 GUI Agent 的团队很关键，因为真正的瓶颈往往不是模型不会点按钮，而是数据从哪来、异常怎么补、跨平台怎么泛化、边缘和云端怎么分工。</p>
+<p>边界也写了：给定材料没有公开审稿记录和完整实验表，所以这篇文章更适合看成架构线索，而不是已经完全验证的配方。</p>
+<p>第三部分，是自动化科研与后训练闭环。这里重点讲 FrontierCS 2，并顺带把 OPD 奖励外推这条后训练线接上。</p>
+<p>FrontierCS 2，71 分，是我觉得这批里最值得 Agent 评测团队认真看的一篇。</p>
+<p>它瞄准的场景非常具体：一个研究生或研究员接手一篇论文的代码库，替换关键组件，重跑论文工作负载，再判断有没有超过原始结果。这类事情在真实科研和工程迭代里很常见，但传统 benchmark 很难模拟。很多基准只给 problem statement，只收一个最终程序，或者只用 unit test、leaderboard、rubric、re-implementation 来评判。这些方式都离“在真实代码库里改进已有研究系统”有点远。</p>
+<p>FrontierCS 2 的设计是：从已发表论文仓库中删除关键贡献代码，让 Agent 在真实 repo 中把它“写回并超越”。它不只收最终答案，而是允许任意时刻 patch 提交；不是没有硬基线，而是把作者释放的代码作为门槛；还加入开发集反馈、隐藏工作负载、沙箱隔离和成本约束评测。</p>
+<p>和 FrontierCS 1 相比，材料里说，它的增量集中在评测机制：从“问题陈述加单一程序”，变成“真实 repo 加任意时刻 patch”；从“无已知最优”，变成“作者代码作为硬基线”；从无过程反馈，变成开发集打分；覆盖范围也从 algorithms 加六个研究领域，扩展到 13 个 CS domains，并新增 pass rate、mean score 和 FCI 等指标。</p>
+<p>材料显示，最高通过率是 28/48。这里要注意，这个数字来自 BAIR 页面和交叉元数据层面，不等于独立复现。但即便按作者自报口径看，它也说明这类任务远不是“给 Agent 一个仓库就能轻松改好”的玩具题。这个 benchmark 真正有价值的地方，是它把科研 R&amp;D 中很关键的能力拆出来了：读代码、定位关键贡献、做补丁、用反馈迭代、在隐藏工作负载上验证，同时还要受成本和沙箱约束。</p>
+<p>工程上的借鉴非常明确。如果你要评估一个“科研 Agent”或“代码 Agent”，不要只让它做算法题。更接近真实价值的方式，是给它真实 repo、明确基线、可提交的过程补丁、隔离环境、隐藏评测，以及成本上限。这样你测出来的才是工程闭环能力，而不是单次答题能力。</p>
+<p>再聊后训练这条线。材料里给出的代表是“奖励外推让 OPD 越过教师边界”，68 分。</p>
+<p>它想解决的问题是：传统 off-policy distillation 依赖 teacher 生成的轨迹，再做 KL 对齐或 SFT，但 student 在测试时面对的是自己生成的状态分布，这里存在分布错配。on-policy distillation，也就是 OPD，让 student 自己生成轨迹，再在这些轨迹上对齐 teacher logits，因此同时具备 on-policy 和 dense credit assignment 的优势。</p>
+<p>但作者认为，OPD 虽然经验上有效，机制理解还不够。于是这篇把 OPD 统一到 dense RL 视角下，推导标准 OPD 可以看成一种特殊的 KL-constrained RL：奖励函数和 KL 正则化始终等权，reference model 可以任意选择。在这个视角下，论文提出奖励外推版本，材料里称为 ExOPD，让 reward scaling factor 大于 1。</p>
+<p>作者自报的关键结论是：ExOPD 能优于标准 OPD，并在多教师合并场景中，让学生超过领域教师。这个方向很有意思，因为它不是说“学生模仿老师越像越好”，而是说，当你把蒸馏放进奖励和约束的框架里，就可以重新调节奖励项和 KL 正则项的相对权重，让学生有机会越过单一教师的边界。</p>
+<p>但这里一定要克制。材料没有给出完整数值表、消融细节和算力预算，所以“超过教师”这个结论目前要按作者自报来看。真正落地时，你需要自己验证 reward scaling、KL 强度和 reference model 选择是不是稳定，不能只照搬一句“放大奖励就能超过老师”。</p>
+<p>这里再补一次材料边界：说明里提到的 73 分零和自博弈论文，没有出现在这次给出的八条素材中。所以本期不会讲它的具体方法、结果或作者信息。就这批材料而言，后训练闭环能讲清楚的是：从 teacher imitation 走向 reward-constrained optimization，从固定基线走向可外推目标。</p>
+<h3>本周工程落地与避坑总结</h3>
+<p>最后，给大家三条可以直接带走的实操启发。</p>
+<p>第一条，Agent 评测一定要从 final output 升级到轨迹证据。至少保存四类东西：工具调用链、环境快照、内部消息和共享内存、任务过程中的状态变化。Claw-Eval 提醒我们，只看结果会漏掉 shortcut 和 reward hacking；AgentLeak 提醒我们，最终回答安全不代表系统内部安全；FrontierCS 2 则提醒我们，真实科研 Agent 的价值藏在 patch 过程和隐藏工作负载里。</p>
+<p>第二条，具身系统要把“状态”和“动作”分层设计。状态层不要把所有历史一股脑塞给模型，可以像 LingBot-Map 那样分成锚点、短期窗口和长期轨迹记忆。动作层不要放任模型输出任意高维动作，可以像 ABot-M0 那样做动作空间对齐和流动形约束；接触密集、容易失败的局部环节，可以像 Harness VLA 那样封装成可重试原语，让上层 planner 负责恢复和重排。</p>
+<p>第三条，后训练和自动化科研要按闭环标准审计。不要只问“模型分数涨没涨”，还要问：训练分布是不是 student 自己的分布？奖励项和正则项的权重有没有讲清楚？基线是不是足够硬？反馈是不是来自真实环境或隐藏工作负载？评测有没有成本约束和沙箱隔离？如果没有这些，很多看起来漂亮的结论，可能只是 setup 里的假象。</p>
+<h3>结束语</h3>
+<p>好，这一期就到这里。</p>
+<p>如果用一句话收束本周观察：Agent 正在被要求拿出过程证据，具身模型正在被要求把动作放进可执行约束里，后训练和科研自动化正在从单次答题走向可验证闭环。</p>
+<p>更多完整论文笔记，以及 brief.egguo.com 上的 100 分评分卡，大家可以到网站查看。我们下期继续。</p>
+<h3>本期参考论文清单</h3>
+<p>[82分 · ECCV 2026] LingBot-Map：把 SLAM 式状态管理写进 Transformer 的流式 3D 重建</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2604-14141.html">https://brief.egguo.com/articles/rsi-2604-14141.html</a></p>
+<p>[69分] Claw-Eval：用轨迹证据重构Agent评测可信度</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2604-06132.html">https://brief.egguo.com/articles/rsi-2604-06132.html</a></p>
+<p>[70分] Mobile-Agent-v3.5：多平台GUI Agent基座</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-16855.html">https://brief.egguo.com/articles/rsi-2602-16855.html</a></p>
+<p>[68分] Harness VLA：冻结策略变可重试接触原语</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2607-08448.html">https://brief.egguo.com/articles/rsi-2607-08448.html</a></p>
+<p>[68分] 奖励外推让 OPD 越过教师边界</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-12125.html">https://brief.egguo.com/articles/rsi-2602-12125.html</a></p>
+<p>[69分] AgentLeak：多智能体隐私泄露藏在内部通道</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-11510.html">https://brief.egguo.com/articles/rsi-2602-11510.html</a></p>
+<p>[71分] ABot-M0：把动作预测改写为流形投影</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2602-11236.html">https://brief.egguo.com/articles/rsi-2602-11236.html</a></p>
+<p>[71分] FrontierCS 2：让 Agent 重写论文贡献并超越作者代码</p>
+<p>🔗 <a href="https://brief.egguo.com/articles/rsi-2610-29932.html">https://brief.egguo.com/articles/rsi-2610-29932.html</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1224</itunes:duration>
+    </item>
+    <item>
       <title>对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">ep148-dual-20261207.mp3</guid>
