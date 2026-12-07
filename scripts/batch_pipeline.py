@@ -36,9 +36,58 @@ NOTE_DIR = Path.home() / "Library/Mobile Documents/iCloud~md~obsidian/Documents/
 EPISODES_DIR = PODCAST_DIR / "episodes"
 
 PODCAST_BRIDGE = Path.home() / ".hermes/skills/podcast/podcast-bridge"
+PODCAST_PIPELINE = Path.home() / ".hermes/skills/podcast/podcast-pipeline"
+CODEBUDDY_WRITER = PODCAST_PIPELINE / "scripts" / "codebuddy_writer.py"
 TRANSCRIBE_PY = PODCAST_BRIDGE / "transcribe.py"
 DOWNLOAD_PY = PODCAST_DIR / "scripts/download_episode.py"
 VENV_PYTHON = PODCAST_BRIDGE / "venv" / "bin" / "python3"
+
+# Strict codebuddy-cost-saver routing: 0.00x free default, optional low-tier upgrades only
+ALLOWED_TIERS = ("free", "standard", "deep")
+ALLOWED_MODELS = ("hy4flash-free", "hy4flash", "deepseek-v4.1-flash", "hy4std")
+
+
+def _read_transcript_files(transcript_path, max_chars):
+    """Support both single transcript file and comma-separated 上集/下集 paths."""
+    parts = [p.strip() for p in str(transcript_path).split(",") if p.strip()]
+    chunks = []
+    for raw in parts:
+        p = Path(raw)
+        if not p.is_absolute():
+            p = PODCAST_DIR / raw
+        if not p.exists():
+            raise FileNotFoundError(f"Transcript not found: {p}")
+        text = p.read_text(encoding="utf-8", errors="replace")
+        chunks.append(f"=== {p.name} ===\n{text}" if len(parts) > 1 else text)
+    combined = "\n\n".join(chunks)
+    if len(combined) > max_chars:
+        combined = combined[:max_chars] + f"\n\n... (转录过长，已截取前{max_chars}字)"
+    return combined
+
+
+def _run_codebuddy_writer(prompt_path, output_path, tier="free", model=None, dry_run=False):
+    """Invoke codebuddy_writer.py in pure-text no-session mode (0.00x default)."""
+    if model and model not in ALLOWED_MODELS:
+        raise ValueError(
+            f"Model {model!r} is forbidden by codebuddy-cost-saver policy. Allowed: {ALLOWED_MODELS}"
+        )
+    cmd = [
+        sys.executable,
+        str(CODEBUDDY_WRITER),
+        "--mode", "prompt-file",
+        "--input", str(prompt_path),
+        "--output", str(output_path),
+        "--tier", tier,
+        "--max-chars", "0",
+    ]
+    if model:
+        cmd.extend(["--model", model])
+    if dry_run:
+        cmd.append("--preview-only")
+    res = subprocess.run(cmd, capture_output=True, text=True, timeout=420)
+    if res.returncode != 0:
+        raise RuntimeError(f"codebuddy_writer failed: {res.stderr[-1000:] or res.stdout[-1000:]}")
+    return json.loads(res.stdout)
 
 # --- DB ---
 def init_db():
@@ -148,23 +197,18 @@ def step_transcribe(ep_number, audio_path):
     return False, result.stderr
 
 
-def step_generate_script(ep_number, transcript_path):
+def step_generate_script(ep_number, transcript_path, tier="free", model=None, prompt_only=False, dry_run=False):
     """
     LLM改稿：转录文本 → 双人对话稿
-    这里调用 delegate_task 让子 agent 处理
+    默认调用 codebuddy_writer.py（hy4flash-free 0.00x，--tools "" --no-session-persistence），
+    超长/高要求稿件可通过 --tier deep 升档至 hy4std（0.29x），禁止高价旗舰模型兜底。
     """
     SCRIPT_DIR.mkdir(parents=True, exist_ok=True)
     output_path = SCRIPT_DIR / f"ep{ep_number}_script.md"
     
-    # Read transcript
-    with open(transcript_path, 'r', encoding='utf-8') as f:
-        transcript = f.read()
+    transcript = _read_transcript_files(transcript_path, max_chars=50000)
     
-    # Truncate if too long (keep first 50K chars for context)
-    if len(transcript) > 50000:
-        transcript = transcript[:50000] + "\n\n... (转录过长，已截取前5万字)"
-    
-    # Build prompt for sub-agent
+    # Build prompt
     prompt = f"""你是蛋播的写稿 AI。请将以下访谈转录改写成双人播客对话稿。
 
 ## 质量标准
@@ -196,37 +240,33 @@ G: 对，我先从一个生活场景说起...
 
 ---
 
-请输出完整的 H:/G: 对话稿，写入文件：{output_path}
+请直接输出完整的 H:/G: 对话稿正文（不要前言、不要解释、不要代码围栏）。
 """
     
-    # Write prompt to temp file for sub-agent
     prompt_path = SCRIPT_DIR / f"ep{ep_number}_prompt.txt"
     with open(prompt_path, 'w', encoding='utf-8') as f:
         f.write(prompt)
     
-    # Return the prompt path — actual LLM work done by parent orchestrator
-    return str(prompt_path)
+    if prompt_only:
+        return "script_pending", str(prompt_path)
+
+    _run_codebuddy_writer(prompt_path, output_path, tier=tier, model=model, dry_run=dry_run)
+    return ("script_dry_run" if dry_run else "script_done"), str(output_path)
 
 
-def step_generate_note(ep_number, transcript_path, script_path):
+def step_generate_note(ep_number, transcript_path, script_path, tier="free", model=None, prompt_only=False, dry_run=False):
     """
-    生成 Obsidian 学习笔记
+    生成 Obsidian 学习笔记（默认走 CodeBuddy hy4flash-free 0.00x，按需 --tier deep 升档 hy4std 0.29x）
     """
     NOTE_DIR.mkdir(parents=True, exist_ok=True)
     output_path = NOTE_DIR / f"ep{ep_number}_学习解读_{datetime.now().strftime('%Y-%m-%d')}.md"
     
-    # Read inputs
-    with open(transcript_path, 'r', encoding='utf-8') as f:
-        transcript = f.read()
+    transcript = _read_transcript_files(transcript_path, max_chars=30000)
     
     script_text = ""
-    if Path(script_path).exists():
+    if script_path and Path(script_path).exists():
         with open(script_path, 'r', encoding='utf-8') as f:
             script_text = f.read()
-    
-    # Truncate
-    if len(transcript) > 30000:
-        transcript = transcript[:30000] + "\n\n... (截取前3万字)"
     
     prompt = f"""你是蛋播的学习笔记撰写 AI。请根据以下转录和对话稿，撰写深度学习解读笔记。
 
@@ -290,14 +330,18 @@ def step_generate_note(ep_number, transcript_path, script_path):
 
 ---
 
-请输出完整的学习解读笔记，写入文件：{output_path}
+请直接输出完整的中文 Markdown 学习解读笔记（不要前言、不要解释、不要外层代码围栏）。
 """
     
     prompt_path = SCRIPT_DIR / f"ep{ep_number}_note_prompt.txt"
     with open(prompt_path, 'w', encoding='utf-8') as f:
         f.write(prompt)
     
-    return str(prompt_path)
+    if prompt_only:
+        return "note_pending", str(prompt_path)
+
+    _run_codebuddy_writer(prompt_path, output_path, tier=tier, model=model, dry_run=dry_run)
+    return ("note_dry_run" if dry_run else "noted"), str(output_path)
 
 
 def step_tts(ep_number, script_path):
@@ -366,11 +410,11 @@ def step_tts(ep_number, script_path):
 
 
 # --- Main Pipeline ---
-def run_pipeline(ep_numbers, skip_tts=False, skip_note=False):
+def run_pipeline(ep_numbers, skip_tts=False, skip_note=False, tier="free", model=None, prompt_only=False, dry_run=False):
     conn = get_db()
     
     print(f"{'='*60}")
-    print(f"蛋播批量管线 — 处理 {len(ep_numbers)} 期")
+    print(f"蛋播批量管线 — 处理 {len(ep_numbers)} 期 (LLM tier={tier}, model={model or 'auto'}, dry_run={dry_run})")
     print(f"{'='*60}")
     print()
     
@@ -415,19 +459,35 @@ def run_pipeline(ep_numbers, skip_tts=False, skip_note=False):
                 print(f"  ⚠️ 音频文件不存在，跳过")
                 continue
         
-        # Step 3: Generate Script (prompt for sub-agent)
-        if status == 'transcribed':
+        # Step 3: Generate Script via CodeBuddy free/low-cost CLI (0.00x default)
+        if status in ('transcribed', 'script_pending'):
             cur = conn.cursor()
             cur.execute("SELECT transcript_path FROM episodes WHERE ep_number = ?", (ep,))
             row = cur.fetchone()
             transcript_path = row['transcript_path'] if row else None
             
             if transcript_path:
-                prompt_path = step_generate_script(ep, transcript_path)
-                db_upsert_episode(conn, ep, status='script_pending', script_path=prompt_path)
-                print(f"  📝 改稿 prompt 已生成: {prompt_path}")
-                print(f"  ⚠️ 需要 LLM 处理改稿（由 orchestrator 执行）")
-                status = 'script_pending'
+                new_status, script_out = step_generate_script(
+                    ep, transcript_path, tier=tier, model=model, prompt_only=prompt_only, dry_run=dry_run
+                )
+                if not dry_run:
+                    db_upsert_episode(conn, ep, status=new_status, script_path=script_out)
+                print(f"  📝 改稿状态={new_status}: {script_out}")
+                status = new_status
+
+        # Step 3b: Generate Learning Note via CodeBuddy free/low-cost CLI
+        if not skip_note and status in ('script_done', 'tts_done'):
+            cur = conn.cursor()
+            cur.execute("SELECT transcript_path, script_path, note_path FROM episodes WHERE ep_number = ?", (ep,))
+            row = cur.fetchone()
+            if row and row['transcript_path'] and not row['note_path']:
+                note_status, note_out = step_generate_note(
+                    ep, row['transcript_path'], row['script_path'],
+                    tier=tier, model=model, prompt_only=prompt_only, dry_run=dry_run
+                )
+                if not dry_run and note_status == 'noted':
+                    db_upsert_episode(conn, ep, note_path=note_out)
+                print(f"  📚 笔记状态={note_status}: {note_out}")
         
         # Step 4: TTS
         if not skip_tts and status == 'script_done':
@@ -475,17 +535,31 @@ def show_status():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="蛋播批量管线")
+    parser = argparse.ArgumentParser(description="蛋播批量管线（本地0-Token ASR + CodeBuddy免费改稿）")
     parser.add_argument("--batch", type=str, help="逗号分隔期号")
     parser.add_argument("--status", action="store_true", help="查看状态")
     parser.add_argument("--skip-tts", action="store_true", help="跳过 TTS")
     parser.add_argument("--skip-note", action="store_true", help="跳过笔记")
+    parser.add_argument("--tier", default="free", choices=list(ALLOWED_TIERS),
+                        help="CodeBuddy 省 Token 档位：free=hy4flash-free(0.00x), standard=deepseek-v4.1-flash(0.11x), deep=hy4std(0.29x)")
+    parser.add_argument("--model", choices=list(ALLOWED_MODELS),
+                        help="显式指定白名单内 CodeBuddy 低成本模型（覆盖 --tier）")
+    parser.add_argument("--prompt-only", action="store_true", help="仅生成 prompt 文件，不调用 CodeBuddy")
+    parser.add_argument("--dry-run", action="store_true", help="仅做 0-Token 演练，不写库不覆盖成品")
     args = parser.parse_args()
     
     if args.status:
         show_status()
     elif args.batch:
         eps = [int(e.strip()) for e in args.batch.split(",")]
-        run_pipeline(eps, skip_tts=args.skip_tts, skip_note=args.skip_note)
+        run_pipeline(
+            eps,
+            skip_tts=args.skip_tts,
+            skip_note=args.skip_note,
+            tier=args.tier,
+            model=args.model,
+            prompt_only=args.prompt_only,
+            dry_run=args.dry_run,
+        )
     else:
         parser.print_help()
