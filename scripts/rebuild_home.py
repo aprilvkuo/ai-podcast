@@ -138,19 +138,37 @@ TAIL = """  <div class="no-results" id="noResults">🔍 无匹配结果</div>
   <audio id="audio" controls></audio>
 </div>
 <script>
+let activeBtn = null;
 function playEp(btn, url) {
   if (!url) { return; }
   const player = document.getElementById('player');
   const audio = document.getElementById('audio');
   const pTitle = document.getElementById('p-title');
+  // 点当前节目的按钮：只暂停/继续，不重新设置 src（重设 src 会把进度归零）
+  if (activeBtn === btn) {
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+    return;
+  }
   const title = btn.closest('.ep').querySelector('.ep-title').textContent;
   document.querySelectorAll('.play-btn').forEach(b => { b.classList.remove('playing'); b.textContent = '▶'; });
-  btn.classList.add('playing'); btn.textContent = '⏸';
+  activeBtn = null;
   pTitle.textContent = title;
   audio.src = url;
+  activeBtn = btn;
+  btn.classList.add('playing'); btn.textContent = '⏸';
   player.classList.add('show');
   audio.play();
 }
+// 底部原生控件的播放/暂停/结束状态同步回节目卡片
+document.getElementById('audio').addEventListener('play', () => {
+  if (activeBtn) { activeBtn.classList.add('playing'); activeBtn.textContent = '⏸'; }
+});
+document.getElementById('audio').addEventListener('pause', () => {
+  if (activeBtn) { activeBtn.classList.remove('playing'); activeBtn.textContent = '▶'; }
+});
+document.getElementById('audio').addEventListener('ended', () => {
+  if (activeBtn) { activeBtn.classList.remove('playing'); activeBtn.textContent = '▶'; }
+});
 function copyRSS() {
   const url = 'https://aprilvkuo.github.io/ai-podcast//feed.rss';
   navigator.clipboard.writeText(url).then(() => {
