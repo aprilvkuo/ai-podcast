@@ -2452,6 +2452,51 @@
       </content:encoded>
       <itunes:duration>699</itunes:duration>
     </item>
+<item>
+      <title>Organon：用 DeepSeek Harness 让搜索策略在运行中自我改写</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">organon-recursive-self-improving-agents-2610-33046-dual-20261029.mp3</guid>
+      <pubDate>Thu, 29 Oct 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/organon-recursive-self-improving-agents-2610-33046-dual-20261029.mp3" length="3963260" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 Organon 如何借助 DeepSeek Harness 的五类可替换 Provider 做运行时自改进、Worker 与 Optimizer 如何分工，以及实验结果与 RSI 因果证据的边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/organon-recursive-self-improving-agents-2610-33046.html">https://daily.egguo.com/articles/organon-recursive-self-improving-agents-2610-33046.html</a></blockquote>
+<p>解读 Organon 如何借助 DeepSeek Harness 的五类可替换 Provider 做运行时自改进、Worker 与 Optimizer 如何分工，以及实验结果与 RSI 因果证据的边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>660</itunes:duration>
+    </item>
+<item>
+      <title>GEAR 解读：像搭积木一样组织可替换的 RSI 搜索策略</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">gear-general-evolutionary-architecture-harness-2026-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/gear-general-evolutionary-architecture-harness-2026-dual-20261104.mp3" length="2853740" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于 GEAR 官方预印本与开源项目解读双层优化、可替换策略、版本化证据和同模型实验；明确暂无 arXiv 编号。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/gear-general-evolutionary-architecture-harness-2026.html">https://daily.egguo.com/articles/gear-general-evolutionary-architecture-harness-2026.html</a></blockquote>
+<p>基于 GEAR 官方预印本与开源项目解读双层优化、可替换策略、版本化证据和同模型实验；明确暂无 arXiv 编号。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>475</itunes:duration>
+    </item>
+<item>
+      <title>ScienceFlow 解读：AI 科研要保存可执行状态，而非聊天摘要</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">scienceflow-executable-state-long-horizon-2608-14354-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/scienceflow-executable-state-long-horizon-2608-14354-dual-20261104.mp3" length="2502092" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ScienceFlow 用可恢复工作空间和 ESTRA 重锚定管理长时间研究，重点分析预算、检查点和 70.22% Any-Medal 的实验条件。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/scienceflow-executable-state-long-horizon-2608-14354.html">https://daily.egguo.com/articles/scienceflow-executable-state-long-horizon-2608-14354.html</a></blockquote>
+<p>ScienceFlow 用可恢复工作空间和 ESTRA 重锚定管理长时间研究，重点分析预算、检查点和 70.22% Any-Medal 的实验条件。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>416</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
