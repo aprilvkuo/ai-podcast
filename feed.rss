@@ -52,6 +52,156 @@
       </content:encoded>
       <itunes:duration>603</itunes:duration>
     </item>
+<item>
+      <title>Fast-WAM：训练时建世界，推理时直出动作</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-16666-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-16666-dual-20261206.mp3" length="3314828" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Fast-WAM 将视频预测目标保留在训练阶段、推理时直接从 latent world representation 生成动作，作者自报 190ms 实时延迟且保持竞争力；当前仅基于摘要与局部正文，完整成绩和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-16666.html">https://daily.egguo.com/articles/rsi-2603-16666.html</a></blockquote>
+<p>Fast-WAM 将视频预测目标保留在训练阶段、推理时直接从 latent world representation 生成动作，作者自报 190ms 实时延迟且保持竞争力；当前仅基于摘要与局部正文，完整成绩和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>552</itunes:duration>
+    </item>
+<item>
+      <title>长 CoT SFT 的泛化并非缺席：条件化解释</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-06628-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-06628-dual-20261206.mp3" length="3303740" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>在长 CoT reasoning SFT 中，跨域泛化取决于训练时长、数据质量/结构与基模能力，并伴随安全退化；开源代码与 COLM 2026 信号增强可信度，但完整实验仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-06628.html">https://daily.egguo.com/articles/rsi-2604-06628.html</a></blockquote>
+<p>在长 CoT reasoning SFT 中，跨域泛化取决于训练时长、数据质量/结构与基模能力，并伴随安全退化；开源代码与 COLM 2026 信号增强可信度，但完整实验仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>550</itunes:duration>
+    </item>
+<item>
+      <title>旧观察遮蔽的双刃剑：搜索代理适用边界图</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-00408-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-00408-dual-20261206.mp3" length="2937548" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文用多模型、多检索器和离线/在线基准绘制 observation masking 的收益边界，指出其收益取决于检索召回与模型过滤能力的交互；当前仅基于摘要与局部正文核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-00408.html">https://daily.egguo.com/articles/rsi-2606-00408.html</a></blockquote>
+<p>论文用多模型、多检索器和离线/在线基准绘制 observation masking 的收益边界，指出其收益取决于检索召回与模型过滤能力的交互；当前仅基于摘要与局部正文核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>489</itunes:duration>
+    </item>
+<item>
+      <title>PostTrainBench：Agent 自动化后训练首测</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-08640-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-08640-dual-20261206.mp3" length="4118780" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>PostTrainBench用单H100十小时约束评测LLM Agent自主后训练；最佳Agent总体落后官方instruct模型，但在BFCL等窄任务可反超，并暴露奖励黑客风险。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-08640.html">https://daily.egguo.com/articles/rsi-2603-08640.html</a></blockquote>
+<p>PostTrainBench用单H100十小时约束评测LLM Agent自主后训练；最佳Agent总体落后官方instruct模型，但在BFCL等窄任务可反超，并暴露奖励黑客风险。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>686</itunes:duration>
+    </item>
+<item>
+      <title>IndexCache：跨层复用索引，削掉 DSA 的隐藏二次瓶颈</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-12201-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-12201-dual-20261206.mp3" length="3364220" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>IndexCache 让 DSA 的多数层复用少数 Full 层的 top-k 索引，以减少 indexer 成本；材料显示移除 75% indexer 后近乎无损并加速，但完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-12201.html">https://daily.egguo.com/articles/rsi-2603-12201.html</a></blockquote>
+<p>IndexCache 让 DSA 的多数层复用少数 Full 层的 top-k 索引，以减少 indexer 成本；材料显示移除 75% indexer 后近乎无损并加速，但完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>560</itunes:duration>
+    </item>
+<item>
+      <title>DeepSeek-V4：百万上下文的效率工程</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-19348-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-19348-dual-20261206.mp3" length="3943244" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 DeepSeek-V4 的百万 token 长上下文架构：CSA/HCA、mHC、Muon 与 MoE 工程协同，并核查开源、引用和审稿边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-19348.html">https://daily.egguo.com/articles/rsi-2606-19348.html</a></blockquote>
+<p>解读 DeepSeek-V4 的百万 token 长上下文架构：CSA/HCA、mHC、Muon 与 MoE 工程协同，并核查开源、引用和审稿边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>657</itunes:duration>
+    </item>
+<item>
+      <title>Gemma 4：原生多模态与推理效率的新平衡</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2607-02770-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-02770-dual-20261206.mp3" length="4485548" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Gemma 4 将原生多模态、思考模式与 KV Cache/MTP/QAT 效率优化整合到开放权重模型族，作者报告多项基准和 Arena 竞争力；完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2607-02770.html">https://daily.egguo.com/articles/rsi-2607-02770.html</a></blockquote>
+<p>Gemma 4 将原生多模态、思考模式与 KV Cache/MTP/QAT 效率优化整合到开放权重模型族，作者报告多项基准和 Arena 竞争力；完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>747</itunes:duration>
+    </item>
+<item>
+      <title>BitVLA：把机器人VLA压到三值权重的部署路线</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2506-07530-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-07530-dual-20261206.mp3" length="4039292" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>BitVLA把1-bit LLM、量化视觉编码器与蒸馏式对齐接入机器人VLA训练，在材料报告中实现约1.4GB内存与4.4×加速，但完整实验和独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2506-07530.html">https://daily.egguo.com/articles/rsi-2506-07530.html</a></blockquote>
+<p>BitVLA把1-bit LLM、量化视觉编码器与蒸馏式对齐接入机器人VLA训练，在材料报告中实现约1.4GB内存与4.4×加速，但完整实验和独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>673</itunes:duration>
+    </item>
+<item>
+      <title>RL 何时真正提升推理：三阶段训练的可控证据</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2512-07783-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2512-07783-dual-20261206.mp3" length="4753100" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>受控合成实验显示，RL 只有在预训练留下空间且数据命中能力边缘时才带来真实推理增益，mid-training 与过程奖励是关键杠杆。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2512-07783.html">https://daily.egguo.com/articles/rsi-2512-07783.html</a></blockquote>
+<p>受控合成实验显示，RL 只有在预训练留下空间且数据命中能力边缘时才带来真实推理增益，mid-training 与过程奖励是关键杠杆。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>792</itunes:duration>
+    </item>
+<item>
+      <title>灵活性陷阱：dLLM 推理不是越自由越好</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-15165-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-15165-dual-20261206.mp3" length="3203372" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部正文，解读作者如何用 Pass@k、解覆盖和 AR scaffold + GRPO 论证任意顺序生成会压缩 dLLM 推理潜力，并核查开源与引用信号。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-15165.html">https://daily.egguo.com/articles/rsi-2601-15165.html</a></blockquote>
+<p>基于局部正文，解读作者如何用 Pass@k、解覆盖和 AR scaffold + GRPO 论证任意顺序生成会压缩 dLLM 推理潜力，并核查开源与引用信号。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>533</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
