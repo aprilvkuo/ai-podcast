@@ -7,7 +7,24 @@
     <itunes:author>Egg</itunes:author>
     <description>Egg 的 AI 技术播客，用类比和原理剖析理解前沿技术</description>
     <itunes:image href="https://aprilvkuo.github.io/ai-podcast//cover.jpg"/>
-    <item>
+  <item>
+      <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2610-18010-dual-20261211.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/rsi-2610-18010-dual-20261211.mp3" length="4952252" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Fish Audio Drama 3 是 35B MoE 语音生成模型，通过 hybrid linear-attention backbone、codebook-MTP decoder 和单一奖励模型 GRPO，实现多轮修改、多角色配音、infilling 编辑与流式合成，已开源权重但尚未经同行评审。</description>
+      <content:encoded>
+<![CDATA[<blockquote>来源：每日观察 · 重点论文解读 · 2026-12-11</blockquote>
+<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2610-18010.html">https://daily.egguo.com/articles/rsi-2610-18010.html</a></blockquote>
+<hr/>
+<p>Fish Audio Drama 3 是 35B MoE 语音生成模型，通过 hybrid linear-attention backbone、codebook-MTP decoder 和单一奖励模型 GRPO，实现多轮修改、多角色配音、infilling 编辑与流式合成，已开源权重但尚未经同行评审。</p>
+<p>🎧 本期为双人对话解读版（hy4flash-free 写稿 + edge-tts 合成），完整论证与证据细节请看原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>597</itunes:duration>
+    </item>
+  <item>
       <title>2026 Agent 与 Harness 工程年度路线图速听：从「重脚手架堆叠」到「极简原语、文件记忆与执行契约」</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">col-agent-20261207.mp3</guid>
