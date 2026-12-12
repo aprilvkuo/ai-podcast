@@ -2497,6 +2497,156 @@
       </content:encoded>
       <itunes:duration>416</itunes:duration>
     </item>
+<item>
+      <title>直接语料交互：把 agent 检索接口做细</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-05242-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-05242-dual-20261206.mp3" length="4119500" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出DCI，让agent用grep/file read/shell直接操作raw corpus，替代固定top-k检索；自报在多类任务提升准确率并降成本，外部有代码与引用信号但无公开审稿与独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-05242.html">https://daily.egguo.com/articles/rsi-2605-05242.html</a></blockquote>
+<p>论文提出DCI，让agent用grep/file read/shell直接操作raw corpus，替代固定top-k检索；自报在多类任务提升准确率并降成本，外部有代码与引用信号但无公开审稿与独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>686</itunes:duration>
+    </item>
+<item>
+      <title>SkillOpt：把 Agent Skill 当作可训练外部状态</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-23904-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-23904-dual-20261206.mp3" length="3094508" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>SkillOpt 将冻结 Agent 的 skill 文档作为外部状态，用轨迹编辑、预算约束、验证门与拒绝缓存做可控文本优化；证据以作者自报为主，外部信号显示高关注但复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-23904.html">https://daily.egguo.com/articles/rsi-2605-23904.html</a></blockquote>
+<p>SkillOpt 将冻结 Agent 的 skill 文档作为外部状态，用轨迹编辑、预算约束、验证门与拒绝缓存做可控文本优化；证据以作者自报为主，外部信号显示高关注但复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>515</itunes:duration>
+    </item>
+<item>
+      <title>EvoCUA：让 GUI Agent 从静态模仿走向可验证经验进化</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-15876-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-15876-dual-20261206.mp3" length="3117116" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>EvoCUA 以可验证合成任务、大规模异步 sandbox rollout 与迭代经验学习构建 GUI Agent 自进化闭环；OSWorld 自报 56.7%，完整实验与独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-15876.html">https://daily.egguo.com/articles/rsi-2601-15876.html</a></blockquote>
+<p>EvoCUA 以可验证合成任务、大规模异步 sandbox rollout 与迭代经验学习构建 GUI Agent 自进化闭环；OSWorld 自报 56.7%，完整实验与独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>519</itunes:duration>
+    </item>
+<item>
+      <title>ReTool：让数学模型学会策略性调用代码解释器</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2504-11536-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2504-11536-dual-20261206.mp3" length="4422476" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ReTool 将代码解释器执行嵌入 PPO rollout，用答案奖励学习工具调用时机；AIME 自报成绩领先，但完整实验与独立复现仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2504-11536.html">https://daily.egguo.com/articles/rsi-2504-11536.html</a></blockquote>
+<p>ReTool 将代码解释器执行嵌入 PPO rollout，用答案奖励学习工具调用时机；AIME 自报成绩领先，但完整实验与独立复现仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>737</itunes:duration>
+    </item>
+<item>
+      <title>Kimi K2.5：视觉智能体的并行编排</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-02276-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-02276-dual-20261206.mp3" length="4503260" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Kimi K2.5 将文本-视觉联合训练与并行智能体编排结合，作者称在多模态、推理和广搜任务上提升；材料仅局部可核验，仍缺独立复现与算力公平性证据。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-02276.html">https://daily.egguo.com/articles/rsi-2602-02276.html</a></blockquote>
+<p>Kimi K2.5 将文本-视觉联合训练与并行智能体编排结合，作者称在多模态、推理和广搜任务上提升；材料仅局部可核验，仍缺独立复现与算力公平性证据。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>750</itunes:duration>
+    </item>
+<item>
+      <title>GLM-5：DSA 与异步 RL 驱动 Agentic Engineering</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-15763-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-15763-dual-20261206.mp3" length="5655980" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>GLM-5 以 DSA、参数共享 MTP、异步 RL 基础设施与 Agent RL 提升长上下文编码代理能力；局部正文显示多项自报 SOTA，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-15763.html">https://daily.egguo.com/articles/rsi-2602-15763.html</a></blockquote>
+<p>GLM-5 以 DSA、参数共享 MTP、异步 RL 基础设施与 Agent RL 提升长上下文编码代理能力；局部正文显示多项自报 SOTA，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>942</itunes:duration>
+    </item>
+<item>
+      <title>SWE-Bench Pro：把 Agent 评测推向企业级长程任务</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2509-16941-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2509-16941-dual-20261206.mp3" length="3891260" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 SWE-Bench Pro 如何以 copyleft 与私有商业代码构建抗污染、长程多文件 Agent 评测，并核查证据边界与局限。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2509-16941.html">https://daily.egguo.com/articles/rsi-2509-16941.html</a></blockquote>
+<p>解读 SWE-Bench Pro 如何以 copyleft 与私有商业代码构建抗污染、长程多文件 Agent 评测，并核查证据边界与局限。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>648</itunes:duration>
+    </item>
+<item>
+      <title>OpenRSI 解读：可执行 AI4AI 的 Gym、RL 与 Evo 闭环</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">openrsi-frontis-ma1-executable-ai4ai-2607-28568-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/openrsi-frontis-ma1-executable-ai4ai-2607-28568-dual-20261104.mp3" length="2893628" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 OpenMLE 的可验证任务、四种演化算子、Frontis-MA1 模型训练及 MLE-bench/NatureBench 验证，讨论对 Kaggle RSI 的借鉴。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/openrsi-frontis-ma1-executable-ai4ai-2607-28568.html">https://daily.egguo.com/articles/openrsi-frontis-ma1-executable-ai4ai-2607-28568.html</a></blockquote>
+<p>解读 OpenMLE 的可验证任务、四种演化算子、Frontis-MA1 模型训练及 MLE-bench/NatureBench 验证，讨论对 Kaggle RSI 的借鉴。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>482</itunes:duration>
+    </item>
+<item>
+      <title>UI-Venus-1.5：中训、在线 RL 与合并打造单 Agent</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-09082-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-09082-dual-20261206.mp3" length="4222892" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文称 GUI Agent 通过 10B-token 中训、全轨迹在线 RL 与模型合并实现统一端到端系统；外部信号支持开源活跃度，但缺公开审稿与独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-09082.html">https://daily.egguo.com/articles/rsi-2602-09082.html</a></blockquote>
+<p>论文称 GUI Agent 通过 10B-token 中训、全轨迹在线 RL 与模型合并实现统一端到端系统；外部信号支持开源活跃度，但缺公开审稿与独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>703</itunes:duration>
+    </item>
+<item>
+      <title>MMSkills：把视觉证据写进可复用技能包</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-13527-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-13527-dual-20261206.mp3" length="3561932" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>提出状态条件化的多模态技能包与分支加载机制，把文本过程、状态卡和关键帧绑定用于视觉决策；当前材料缺完整实验数值。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-13527.html">https://daily.egguo.com/articles/rsi-2605-13527.html</a></blockquote>
+<p>提出状态条件化的多模态技能包与分支加载机制，把文本过程、状态卡和关键帧绑定用于视觉决策；当前材料缺完整实验数值。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>593</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
