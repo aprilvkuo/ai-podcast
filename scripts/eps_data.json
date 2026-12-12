@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-26650-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:24",
+    "title": "CAT-Q：512样本把LLM压成1.58比特",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "CAT-Q以512个校准样本和三值权重量化替代昂贵QAT，论文称在1.7B-235B模型上显著降低量化成本；证据仍以局部正文和外部信号为主。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2606-26650.html\">https://daily.egguo.com/articles/rsi-2606-26650.html</a></blockquote>\n<p>CAT-Q以512个校准样本和三值权重量化替代昂贵QAT，论文称在1.7B-235B模型上显著降低量化成本；证据仍以局部正文和外部信号为主。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-24597-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",

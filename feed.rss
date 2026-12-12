@@ -3217,6 +3217,21 @@
       </content:encoded>
       <itunes:duration>779</itunes:duration>
     </item>
+<item>
+      <title>CAT-Q：512样本把LLM压成1.58比特</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-26650-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-26650-dual-20261206.mp3" length="3385532" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>CAT-Q以512个校准样本和三值权重量化替代昂贵QAT，论文称在1.7B-235B模型上显著降低量化成本；证据仍以局部正文和外部信号为主。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-26650.html">https://daily.egguo.com/articles/rsi-2606-26650.html</a></blockquote>
+<p>CAT-Q以512个校准样本和三值权重量化替代昂贵QAT，论文称在1.7B-235B模型上显著降低量化成本；证据仍以局部正文和外部信号为主。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>564</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
