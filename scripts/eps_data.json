@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-14141-dual-20261207.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-07",
+    "dur": "06:10",
+    "title": "LingBot-Map：把 SLAM 式状态管理写进 Transformer 的流式 3D 重建",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "LingBot-Map 用 anchor context、pose-reference window 与 trajectory memory 组成 GCA，在因果视频流中前馈估计位姿和深度；作者自报长序列实时重建，但缺同行评审与完整表格核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-14141.html\">https://daily.egguo.com/articles/rsi-2604-14141.html</a></blockquote>\n<p>LingBot-Map 用 anchor context、pose-reference window 与 trajectory memory 组成 GCA，在因果视频流中前馈估计位姿和深度；作者自报长序列实时重建，但缺同行评审与完整表格核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-09312-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
