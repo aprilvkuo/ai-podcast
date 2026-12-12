@@ -3232,6 +3232,21 @@
       </content:encoded>
       <itunes:duration>564</itunes:duration>
     </item>
+<item>
+      <title>DeepConf：用局部置信度裁剪测试时推理</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2508-15260-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-15260-dual-20261206.mp3" length="3876716" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>面向 self-consistency 的算力浪费与边际收益递减，DeepConf 用局部置信度过滤、加权投票与在线早停提升 reasoning 测试时效率；当前仅局部页面，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2508-15260.html">https://daily.egguo.com/articles/rsi-2508-15260.html</a></blockquote>
+<p>面向 self-consistency 的算力浪费与边际收益递减，DeepConf 用局部置信度过滤、加权投票与在线早停提升 reasoning 测试时效率；当前仅局部页面，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>646</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>

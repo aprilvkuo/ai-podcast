@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-15260-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:46",
+    "title": "DeepConf：用局部置信度裁剪测试时推理",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "面向 self-consistency 的算力浪费与边际收益递减，DeepConf 用局部置信度过滤、加权投票与在线早停提升 reasoning 测试时效率；当前仅局部页面，完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2508-15260.html\">https://daily.egguo.com/articles/rsi-2508-15260.html</a></blockquote>\n<p>面向 self-consistency 的算力浪费与边际收益递减，DeepConf 用局部置信度过滤、加权投票与在线早停提升 reasoning 测试时效率；当前仅局部页面，完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-26650-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
