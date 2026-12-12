@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-15330-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "13:00",
+    "title": "Xiaomi-Robotics-1：10万小时真实轨迹扩展VLA",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于10万小时UMI真实轨迹与自动状态转移标注，Xiaomi-Robotics-1用VLM+DiT的MoT架构训练VLA，并在多基准自报SOTA；当前仅局部材料可核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2607-15330.html\">https://daily.egguo.com/articles/rsi-2607-15330.html</a></blockquote>\n<p>基于10万小时UMI真实轨迹与自动状态转移标注，Xiaomi-Robotics-1用VLM+DiT的MoT架构训练VLA，并在多基准自报SOTA；当前仅局部材料可核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-26752-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:59",
+    "title": "GLM-5V-Turbo：原生多模态 Agent 的工程化路线",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文/作者自报将视觉感知嵌入多模态 Agent 的推理、工具调用与执行链路，外部信号显示有代码与引用热度，但仅局部页面可核验，暂无公开审稿或独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-26752.html\">https://daily.egguo.com/articles/rsi-2604-26752.html</a></blockquote>\n<p>论文/作者自报将视觉感知嵌入多模态 Agent 的推理、工具调用与执行链路，外部信号显示有代码与引用热度，但仅局部页面可核验，暂无公开审稿或独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-18518-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:28",
+    "title": "UDM-GRPO：用最终样本稳定离散扩散 RL",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于摘要与局部正文解读 UDM-GRPO：以最终 clean sample 为 action、用 forward-process 重建轨迹，并辅以 Reduced-Step 与 CFG-Free；作者自报多项 T2I 指标大幅提升，完整实验仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-18518.html\">https://daily.egguo.com/articles/rsi-2604-18518.html</a></blockquote>\n<p>基于摘要与局部正文解读 UDM-GRPO：以最终 clean sample 为 action、用 forward-process 重建轨迹，并辅以 Reduced-Step 与 CFG-Free；作者自报多项 T2I 指标大幅提升，完整实验仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-03786-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:58",
+    "title": "AOrchestra：按需生成专用子智能体的编排框架",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "AOrchestra 将子智能体建模为 Instruction、Context、Tools、Model 四元组，由编排器按需生成执行器；材料显示有 ICML 2026、代码与多源引用信号，但完整实验仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-03786.html\">https://daily.egguo.com/articles/rsi-2602-03786.html</a></blockquote>\n<p>AOrchestra 将子智能体建模为 Instruction、Context、Tools、Model 四元组，由编排器按需生成执行器；材料显示有 ICML 2026、代码与多源引用信号，但完整实验仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2410-04444-dual-20261207.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-07",
+    "dur": "10:09",
+    "title": "Gödel Agent：让 Agent 连自己的学习算法也一起改写",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文提出让 LLM Agent 在运行时读取并改写自身代码与学习算法的 self-referential 框架，作者自报可递归自我改进，但完整实验与审稿证据仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2410-04444.html\">https://daily.egguo.com/articles/rsi-2410-04444.html</a></blockquote>\n<p>论文提出让 LLM Agent 在运行时读取并改写自身代码与学习算法的 self-referential 框架，作者自报可递归自我改进，但完整实验与审稿证据仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-03269-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "15:30",
+    "title": "RLDX-1：把 VLA 推向功能型灵巧操作",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "RLDX-1 将运动感知、长期记忆与物理感知统一进 VLA，并通过合成数据、三阶段训练和推理优化提升真实灵巧操作表现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-03269.html\">https://daily.egguo.com/articles/rsi-2605-03269.html</a></blockquote>\n<p>RLDX-1 将运动感知、长期记忆与物理感知统一进 VLA，并通过合成数据、三阶段训练和推理优化提升真实灵巧操作表现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-14268-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:21",
+    "title": "HY-World 2.0：生成与重建合流的开源3D世界模型",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "解读HY-World 2.0如何用四阶段管线统一3D世界生成与重建，并审视其自报SOTA、开源证据与实验边界。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-14268.html\">https://daily.egguo.com/articles/rsi-2604-14268.html</a></blockquote>\n<p>解读HY-World 2.0如何用四阶段管线统一3D世界生成与重建，并审视其自报SOTA、开源证据与实验边界。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-00729-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "07:04",
+    "title": "Qwen3-Coder-Next：小激活编码智能体的可验证训练路线",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "解读 Qwen3-Coder-Next 如何以 80B 总参数、3B 激活的 MoE 和大规模可验证智能体训练提升编码代理能力，并核查其证据边界与落地价值。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-00729.html\">https://daily.egguo.com/articles/rsi-2603-00729.html</a></blockquote>\n<p>解读 Qwen3-Coder-Next 如何以 80B 总参数、3B 激活的 MoE 和大规模可验证智能体训练提升编码代理能力，并核查其证据边界与落地价值。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-30320-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "14:41",
+    "title": "Qwen3.8-Flash-Next：效率、稳定性联合设计",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "局部页面显示，Flash-Next以GDN/QSA混合、Gated Residual与离卡n-gram embedding联合优化质量、成本和稳定性；完整实验仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2608-30320.html\">https://daily.egguo.com/articles/rsi-2608-30320.html</a></blockquote>\n<p>局部页面显示，Flash-Next以GDN/QSA混合、Gated Residual与离卡n-gram embedding联合优化质量、成本和稳定性；完整实验仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-13016-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:18",
+    "title": "重思 On-Policy Distillation：对齐比分数更关键",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "局部解读显示，OPD成败取决于师生思维模式兼容与新增能力；成功训练体现为高概率token逐步对齐，代码开源但完整实验仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-13016.html\">https://daily.egguo.com/articles/rsi-2604-13016.html</a></blockquote>\n<p>局部解读显示，OPD成败取决于师生思维模式兼容与新增能力；成功训练体现为高概率token逐步对齐，代码开源但完整实验仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2612-13684-dual-20261210.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-10",
