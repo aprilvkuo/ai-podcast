@@ -2152,6 +2152,156 @@
       </content:encoded>
       <itunes:duration>888</itunes:duration>
     </item>
+<item>
+      <title>Atria Dawn：可验证经验驱动的Agent研发协作</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2609-15818-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-15818-dual-20261206.mp3" length="3793628" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读Atria Dawn Preview以可验证经验管线训练744B MoE Agent，并用769条研发记录分析人机分工；结论受自报评测与局部页面限制。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2609-15818.html">https://daily.egguo.com/articles/rsi-2609-15818.html</a></blockquote>
+<p>解读Atria Dawn Preview以可验证经验管线训练744B MoE Agent，并用769条研发记录分析人机分工；结论受自报评测与局部页面限制。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>632</itunes:duration>
+    </item>
+<item>
+      <title>AREX-2：把长程反思内化进Agent</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2609-38288-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-38288-dual-20261206.mp3" length="4193372" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部页面解读：AREX-2用可执行环境中的长程反思轨迹训练27B Agent，自报在ML编程与深度研究基准提升；外部仅见代码与弱引用信号，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2609-38288.html">https://daily.egguo.com/articles/rsi-2609-38288.html</a></blockquote>
+<p>基于局部页面解读：AREX-2用可执行环境中的长程反思轨迹训练27B Agent，自报在ML编程与深度研究基准提升；外部仅见代码与弱引用信号，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>698</itunes:duration>
+    </item>
+<item>
+      <title>LeanWAM：边界锚定稀疏路由压缩 WAM 训练</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2612-02077-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2612-02077-dual-20261206.mp3" length="3231308" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>LeanWAM 让 WAM 训练中的 future tokens 只参与首尾少数层，保留 observation/action 全深度与原视频预测目标，自报训练 GFLOPs 最多降 2.04× 并提升成功率。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2612-02077.html">https://daily.egguo.com/articles/rsi-2612-02077.html</a></blockquote>
+<p>LeanWAM 让 WAM 训练中的 future tokens 只参与首尾少数层，保留 observation/action 全深度与原视频预测目标，自报训练 GFLOPs 最多降 2.04× 并提升成功率。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>538</itunes:duration>
+    </item>
+<item>
+      <title>形式化解题 FPS：答案与证明同被验证</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-04528-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-04528-dual-20261206.mp3" length="3182924" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 FPS/D-FPS 如何将未知答案与证明义务绑定，并用 RPE 与三个形式化基准评测解题能力。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-04528.html">https://daily.egguo.com/articles/rsi-2505-04528.html</a></blockquote>
+<p>解读 FPS/D-FPS 如何将未知答案与证明义务绑定，并用 RPE 与三个形式化基准评测解题能力。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>530</itunes:duration>
+    </item>
+<item>
+      <title>执行接地自动科研：从想法生成到可验证发现</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-14525-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-14525-dual-20261206.mp3" length="4966364" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文构建自然语言想法到代码补丁、GPU执行与反馈学习的自动科研闭环，在nanoGPT与GRPO环境中验证搜索有效，但RL出现模式坍缩，外部复现和审稿仍不足。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-14525.html">https://daily.egguo.com/articles/rsi-2601-14525.html</a></blockquote>
+<p>论文构建自然语言想法到代码补丁、GPU执行与反馈学习的自动科研闭环，在nanoGPT与GRPO环境中验证搜索有效，但RL出现模式坍缩，外部复现和审稿仍不足。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>827</itunes:duration>
+    </item>
+<item>
+      <title>错误上下文把推理拖向旧错：Contextual Drag 解读</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-04288-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-04288-dual-20261206.mp3" length="3225836" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文报告错误草稿会使 LLM 推理出现 10–20% 掉点与结构锚定，反馈和自查难以根除；当前仅基于摘要与局部页面解读。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-04288.html">https://daily.egguo.com/articles/rsi-2602-04288.html</a></blockquote>
+<p>论文报告错误草稿会使 LLM 推理出现 10–20% 掉点与结构锚定，反馈和自查难以根除；当前仅基于摘要与局部页面解读。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>537</itunes:duration>
+    </item>
+<item>
+      <title>让 Agent 学会设计自己的记忆架构</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-07755-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-07755-dual-20261206.mp3" length="4442204" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ALMA 用 Meta Agent 在代码空间自动搜索 Agentic Memory，声称在四个序贯决策域优于人工记忆；材料显示有开源代码与引用，但完整实验和公开审稿仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-07755.html">https://daily.egguo.com/articles/rsi-2602-07755.html</a></blockquote>
+<p>ALMA 用 Meta Agent 在代码空间自动搜索 Agentic Memory，声称在四个序贯决策域优于人工记忆；材料显示有开源代码与引用，但完整实验和公开审稿仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>740</itunes:duration>
+    </item>
+<item>
+      <title>奖励外推让 OPD 越过教师边界</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-12125-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-12125-dual-20261206.mp3" length="2295740" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文把 on-policy distillation 统一到 dense KL-constrained RL，并提出 G-OPD/ExOPD；局部材料显示 reward scaling&gt;1 可提升蒸馏，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-12125.html">https://daily.egguo.com/articles/rsi-2602-12125.html</a></blockquote>
+<p>论文把 on-policy distillation 统一到 dense KL-constrained RL，并提出 G-OPD/ExOPD；局部材料显示 reward scaling&gt;1 可提升蒸馏，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>382</itunes:duration>
+    </item>
+<item>
+      <title>PlanBench-XL：大规模工具生态中的长程规划压力测试</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-22388-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-22388-dual-20261206.mp3" length="2897516" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>PlanBench-XL构建327个零售任务与1665个工具的交互式基准，检验LLM Agent在部分可见、不可靠工具环境中的检索、推导与重规划能力；阻塞条件下性能显著下降。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-22388.html">https://daily.egguo.com/articles/rsi-2606-22388.html</a></blockquote>
+<p>PlanBench-XL构建327个零售任务与1665个工具的交互式基准，检验LLM Agent在部分可见、不可靠工具环境中的检索、推导与重规划能力；阻塞条件下性能显著下降。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>482</itunes:duration>
+    </item>
+<item>
+      <title>Harness VLA：冻结策略变可重试接触原语</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2607-08448-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-08448-dual-20261206.mp3" length="4126412" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Harness VLA 将冻结 VLA 封装为可重试接触原语，用任务轨迹与全局失败规则驱动固定解析原语编排，在扰动操作中报告显著提升，但当前材料仅能核验局部证据。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2607-08448.html">https://daily.egguo.com/articles/rsi-2607-08448.html</a></blockquote>
+<p>Harness VLA 将冻结 VLA 封装为可重试接触原语，用任务轨迹与全局失败规则驱动固定解析原语编排，在扰动操作中报告显著提升，但当前材料仅能核验局部证据。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>687</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
