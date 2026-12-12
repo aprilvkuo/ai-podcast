@@ -1252,6 +1252,156 @@
       </content:encoded>
       <itunes:duration>447</itunes:duration>
     </item>
+<item>
+      <title>Darwin Gödel Machine 解读：让 Agent 修改自身代码，但由实验证明有效</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">darwin-godel-machine-self-modifying-agents-2505-22954-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/darwin-godel-machine-self-modifying-agents-2505-22954-dual-20261104.mp3" length="2299196" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 Darwin Gödel Machine 的自修改代码与开放式归档搜索，区分经验验证与数学证明、基准收益与安全边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/darwin-godel-machine-self-modifying-agents-2505-22954.html">https://daily.egguo.com/articles/darwin-godel-machine-self-modifying-agents-2505-22954.html</a></blockquote>
+<p>解读 Darwin Gödel Machine 的自修改代码与开放式归档搜索，区分经验验证与数学证明、基准收益与安全边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>383</itunes:duration>
+    </item>
+<item>
+      <title>ShinkaEvolve 解读：少跑无效实验，才是代码进化的关键</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">shinkaevolve-sample-efficient-code-evolution-2509-19349-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/shinkaevolve-sample-efficient-code-evolution-2509-19349-dual-20261104.mp3" length="2986940" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解释 ShinkaEvolve 的父代选择、新颖性拒绝采样和多模型 Bandit，以及 150 次圆填充候选实验能说明什么。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/shinkaevolve-sample-efficient-code-evolution-2509-19349.html">https://daily.egguo.com/articles/shinkaevolve-sample-efficient-code-evolution-2509-19349.html</a></blockquote>
+<p>解释 ShinkaEvolve 的父代选择、新颖性拒绝采样和多模型 Bandit，以及 150 次圆填充候选实验能说明什么。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>497</itunes:duration>
+    </item>
+<item>
+      <title>DEER：用置信度驱动推理模型动态早退</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2504-15895-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2504-15895-dual-20261206.mp3" length="4214396" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>DEER 在推理中监测转换点，诱导试验答案并用置信度决定是否早退；作者称可缩短 CoT 并提升准确率，外部信号确认代码与 ICLR/引用，但完整实验和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2504-15895.html">https://daily.egguo.com/articles/rsi-2504-15895.html</a></blockquote>
+<p>DEER 在推理中监测转换点，诱导试验答案并用置信度决定是否早退；作者称可缩短 CoT 并提升准确率，外部信号确认代码与 ICLR/引用，但完整实验和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>702</itunes:duration>
+    </item>
+<item>
+      <title>用 self-certainty 替代外部奖励：Intuitor 的无监督推理训练</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-19590-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-19590-dual-20261206.mp3" length="4238012" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>在仅基于公开摘要/局部页面核验的前提下，解读 Intuitor 如何用 self-certainty 作为唯一内在奖励替换 GRPO 外部奖励，并评估其数学内域表现、代码 OOD 提升与复现风险。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-19590.html">https://daily.egguo.com/articles/rsi-2505-19590.html</a></blockquote>
+<p>在仅基于公开摘要/局部页面核验的前提下，解读 Intuitor 如何用 self-certainty 作为唯一内在奖励替换 GRPO 外部奖励，并评估其数学内域表现、代码 OOD 提升与复现风险。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>706</itunes:duration>
+    </item>
+<item>
+      <title>DeepResearch Bench：给深度研究 Agent 建立可核验评测尺</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2506-11763-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-11763-dual-20261206.mp3" length="4166012" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>围绕深度研究 Agent 的端到端评测空白，DeepResearch Bench 以100个博士级任务、RACE报告评分与FACT引用核验构建双轨评测；开源与外部信号较强，但完整实验与独立复现仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2506-11763.html">https://daily.egguo.com/articles/rsi-2506-11763.html</a></blockquote>
+<p>围绕深度研究 Agent 的端到端评测空白，DeepResearch Bench 以100个博士级任务、RACE报告评分与FACT引用核验构建双轨评测；开源与外部信号较强，但完整实验与独立复现仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>694</itunes:duration>
+    </item>
+<item>
+      <title>Agent0：零数据自进化的工具化共演化闭环</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2511-16043-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2511-16043-dual-20261206.mp3" length="2389052" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Agent0 用同一 base LLM 初始化课程与执行代理，通过不确定性、工具使用奖励和多轮代码工具轨迹实现零外部数据自进化；作者自报推理提升，但完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2511-16043.html">https://daily.egguo.com/articles/rsi-2511-16043.html</a></blockquote>
+<p>Agent0 用同一 base LLM 初始化课程与执行代理，通过不确定性、工具使用奖励和多轮代码工具轨迹实现零外部数据自进化；作者自报推理提升，但完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>398</itunes:duration>
+    </item>
+<item>
+      <title>AgeMem：把长短期记忆变成可学习动作</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-01885-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-01885-dual-20261206.mp3" length="3500300" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读AgeMem如何将LTM/STM管理统一为工具动作，并用三阶段RL与step-wise GRPO训练；同时核查证据边界与落地风险。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-01885.html">https://daily.egguo.com/articles/rsi-2601-01885.html</a></blockquote>
+<p>解读AgeMem如何将LTM/STM管理统一为工具动作，并用三阶段RL与step-wise GRPO训练；同时核查证据边界与落地风险。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>583</itunes:duration>
+    </item>
+<item>
+      <title>DFlash：用 Block Diffusion 重写投机解码草拟阶段</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-06036-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-06036-dual-20261206.mp3" length="2640476" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>DFlash 以轻量 Block Diffusion 并行草拟、目标隐特征注入 KV，实现作者自报最高 6.1× 无损加速；结论仍待完整实验与独立复现核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-06036.html">https://daily.egguo.com/articles/rsi-2602-06036.html</a></blockquote>
+<p>DFlash 以轻量 Block Diffusion 并行草拟、目标隐特征注入 KV，实现作者自报最高 6.1× 无损加速；结论仍待完整实验与独立复现核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>440</itunes:duration>
+    </item>
+<item>
+      <title>EnterpriseOps-Gym：企业智能体的有状态压力测试场</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-13594-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-13594-dual-20261206.mp3" length="2494460" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>该基准以164张表、512个工具和1150个任务评测企业智能体的有状态规划、策略合规与安全拒绝；自报最强模型成功率仅37.4%。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-13594.html">https://daily.egguo.com/articles/rsi-2603-13594.html</a></blockquote>
+<p>该基准以164张表、512个工具和1150个任务评测企业智能体的有状态规划、策略合规与安全拒绝；自报最强模型成功率仅37.4%。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>415</itunes:duration>
+    </item>
+<item>
+      <title>RAGEN-2：用互信息诊断 Agentic RL 的模板坍缩</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-06268-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-06268-dual-20261206.mp3" length="4163420" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RAGEN-2 将多轮 Agent RL 的推理退化定义为 template collapse：熵可稳定但推理与输入脱钩。论文用互信息代理诊断，并以 reward variance 做 SNR-Aware Filtering；当前仅基于局部正文，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-06268.html">https://daily.egguo.com/articles/rsi-2604-06268.html</a></blockquote>
+<p>RAGEN-2 将多轮 Agent RL 的推理退化定义为 template collapse：熵可稳定但推理与输入脱钩。论文用互信息代理诊断，并以 reward variance 做 SNR-Aware Filtering；当前仅基于局部正文，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>693</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
