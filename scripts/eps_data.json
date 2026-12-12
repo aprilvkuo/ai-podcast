@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-20519-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:28",
+    "title": "SoL-Pi：自动搜索更省 Token 的 Agent Harness",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SoL-Pi 通过大规模隔离式自动研究搜索优化 coding agent harness，在 EdgeBench 上以作者自报的相近表现显著降低 token 与 API 成本；外部证据尚缺公开审稿与独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-20519.html\">https://daily.egguo.com/articles/rsi-2609-20519.html</a></blockquote>\n<p>SoL-Pi 通过大规模隔离式自动研究搜索优化 coding agent harness，在 EdgeBench 上以作者自报的相近表现显著降低 token 与 API 成本；外部证据尚缺公开审稿与独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-15260-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
