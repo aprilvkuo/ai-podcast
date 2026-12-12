@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-10528-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:39",
+    "title": "Long-WAM：把视觉历史变成实时控制资源",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "作者提出以AR视频预训练获得历史到未来的预测先验，并在因果世界-动作适配与实时部署中放大视觉上下文收益；多基准与真机结果亮眼，但公开审稿和独立复现仍不足。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-10528.html\">https://daily.egguo.com/articles/rsi-2610-10528.html</a></blockquote>\n<p>作者提出以AR视频预训练获得历史到未来的预测先验，并在因果世界-动作适配与实时部署中放大视觉上下文收益；多基准与真机结果亮眼，但公开审稿和独立复现仍不足。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-08234-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:57",
+    "title": "SkillRL：把经验蒸馏成可演化技能库",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SkillRL 将成功与失败轨迹蒸馏为分层 SkillBank，并通过冷启动 SFT、技能检索与递归共进化提升 LLM Agent；当前仅能核验摘要与局部正文。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-08234.html\">https://daily.egguo.com/articles/rsi-2602-08234.html</a></blockquote>\n<p>SkillRL 将成功与失败轨迹蒸馏为分层 SkillBank，并通过冷启动 SFT、技能检索与递归共进化提升 LLM Agent；当前仅能核验摘要与局部正文。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-18692-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:51",
+    "title": "LingBot-VLA：约2万小时真机数据与现实部署取向",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于局部正文与多源信号解读 LingBot-VLA 的约2万小时真机数据、MoT+Flow Matching 架构、高效训练与评测主张，并标注证据边界。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-18692.html\">https://daily.egguo.com/articles/rsi-2601-18692.html</a></blockquote>\n<p>基于局部正文与多源信号解读 LingBot-VLA 的约2万小时真机数据、MoT+Flow Matching 架构、高效训练与评测主张，并标注证据边界。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-18672-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:17",
+    "title": "MoE 推理最优稀疏性：别只看训练损失",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文在固定算力下扫描 MoE 总参数、活跃参数与 top-k，指出推理受 Active FLOPs 与 TPP 共同约束，训练损失下降不等于推理提升；GRPO 与 TTC 未消除该差距。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2508-18672.html\">https://daily.egguo.com/articles/rsi-2508-18672.html</a></blockquote>\n<p>论文在固定算力下扫描 MoE 总参数、活跃参数与 top-k，指出推理受 Active FLOPs 与 TPP 共同约束，训练损失下降不等于推理提升；GRPO 与 TTC 未消除该差距。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-14858-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:24",
+    "title": "Dream-RSI：把搜索历史变成可回放世界",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Dream-RSI 将历史发现树当作可回放世界，离线评估并改进探索策略，再部署回线上；在9任务4域报告效率提升，但完整实验与公开审稿仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-14858.html\">https://daily.egguo.com/articles/rsi-2609-14858.html</a></blockquote>\n<p>Dream-RSI 将历史发现树当作可回放世界，离线评估并改进探索策略，再部署回线上；在9任务4域报告效率提升，但完整实验与公开审稿仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-00919-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:40",
+    "title": "Green-VLA：分阶段训练与统一动作接口的 VLA 路线",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于局部正文解读 Green-VLA 的五阶段 VLA、DataQA、统一动作空间与 RL 对齐；外部信号显示有代码与热度，但完整实验仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-00919.html\">https://daily.egguo.com/articles/rsi-2602-00919.html</a></blockquote>\n<p>基于局部正文解读 Green-VLA 的五阶段 VLA、DataQA、统一动作空间与 RL 对齐；外部信号显示有代码与热度，但完整实验仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-15841-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:22",
+    "title": "MEM1：让智能体用推理压缩长期记忆",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "MEM1把长期交互中的记忆巩固并入推理状态，用端到端RL剪枝上下文，在三类多轮任务中自报提升效果并降低内存；完整表格与独立复现仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2506-15841.html\">https://daily.egguo.com/articles/rsi-2506-15841.html</a></blockquote>\n<p>MEM1把长期交互中的记忆巩固并入推理状态，用端到端RL剪枝上下文，在三类多轮任务中自报提升效果并降低内存；完整表格与独立复现仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2612-02442-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:07",
+    "title": "FreeHand：把决策权还给模型的 Harness",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "FreeHand 将 frontier Agent Harness 的流程、工具与记忆决策交回模型，自报在 11 个 settings 中以更低成本超过主流 harness，但完整实验与独立复现仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2612-02442.html\">https://daily.egguo.com/articles/rsi-2612-02442.html</a></blockquote>\n<p>FreeHand 将 frontier Agent Harness 的流程、工具与记忆决策交回模型，自报在 11 个 settings 中以更低成本超过主流 harness，但完整实验与独立复现仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-27550-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:27",
+    "title": "超越数据堆叠：VLAct 把 VLA backbone 做成可迁移资产",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "VLAct 以保留VLM先验、多头连续动作共监督和跨本体动作对齐改造VLA继续预训练，在固定下游协议下提升表示迁移；证据强但缺公开审稿与独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2608-27550.html\">https://daily.egguo.com/articles/rsi-2608-27550.html</a></blockquote>\n<p>VLAct 以保留VLM先验、多头连续动作共监督和跨本体动作对齐改造VLA继续预训练，在固定下游协议下提升表示迁移；证据强但缺公开审稿与独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-15007-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "13:26",
+    "title": "混合 Mamba-MoE 拉升 Agent 推理吞吐",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于局部正文解读：NVIDIA 以 550B-A55B 混合 Mamba-Attention MoE、NVFP4、MTP 与多环境后训练提升长程 Agent 吞吐，跨源引用较高但独立复现待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2606-15007.html\">https://daily.egguo.com/articles/rsi-2606-15007.html</a></blockquote>\n<p>基于局部正文解读：NVIDIA 以 550B-A55B 混合 Mamba-Attention MoE、NVFP4、MTP 与多环境后训练提升长程 Agent 吞吐，跨源引用较高但独立复现待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-13527-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
