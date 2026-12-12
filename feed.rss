@@ -2002,6 +2002,156 @@
       </content:encoded>
       <itunes:duration>702</itunes:duration>
     </item>
+<item>
+      <title>DeepEyes：用RL让VLM学会主动看图思考</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-14362-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-14362-dual-20261206.mp3" length="4149164" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>DeepEyes用端到端GRPO激励VLM把原生grounding当作内部动作，在文本推理中交错裁剪图像区域；材料显示多项视觉任务提升，但完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-14362.html">https://daily.egguo.com/articles/rsi-2505-14362.html</a></blockquote>
+<p>DeepEyes用端到端GRPO激励VLM把原生grounding当作内部动作，在文本推理中交错裁剪图像区域；材料显示多项视觉任务提升，但完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>691</itunes:duration>
+    </item>
+<item>
+      <title>Skywork-Reward-V2：人机协同策展偏好数据</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2507-01352-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2507-01352-dual-20261206.mp3" length="4599596" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 Skywork-Reward-V2 的 SynPref-40M、人机协同两阶段数据策展与奖励模型评估证据，并指出局部材料和独立复现边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2507-01352.html">https://daily.egguo.com/articles/rsi-2507-01352.html</a></blockquote>
+<p>解读 Skywork-Reward-V2 的 SynPref-40M、人机协同两阶段数据策展与奖励模型评估证据，并指出局部材料和独立复现边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>766</itunes:duration>
+    </item>
+<item>
+      <title>LongCat-Flash-Thinking-2601：万级环境 Agentic RL</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-16725-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-16725-dual-20261206.mp3" length="2543132" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>材料显示该开源560B MoE以环境规模化、异步多环境RL、噪声课程和Heavy Thinking提升agentic推理；外部信号支持关注度与代码存在，但完整实验尚待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-16725.html">https://daily.egguo.com/articles/rsi-2601-16725.html</a></blockquote>
+<p>材料显示该开源560B MoE以环境规模化、异步多环境RL、噪声课程和Heavy Thinking提升agentic推理；外部信号支持关注度与代码存在，但完整实验尚待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>423</itunes:duration>
+    </item>
+<item>
+      <title>InternAgent-1.5：科学发现 Agent 的统一闭环与证据边界</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-08990-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-08990-dual-20261206.mp3" length="4077740" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部正文与交叉信号解读其生成—验证—演化框架、长程记忆和干湿实验统一路线；强调仍缺完整实验与公开审稿核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-08990.html">https://daily.egguo.com/articles/rsi-2602-08990.html</a></blockquote>
+<p>基于局部正文与交叉信号解读其生成—验证—演化框架、长程记忆和干湿实验统一路线；强调仍缺完整实验与公开审稿核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>679</itunes:duration>
+    </item>
+<item>
+      <title>用 SAE 特征覆盖驱动高效数据合成</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-10388-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-10388-dual-20261206.mp3" length="3916316" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出 FAC 指标与 FAC Synthesis 框架，用 SAE 发现后训练数据的缺失内部特征并定向合成样本；局部材料显示其相关性、效率与开源信号，但完整实验和复现仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-10388.html">https://daily.egguo.com/articles/rsi-2602-10388.html</a></blockquote>
+<p>论文提出 FAC 指标与 FAC Synthesis 框架，用 SAE 发现后训练数据的缺失内部特征并定向合成样本；局部材料显示其相关性、效率与开源信号，但完整实验和复现仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>652</itunes:duration>
+    </item>
+<item>
+      <title>P-GenRM：把个性化偏好变成可裁剪评分链</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-12116-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-12116-dual-20261206.mp3" length="3030860" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 P-GenRM 如何用结构化评价链、User Prototypes 与测试时用户级扩展改进个性化 GenRM，并核查其证据边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-12116.html">https://daily.egguo.com/articles/rsi-2602-12116.html</a></blockquote>
+<p>解读 P-GenRM 如何用结构化评价链、User Prototypes 与测试时用户级扩展改进个性化 GenRM，并核查其证据边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>505</itunes:duration>
+    </item>
+<item>
+      <title>Mamba-3：SSM 原理驱动的线性序列模型升级</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-15569-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-15569-dual-20261206.mp3" length="3592460" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Mamba-3 从离散化、复数状态与 MIMO 三处改造 SSM，作者自报在 1.5B 语言建模、状态追踪与解码效率上推进 Pareto 前沿；外部证据主要是会议/引用与代码信号，完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-15569.html">https://daily.egguo.com/articles/rsi-2603-15569.html</a></blockquote>
+<p>Mamba-3 从离散化、复数状态与 MIMO 三处改造 SSM，作者自报在 1.5B 语言建模、状态追踪与解码效率上推进 Pareto 前沿；外部证据主要是会议/引用与代码信号，完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>598</itunes:duration>
+    </item>
+<item>
+      <title>Claw-Eval：用轨迹证据重构Agent评测可信度</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-06132-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-06132-dual-20261206.mp3" length="3782684" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Claw-Eval用轨迹证据、嵌入式安全与扰动测试构建300任务Agent评测套件，指出输出盲评会漏检风险且能力不等于稳定可靠。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-06132.html">https://daily.egguo.com/articles/rsi-2604-06132.html</a></blockquote>
+<p>Claw-Eval用轨迹证据、嵌入式安全与扰动测试构建300任务Agent评测套件，指出输出盲评会漏检风险且能力不等于稳定可靠。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>630</itunes:duration>
+    </item>
+<item>
+      <title>EXAONE 4.5：面向工业的多模态 VLM 工程整合</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-08644-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-08644-dual-20261206.mp3" length="2790236" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>LG 发布首个开放权重 VLM，组合 1.2B 视觉编码器、32B 语言骨干、2D RoPE/GQA、两阶段预训练与 256K 上下文，面向工业多模态；完整实验仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-08644.html">https://daily.egguo.com/articles/rsi-2604-08644.html</a></blockquote>
+<p>LG 发布首个开放权重 VLM，组合 1.2B 视觉编码器、32B 语言骨干、2D RoPE/GQA、两阶段预训练与 256K 上下文，面向工业多模态；完整实验仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>465</itunes:duration>
+    </item>
+<item>
+      <title>LabVLA：用可编程仿真打通实验室 VLA 数据与执行</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-13578-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-13578-dual-20261206.mp3" length="5332412" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>LabVLA 以 RoboGenesis 合成跨本体实验室演示，并用 FAST 预训练与 flow matching 训练 VLA；作者称在 LabUtopia 平均成功率最高，但数值、基线与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-13578.html">https://daily.egguo.com/articles/rsi-2606-13578.html</a></blockquote>
+<p>LabVLA 以 RoboGenesis 合成跨本体实验室演示，并用 FAST 预训练与 flow matching 训练 VLA；作者称在 LabUtopia 平均成功率最高，但数值、基线与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>888</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
