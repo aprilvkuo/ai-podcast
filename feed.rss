@@ -1702,6 +1702,156 @@
       </content:encoded>
       <itunes:duration>547</itunes:duration>
     </item>
+<item>
+      <title>SEED：让 Agent 从自身轨迹提炼事后技能</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2607-14777-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-14777-dual-20261206.mp3" length="4095596" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>SEED 用当前策略从自身轨迹提炼 hindsight skills，并以技能条件重打分生成 token 级 on-policy 蒸馏信号，联合 outcome-based RL 训练；材料显示有官方代码与多源引用，但完整数值实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2607-14777.html">https://daily.egguo.com/articles/rsi-2607-14777.html</a></blockquote>
+<p>SEED 用当前策略从自身轨迹提炼 hindsight skills，并以技能条件重打分生成 token 级 on-policy 蒸馏信号，联合 outcome-based RL 训练；材料显示有官方代码与多源引用，但完整数值实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>682</itunes:duration>
+    </item>
+<item>
+      <title>Prime Agent：面向长程 Agent 的自改进 Harness</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2608-23552-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-23552-dual-20261206.mp3" length="2884844" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Prime Agent 将持久 REPL、递归 subagent、Continual Harness 与统一评测记账整合为长程 Agent 计算基底；显著提升来自作者自报，独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2608-23552.html">https://daily.egguo.com/articles/rsi-2608-23552.html</a></blockquote>
+<p>Prime Agent 将持久 REPL、递归 subagent、Continual Harness 与统一评测记账整合为长程 Agent 计算基底；显著提升来自作者自报，独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>480</itunes:duration>
+    </item>
+<item>
+      <title>NCM：粗到细离散码的并行文本生成</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2610-14162-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-14162-dual-20261206.mp3" length="4203452" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>NCM 用多尺度残差 VQ-VAE 把文本编码为粗到细离散码，再逐层并行生成；作者自报以更少 NFE 显著加速，但当前仅局部页面可核验，缺公开审稿与独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2610-14162.html">https://daily.egguo.com/articles/rsi-2610-14162.html</a></blockquote>
+<p>NCM 用多尺度残差 VQ-VAE 把文本编码为粗到细离散码，再逐层并行生成；作者自报以更少 NFE 显著加速，但当前仅局部页面可核验，缺公开审稿与独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>700</itunes:duration>
+    </item>
+<item>
+      <title>HybridAgent：把隐空间思考接入文本工具链</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2610-18861-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-18861-dual-20261206.mp3" length="3395612" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>HybridAgent 提出在单次生成中动态切换文本行动与 latent 思考，用 HybridLink 与连续 KV 工作记忆保留工具能力并降本；作者自报 11 个基准提升且省 token，但完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2610-18861.html">https://daily.egguo.com/articles/rsi-2610-18861.html</a></blockquote>
+<p>HybridAgent 提出在单次生成中动态切换文本行动与 latent 思考，用 HybridLink 与连续 KV 工作记忆保留工具能力并降本；作者自报 11 个基准提升且省 token，但完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>565</itunes:duration>
+    </item>
+<item>
+      <title>FrontierCS 2：让 Agent 重写论文贡献并超越作者代码</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2610-29932-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-29932-dual-20261206.mp3" length="4546028" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>FrontierCS 2 从论文仓库删除关键贡献代码，要求 Agent 在隐藏工作负载上逐指标超越作者实现；材料显示头部模型最高 28/48 通过，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2610-29932.html">https://daily.egguo.com/articles/rsi-2610-29932.html</a></blockquote>
+<p>FrontierCS 2 从论文仓库删除关键贡献代码，要求 Agent 在隐藏工作负载上逐指标超越作者实现；材料显示头部模型最高 28/48 通过，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>757</itunes:duration>
+    </item>
+<item>
+      <title>ModularRSI 解读：把 Harness 拆开进化，才能知道改动为何有效</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">modularrsi-contrastive-benchmark-disjoint-harness-2609-14857-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/modularrsi-contrastive-benchmark-disjoint-harness-2609-14857-dual-20261104.mp3" length="2053388" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ModularRSI 在独立进化集上对照成功和失败轨迹，模块化修改 Agent Loop 等五部分并验证跨域迁移，讨论证据与复现边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/modularrsi-contrastive-benchmark-disjoint-harness-2609-14857.html">https://daily.egguo.com/articles/modularrsi-contrastive-benchmark-disjoint-harness-2609-14857.html</a></blockquote>
+<p>ModularRSI 在独立进化集上对照成功和失败轨迹，模块化修改 Agent Loop 等五部分并验证跨域迁移，讨论证据与复现边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>342</itunes:duration>
+    </item>
+<item>
+      <title>MMSI-Bench：多图像空间智能评测的新标尺</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-23764-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-23764-dual-20261206.mp3" length="3911852" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>MMSI-Bench以人工构建的多图像空间推理基准揭示MLLM与人类的巨大差距，并提供逐步推理标注与自动错误分析。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-23764.html">https://daily.egguo.com/articles/rsi-2505-23764.html</a></blockquote>
+<p>MMSI-Bench以人工构建的多图像空间推理基准揭示MLLM与人类的巨大差距，并提供逐步推理标注与自动错误分析。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>651</itunes:duration>
+    </item>
+<item>
+      <title>EigenBench：用模型互评量化价值对齐</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2509-01938-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2509-01938-dual-20261206.mp3" length="2651276" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>EigenBench 用模型互评、低秩 Bradley-Terry-Davidson 与 EigenTrust 聚合，在无需真值标签时为任意 constitution 生成相对价值对齐分数；证据以作者自报与局部页面为主。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2509-01938.html">https://daily.egguo.com/articles/rsi-2509-01938.html</a></blockquote>
+<p>EigenBench 用模型互评、低秩 Bradley-Terry-Davidson 与 EigenTrust 聚合，在无需真值标签时为任意 constitution 生成相对价值对齐分数；证据以作者自报与局部页面为主。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>441</itunes:duration>
+    </item>
+<item>
+      <title>把解掩码顺序交给 RL：dLLM 采样策略学习</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2512-09106-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2512-09106-dual-20261206.mp3" length="2650988" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文把 dLLM 的解掩码顺序建模为 MDP，用轻量 transformer policy 与 GRPO 替代手工启发式；材料显示半自回归追平启发式、全扩散超过启发式，但完整实验未核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2512-09106.html">https://daily.egguo.com/articles/rsi-2512-09106.html</a></blockquote>
+<p>论文把 dLLM 的解掩码顺序建模为 MDP，用轻量 transformer policy 与 GRPO 替代手工启发式；材料显示半自回归追平启发式、全扩散超过启发式，但完整实验未核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>441</itunes:duration>
+    </item>
+<item>
+      <title>CAR-bench：让Agent评测直面真实不确定性</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-22027-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-22027-dual-20261206.mp3" length="3351692" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>CAR-bench用车内助手环境评估多轮tool-using Agent的一致性、消歧与能力边界意识；作者报告前沿模型在Disambiguation上Passˆ3均低于50%，但完整实验仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-22027.html">https://daily.egguo.com/articles/rsi-2601-22027.html</a></blockquote>
+<p>CAR-bench用车内助手环境评估多轮tool-using Agent的一致性、消歧与能力边界意识；作者报告前沿模型在Disambiguation上Passˆ3均低于50%，但完整实验仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>558</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
