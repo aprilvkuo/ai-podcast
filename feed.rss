@@ -29,7 +29,7 @@
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">col-agent-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-agent-20261207.mp3" length="4994732" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-agent-20261207.mp3" length="8257892" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 年度路线图专栏速听 Agent</itunes:subtitle>
       <description>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</description>
       <content:encoded>
@@ -40,16 +40,16 @@
 <blockquote>原文：<a href="https://brief.egguo.com/articles/roadmap-2026-agent.html">https://brief.egguo.com/articles/roadmap-2026-agent.html</a></blockquote>
 <hr/>
 <p>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</p>
-<p>🎧 本期为专栏口播速听版（单人旁白，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
+<p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
       </content:encoded>
-      <itunes:duration>832</itunes:duration>
+      <itunes:duration>972</itunes:duration>
     </item>
     <item>
       <title>2026 RSI 自进化年度演进与 2027 路线图速听：从「能改自己」到「可验证、防过拟合的递归闭环」</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">col-rsi-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-rsi-20261207.mp3" length="4886012" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-rsi-20261207.mp3" length="7563692" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 年度路线图专栏速听 RSI</itunes:subtitle>
       <description>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</description>
       <content:encoded>
@@ -60,21 +60,21 @@
 <blockquote>原文：<a href="https://brief.egguo.com/articles/roadmap-2026-rsi.html">https://brief.egguo.com/articles/roadmap-2026-rsi.html</a></blockquote>
 <hr/>
 <p>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</p>
-<p>🎧 本期为专栏口播速听版（单人旁白，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
+<p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
       </content:encoded>
-      <itunes:duration>814</itunes:duration>
+      <itunes:duration>893</itunes:duration>
     </item>
     <item>
       <title>AI 与 RSI 每周论文速听（2026 年 12 月第 1 期）：评测轨迹审计、具身动作流形与后训练闭环</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">weekly-paper-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" length="7344668" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" length="11420732" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 蛋播每周论文速听 第 1 期</itunes:subtitle>
       <description>基于 brief.egguo.com 本周 8 篇高分论文的中文口播速听：Claw-Eval、AgentLeak、Mobile-Agent-v3.5、LingBot-Map、ABot-M0、Harness VLA、OPD 奖励外推与 FrontierCS 2，三主题串讲加实操避坑总结。</description>
       <content:encoded>
 <![CDATA[<b>📌 原始来源</b>：每日观察 brief.egguo.com 本周高分论文（100 分评分卡）
-<b>🎙️ 形式</b>：单人旁白口播，free-pool 撰稿 + edge-tts 合成
+<b>🎙️ 形式</b>：双人对话口播，free-pool 撰稿 + edge-tts 合成
 <hr/>
 <h3>开场白</h3>
 <p>大家好，欢迎收听《每日观察 · AI 与 RSI 每周论文速听》。</p>
@@ -160,7 +160,7 @@
 <p>[71分] FrontierCS 2：让 Agent 重写论文贡献并超越作者代码</p>
 <p>🔗 <a href="https://brief.egguo.com/articles/rsi-2610-29932.html">https://brief.egguo.com/articles/rsi-2610-29932.html</a></p>]]>
       </content:encoded>
-      <itunes:duration>1224</itunes:duration>
+      <itunes:duration>1351</itunes:duration>
     </item>
     <item>
       <title>对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”</title>

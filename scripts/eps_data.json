@@ -13,27 +13,27 @@
     "url": "https://aprilvkuo.github.io/ai-podcast/episodes/col-rsi-20261207.mp3",
     "ep_num": "专",
     "ep_date": "2026-12-07",
-    "dur": "13:34",
+    "dur": "14:53",
     "title": "2026 RSI 自进化年度演进与 2027 路线图速听：从「能改自己」到「可验证、防过拟合的递归闭环」",
     "source": "每日观察 · 年度路线图专栏速听 RSI",
     "desc": "基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。",
-    "note_inner": "<blockquote>来源：每日观察专题研究 · 2026 RSI 自进化年度演进与 2027 路线图</blockquote>\n<blockquote>原文：<a href=\"https://brief.egguo.com/articles/roadmap-2026-rsi.html\">https://brief.egguo.com/articles/roadmap-2026-rsi.html</a></blockquote>\n<hr/>\n<p>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</p>\n<p>🎧 本期为专栏口播速听版（单人旁白，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>"
+    "note_inner": "<blockquote>来源：每日观察专题研究 · 2026 RSI 自进化年度演进与 2027 路线图</blockquote>\n<blockquote>原文：<a href=\"https://brief.egguo.com/articles/roadmap-2026-rsi.html\">https://brief.egguo.com/articles/roadmap-2026-rsi.html</a></blockquote>\n<hr/>\n<p>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</p>\n<p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>"
   },
   {
     "url": "https://aprilvkuo.github.io/ai-podcast/episodes/col-agent-20261207.mp3",
     "ep_num": "专",
     "ep_date": "2026-12-07",
-    "dur": "13:52",
+    "dur": "16:12",
     "title": "2026 Agent 与 Harness 工程年度路线图速听：从「重脚手架堆叠」到「极简原语、文件记忆与执行契约」",
     "source": "每日观察 · 年度路线图专栏速听 Agent",
     "desc": "基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。",
-    "note_inner": "<blockquote>来源：每日观察专题研究 · 2026 Agent 与 Harness 工程年度路线图</blockquote>\n<blockquote>原文：<a href=\"https://brief.egguo.com/articles/roadmap-2026-agent.html\">https://brief.egguo.com/articles/roadmap-2026-agent.html</a></blockquote>\n<hr/>\n<p>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</p>\n<p>🎧 本期为专栏口播速听版（单人旁白，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>"
+    "note_inner": "<blockquote>来源：每日观察专题研究 · 2026 Agent 与 Harness 工程年度路线图</blockquote>\n<blockquote>原文：<a href=\"https://brief.egguo.com/articles/roadmap-2026-agent.html\">https://brief.egguo.com/articles/roadmap-2026-agent.html</a></blockquote>\n<hr/>\n<p>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</p>\n<p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>"
   },
   {
     "url": "https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3",
     "ep_num": "特",
     "ep_date": "2026-12-07",
-    "dur": "20:24",
+    "dur": "22:31",
     "title": "AI 与 RSI 每周论文速听（2026 年 12 月第 1 期）：评测轨迹审计、具身动作流形与后训练闭环",
     "source": "每日观察 · 蛋播每周论文速听 第 1 期",
     "desc": "基于 brief.egguo.com 本周 8 篇高分论文的中文口播速听：Claw-Eval、AgentLeak、Mobile-Agent-v3.5、LingBot-Map、ABot-M0、Harness VLA、OPD 奖励外推与 FrontierCS 2，三主题串讲加实操避坑总结。",
