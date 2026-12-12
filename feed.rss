@@ -7,6 +7,51 @@
     <itunes:author>Egg</itunes:author>
     <description>Egg 的 AI 技术播客，用类比和原理剖析理解前沿技术</description>
     <itunes:image href="https://aprilvkuo.github.io/ai-podcast//cover.jpg"/>
+<item>
+      <title>MolmoAct2：把具身推理压进实时 VLA</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-02881-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-02881-dual-20261206.mp3" length="3956060" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>MolmoAct2 以具身 VLM、开放数据、动作 tokenizer、KV 条件连续动作专家与自适应深度推理，面向低中成本机器人部署；当前结论主要来自作者自报与局部正文。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-02881.html">https://daily.egguo.com/articles/rsi-2605-02881.html</a></blockquote>
+<p>MolmoAct2 以具身 VLM、开放数据、动作 tokenizer、KV 条件连续动作专家与自适应深度推理，面向低中成本机器人部署；当前结论主要来自作者自报与局部正文。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>659</itunes:duration>
+    </item>
+<item>
+      <title>X-VLA：用软提示统一跨本体 VLA 训练</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2510-10274-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-10274-dual-20261206.mp3" length="3659708" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>X-VLA把跨机器人本体差异编码为可学习软提示，用标准Transformer与flow matching统一异构数据训练和低参适配；多源信号显示高关注与开源，但完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2510-10274.html">https://daily.egguo.com/articles/rsi-2510-10274.html</a></blockquote>
+<p>X-VLA把跨机器人本体差异编码为可学习软提示，用标准Transformer与flow matching统一异构数据训练和低参适配；多源信号显示高关注与开源，但完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>609</itunes:duration>
+    </item>
+<item>
+      <title>MolmoAct：让VLA在空间中显式推理</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2508-07917-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-07917-dual-20261206.mp3" length="3622988" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>MolmoAct把机器人策略拆成深度感知token、2D轨迹规划与动作token三段空间推理链，开源权重、代码与数据集；结果主要来自作者自报，仍需全文与独立复现核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2508-07917.html">https://daily.egguo.com/articles/rsi-2508-07917.html</a></blockquote>
+<p>MolmoAct把机器人策略拆成深度感知token、2D轨迹规划与动作token三段空间推理链，开源权重、代码与数据集；结果主要来自作者自报，仍需全文与独立复现核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>603</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>

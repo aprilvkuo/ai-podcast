@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2508-07917-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:03",
+    "title": "MolmoAct：让VLA在空间中显式推理",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "MolmoAct把机器人策略拆成深度感知token、2D轨迹规划与动作token三段空间推理链，开源权重、代码与数据集；结果主要来自作者自报，仍需全文与独立复现核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2508-07917.html\">https://daily.egguo.com/articles/rsi-2508-07917.html</a></blockquote>\n<p>MolmoAct把机器人策略拆成深度感知token、2D轨迹规划与动作token三段空间推理链，开源权重、代码与数据集；结果主要来自作者自报，仍需全文与独立复现核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-10274-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:09",
+    "title": "X-VLA：用软提示统一跨本体 VLA 训练",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "X-VLA把跨机器人本体差异编码为可学习软提示，用标准Transformer与flow matching统一异构数据训练和低参适配；多源信号显示高关注与开源，但完整实验仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2510-10274.html\">https://daily.egguo.com/articles/rsi-2510-10274.html</a></blockquote>\n<p>X-VLA把跨机器人本体差异编码为可学习软提示，用标准Transformer与flow matching统一异构数据训练和低参适配；多源信号显示高关注与开源，但完整实验仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-02881-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:59",
+    "title": "MolmoAct2：把具身推理压进实时 VLA",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "MolmoAct2 以具身 VLM、开放数据、动作 tokenizer、KV 条件连续动作专家与自适应深度推理，面向低中成本机器人部署；当前结论主要来自作者自报与局部正文。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-02881.html\">https://daily.egguo.com/articles/rsi-2605-02881.html</a></blockquote>\n<p>MolmoAct2 以具身 VLM、开放数据、动作 tokenizer、KV 条件连续动作专家与自适应深度推理，面向低中成本机器人部署；当前结论主要来自作者自报与局部正文。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/ai-podcast/episodes/rsi-2610-18010-dual-20261211.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-11",
