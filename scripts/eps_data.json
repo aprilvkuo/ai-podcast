@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-30280-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "13:01",
+    "title": "Qwen-VLA：把操作、导航与多本体控制统一进一个 VLA 模型",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于局部材料解读Qwen-VLA如何以Qwen3.5-4B、DiT动作专家、本体提示和分阶段训练统一多任务多本体控制，并核查指标、开源信号与证据缺口。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-30280.html\">https://daily.egguo.com/articles/rsi-2605-30280.html</a></blockquote>\n<p>基于局部材料解读Qwen-VLA如何以Qwen3.5-4B、DiT动作专家、本体提示和分阶段训练统一多任务多本体控制，并核查指标、开源信号与证据缺口。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-28052-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:26",
+    "title": "文件系统化反馈驱动模型外壳自动搜索",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Meta-Harness让编码代理通过文件系统读取历史harness代码、分数与执行轨迹，自动搜索LLM外壳；局部材料显示多任务收益，但成本与复现仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-28052.html\">https://daily.egguo.com/articles/rsi-2603-28052.html</a></blockquote>\n<p>Meta-Harness让编码代理通过文件系统读取历史harness代码、分数与执行轨迹，自动搜索LLM外壳；局部材料显示多任务收益，但成本与复现仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-20278-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:20",
+    "title": "OpenResearcher：长程研究轨迹合成的离线全开放管线",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "解读 OpenResearcher 的离线语料、search/open/find 浏览器原语与长程轨迹合成管线，并核查其开源、引用和实验证据边界。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-20278.html\">https://daily.egguo.com/articles/rsi-2603-20278.html</a></blockquote>\n<p>解读 OpenResearcher 的离线语料、search/open/find 浏览器原语与长程轨迹合成管线，并核查其开源、引用和实验证据边界。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-06569-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:51",
+    "title": "Penguin-VL：用文本 LLM 重塑紧凑 VLM 视觉编码器",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Penguin-VL 用 text-only LLM 初始化视觉编码器，主张以细粒度表征和紧凑训练路线提升 2B/8B VLM；当前材料缺少完整表格与独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-06569.html\">https://daily.egguo.com/articles/rsi-2603-06569.html</a></blockquote>\n<p>Penguin-VL 用 text-only LLM 初始化视觉编码器，主张以细粒度表征和紧凑训练路线提升 2B/8B VLM；当前材料缺少完整表格与独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-09668-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "14:08",
+    "title": "10B 多模态模型的效率突围：Step3-VL-10B 深度解读",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Step3-VL-10B 以语言对齐感知编码器、1.2T 多模态全解冻预训练与 PaCoRe 测试时并行推理，宣称用 10B 规模逼近更大模型；证据主要是作者自报与开源产物，暂无公开审稿。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-09668.html\">https://daily.egguo.com/articles/rsi-2601-09668.html</a></blockquote>\n<p>Step3-VL-10B 以语言对齐感知编码器、1.2T 多模态全解冻预训练与 PaCoRe 测试时并行推理，宣称用 10B 规模逼近更大模型；证据主要是作者自报与开源产物，暂无公开审稿。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-03782-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "15:37",
+    "title": "PointWorld：把动作写成 3D 点流的世界模型",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "PointWorld 将场景与机器人动作统一为 3D 点流，预训练 3D world model，并以 0.1s 推理接入 MPC；材料仅覆盖摘要与局部正文，完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-03782.html\">https://daily.egguo.com/articles/rsi-2601-03782.html</a></blockquote>\n<p>PointWorld 将场景与机器人动作统一为 3D 点流，预训练 3D world model，并以 0.1s 推理接入 MPC；材料仅覆盖摘要与局部正文，完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-02553-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:12",
+    "title": "SimpleMem：把长期记忆压缩成可检索结构",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SimpleMem 以语义门控压缩、在线合成与意图感知多视图检索提升 LLM Agent 长期记忆效率；现有证据显示有代码与社区关注，但完整实验与公开评分仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-02553.html\">https://daily.egguo.com/articles/rsi-2601-02553.html</a></blockquote>\n<p>SimpleMem 以语义门控压缩、在线合成与意图感知多视图检索提升 LLM Agent 长期记忆效率；现有证据显示有代码与社区关注，但完整实验与公开评分仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-13804-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:28",
+    "title": "OmniVerifier：多模态推理的通用视觉验证器",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文提出通用视觉验证器OmniVerifier-7B与ViVerBench，用验证—编辑闭环做顺序测试时扩展；材料仅覆盖摘要与局部正文，关键结论需完整实验核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2510-13804.html\">https://daily.egguo.com/articles/rsi-2510-13804.html</a></blockquote>\n<p>论文提出通用视觉验证器OmniVerifier-7B与ViVerBench，用验证—编辑闭环做顺序测试时扩展；材料仅覆盖摘要与局部正文，关键结论需完整实验核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-07545-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:59",
+    "title": "DarwinX：让 Agent Harness 接受自然选择",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "DarwinX 在冻结底层 LLM 下，以保留-扩展契约、档案群体和跨谱系合并进化 harness；作者自报多项提升，证据仍待独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2608-07545.html\">https://daily.egguo.com/articles/rsi-2608-07545.html</a></blockquote>\n<p>DarwinX 在冻结底层 LLM 下，以保留-扩展契约、档案群体和跨谱系合并进化 harness；作者自报多项提升，证据仍待独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-24653-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "13:23",
+    "title": "Kimi K3：开放权重的3T级推理前沿",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Kimi K3 以2.8T MoE、KDA混合注意力与1M上下文RL推进开放权重前沿，但当前材料仅覆盖摘要与局部正文，完整实验与消融待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2607-24653.html\">https://daily.egguo.com/articles/rsi-2607-24653.html</a></blockquote>\n<p>Kimi K3 以2.8T MoE、KDA混合注意力与1M上下文RL推进开放权重前沿，但当前材料仅覆盖摘要与局部正文，完整实验与消融待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-10604-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
