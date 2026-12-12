@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-38095-dual-20261209.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-09",
+    "dur": "11:42",
+    "title": "NVIDIA Nemotron 3.5：混合 Mamba-Transformer MoE 架构做高效 Agent 模型",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "NVIDIA 发布 120B/12B-active 的 Nemotron 3.5 Super，采用 Hybrid Mamba-Transformer MoE + MTP 递归投机解码 + MOPD 多教师蒸馏，SWE-bench Pro 达 51.78% 同时激活参数仅为 Ultra 的 1/4.6，全链路开源但缺乏同行评审。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-38095.html\">https://daily.egguo.com/articles/rsi-2610-38095.html</a></blockquote>\n<p>NVIDIA 发布 120B/12B-active 的 Nemotron 3.5 Super，采用 Hybrid Mamba-Transformer MoE + MTP 递归投机解码 + MOPD 多教师蒸馏，SWE-bench Pro 达 51.78% 同时激活参数仅为 Ultra 的 1/4.6，全链路开源但缺乏同行评审。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-11929-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:11",
+    "title": "SenseNova-U1.5：空间重建与专家蒸馏统一视觉",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于摘要与局部页面解读SenseNova-U1.5的encoder-free/VAE-free MoT、空间重建与多专家蒸馏；外部证据不足以确认完整实验与独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-11929.html\">https://daily.egguo.com/articles/rsi-2609-11929.html</a></blockquote>\n<p>基于摘要与局部页面解读SenseNova-U1.5的encoder-free/VAE-free MoT、空间重建与多专家蒸馏；外部证据不足以确认完整实验与独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-23283-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:49",
+    "title": "Apodex 1.1：把长程工作变成可验证契约",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Apodex 1.1 将长程 Agent 任务定义为带交付契约与验证器的工作轨迹，主张通过环境扩展、协调扩展和状态化 harness 提升复杂工作能力；结论主要来自作者自报，完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2608-23283.html\">https://daily.egguo.com/articles/rsi-2608-23283.html</a></blockquote>\n<p>Apodex 1.1 将长程 Agent 任务定义为带交付契约与验证器的工作轨迹，主张通过环境扩展、协调扩展和状态化 harness 提升复杂工作能力；结论主要来自作者自报，完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-24530-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:35",
+    "title": "NatureBench：科研 Agent 发现能力评测新基准",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "NatureBench用Nature论文构建90个容器化发现任务并隔离原方法；最强模型仅17.8%超过SOTA，成功多来自方法迁移。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2606-24530.html\">https://daily.egguo.com/articles/rsi-2606-24530.html</a></blockquote>\n<p>NatureBench用Nature论文构建90个容器化发现任务并隔离原方法；最强模型仅17.8%超过SOTA，成功多来自方法迁移。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-20025-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "13:33",
+    "title": "AutoResearchClaw：从失败自愈到跨轮进化",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "AutoResearchClaw 以多智能体辩论、失败自愈、结果验证、HITL 闸门与跨轮经验库整合科研流程；作者自报在 ARC-Bench 领先 AI Scientist v2 54.7%，仍需独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-20025.html\">https://daily.egguo.com/articles/rsi-2605-20025.html</a></blockquote>\n<p>AutoResearchClaw 以多智能体辩论、失败自愈、结果验证、HITL 闸门与跨轮经验库整合科研流程；作者自报在 ARC-Bench 领先 AI Scientist v2 54.7%，仍需独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-05018-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:52",
+    "title": "PaperOrchestra：把原始材料编排成论文",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "多智能体将想法摘要、实验日志、模板与指南转为 LaTeX 论文；作者报告其优于基线，但完整实验与独立复现仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2604-05018.html\">https://daily.egguo.com/articles/rsi-2604-05018.html</a></blockquote>\n<p>多智能体将想法摘要、实验日志、模板与指南转为 LaTeX 论文；作者报告其优于基线，但完整实验与独立复现仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-10116-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:38",
+    "title": "SAGE：用智能体生成可仿真具身场景",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "本文仅基于局部正文解读：SAGE 用 MCP 编排 3D 生成器与视觉/物理 critic，在 Isaac Sim 中验证稳定性，并通过多层增强与动作数据生成支撑具身策略训练；完整实验数值待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-10116.html\">https://daily.egguo.com/articles/rsi-2602-10116.html</a></blockquote>\n<p>本文仅基于局部正文解读：SAGE 用 MCP 编排 3D 生成器与视觉/物理 critic，在 Isaac Sim 中验证稳定性，并通过多层增强与动作数据生成支撑具身策略训练；完整实验数值待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-02474-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:46",
+    "title": "MemSkill：把记忆操作变成可演化技能库",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文自报将固定记忆操作重构为可学习、可演化的技能库，并由控制器、执行器和设计器闭环优化；交叉信号强，但局部材料缺少实验数值与公开审稿评分。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-02474.html\">https://daily.egguo.com/articles/rsi-2602-02474.html</a></blockquote>\n<p>论文自报将固定记忆操作重构为可学习、可演化的技能库，并由控制器、执行器和设计器闭环优化；交叉信号强，但局部材料缺少实验数值与公开审稿评分。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-22813-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:45",
+    "title": "MS-EDEN：降低 NVFP4 反向量化误差",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文提出 MS-EDEN 与 Quartet II，把 NVFP4 反向量化随机性从 FP4 元素迁移到微缩放因子，在保持无偏性的同时降低量化误差，并报告 Blackwell 内核加速。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-22813.html\">https://daily.egguo.com/articles/rsi-2601-22813.html</a></blockquote>\n<p>论文提出 MS-EDEN 与 Quartet II，把 NVFP4 反向量化随机性从 FP4 元素迁移到微缩放因子，在保持无偏性的同时降低量化误差，并报告 Blackwell 内核加速。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-22153-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:33",
+    "title": "DynamicVLA：把推理延迟纳入动作流",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "本文解读 DynamicVLA 如何用轻量 VLA、连续推理和延迟感知动作流缓解动态物体操作的感知执行错位，并核对 DOM 基准与外部信号边界。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2601-22153.html\">https://daily.egguo.com/articles/rsi-2601-22153.html</a></blockquote>\n<p>本文解读 DynamicVLA 如何用轻量 VLA、连续推理和延迟感知动作流缓解动态物体操作的感知执行错位，并核对 DOM 基准与外部信号边界。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-22027-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
