@@ -502,6 +502,156 @@
       </content:encoded>
       <itunes:duration>755</itunes:duration>
     </item>
+<item>
+      <title>长程 Agent 的关键：用审计状态替代自评轨迹</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2608-01964-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-01964-dual-20261206.mp3" length="3581660" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文将长程执行重构为显式任务状态管理，通过 Manage-Execute-Audit 循环与只读审计提升多基准表现；当前仅基于局部页面，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2608-01964.html">https://daily.egguo.com/articles/rsi-2608-01964.html</a></blockquote>
+<p>论文将长程执行重构为显式任务状态管理，通过 Manage-Execute-Audit 循环与只读审计提升多基准表现；当前仅基于局部页面，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>596</itunes:duration>
+    </item>
+<item>
+      <title>把奖励建模变成推理任务：RM-R1 的 CoR 路线</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-02387-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-02387-dual-20261206.mp3" length="3682460" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RM-R1将偏好奖励建模改写为先推理后判断：蒸馏评审轨迹，再用GRPO与可验证标签强化，并在三类RM基准上自报最高提升4.9%；完整表格与审稿仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-02387.html">https://daily.egguo.com/articles/rsi-2505-02387.html</a></blockquote>
+<p>RM-R1将偏好奖励建模改写为先推理后判断：蒸馏评审轨迹，再用GRPO与可验证标签强化，并在三类RM基准上自报最高提升4.9%；完整表格与审稿仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>613</itunes:duration>
+    </item>
+<item>
+      <title>AgentFlow：在多轮工具循环中在线优化规划</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2510-05592-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-05592-dual-20261206.mp3" length="2872460" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>AgentFlow将规划器嵌入多轮Agent循环，用Flow-GRPO把稀疏轨迹奖励广播为逐步更新；跨十项基准的作者自报增益显著，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2510-05592.html">https://daily.egguo.com/articles/rsi-2510-05592.html</a></blockquote>
+<p>AgentFlow将规划器嵌入多轮Agent循环，用Flow-GRPO把稀疏轨迹奖励广播为逐步更新；跨十项基准的作者自报增益显著，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>478</itunes:duration>
+    </item>
+<item>
+      <title>Spatial Forcing：用3D基础模型隐式对齐VLA视觉表征</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2510-12276-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-12276-dual-20261206.mp3" length="4114172" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>针对2D VLA空间感不足，论文在训练期用VGGT几何表征对齐VLA中间视觉token，作者报告成功率、训练效率与数据效率提升；当前仅核验摘要与局部正文。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2510-12276.html">https://daily.egguo.com/articles/rsi-2510-12276.html</a></blockquote>
+<p>针对2D VLA空间感不足，论文在训练期用VGGT几何表征对齐VLA中间视觉token，作者报告成功率、训练效率与数据效率提升；当前仅核验摘要与局部正文。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>685</itunes:duration>
+    </item>
+<item>
+      <title>PaCoRe：用并行协同把测试时算力扩到百万token</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-05593-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-05593-dual-20261206.mp3" length="3769724" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>PaCoRe用多轮并行探索、结论压缩与消息传递，在固定上下文下扩展到百万级测试时算力；作者报告8B模型HMMT 2025达94.5%，但预算与独立复现仍是关键边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-05593.html">https://daily.egguo.com/articles/rsi-2601-05593.html</a></blockquote>
+<p>PaCoRe用多轮并行探索、结论压缩与消息传递，在固定上下文下扩展到百万级测试时算力；作者报告8B模型HMMT 2025达94.5%，但预算与独立复现仍是关键边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>628</itunes:duration>
+    </item>
+<item>
+      <title>daVinci-Dev：用轨迹原生数据重塑 Agent mid-training</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-18418-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-18418-dual-20261206.mp3" length="4349900" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部页面解读：daVinci-Dev 以 PR 与可执行环境构建 action-observation 轨迹，将软件工程 Agent 能力前移到 mid-training，并在 SWE-Bench Verified 上报告领先开放配方结果。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-18418.html">https://daily.egguo.com/articles/rsi-2601-18418.html</a></blockquote>
+<p>基于局部页面解读：daVinci-Dev 以 PR 与可执行环境构建 action-observation 轨迹，将软件工程 Agent 能力前移到 mid-training，并在 SWE-Bench Verified 上报告领先开放配方结果。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>724</itunes:duration>
+    </item>
+<item>
+      <title>MathForge：把难题锻造成更强推理</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-20614-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-20614-dual-20261206.mp3" length="4472300" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部材料解读 MathForge：DGPO 用 MAD 归一化与难度加权修正 GRPO 偏差，MQR 保持答案增难；完整实验与外部复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-20614.html">https://daily.egguo.com/articles/rsi-2601-20614.html</a></blockquote>
+<p>基于局部材料解读 MathForge：DGPO 用 MAD 归一化与难度加权修正 GRPO 偏差，MQR 保持答案增难；完整实验与外部复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>745</itunes:duration>
+    </item>
+<item>
+      <title>DreamDojo：44k小时人类视频驱动机器人世界模型</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-06949-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-06949-dual-20261206.mp3" length="4356812" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于公开摘要与局部正文，DreamDojo用44k小时第一人称人类视频和连续latent actions预训练机器人世界模型，经后训练与蒸馏实现10.81 FPS；关键实验表和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-06949.html">https://daily.egguo.com/articles/rsi-2602-06949.html</a></blockquote>
+<p>基于公开摘要与局部正文，DreamDojo用44k小时第一人称人类视频和连续latent actions预训练机器人世界模型，经后训练与蒸馏实现10.81 FPS；关键实验表和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>726</itunes:duration>
+    </item>
+<item>
+      <title>Code2World：用可渲染代码重塑 GUI 世界模型</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-09856-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-09856-dual-20261206.mp3" length="4199420" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Code2World 将 GUI 世界模型建模为可渲染 HTML 生成，并用 AndroidCode、视觉反馈修订与 Render-Aware RL 支撑；主结果有作者自报与开源信号，但完整实验和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-09856.html">https://daily.egguo.com/articles/rsi-2602-09856.html</a></blockquote>
+<p>Code2World 将 GUI 世界模型建模为可渲染 HTML 生成，并用 AndroidCode、视觉反馈修订与 Render-Aware RL 支撑；主结果有作者自报与开源信号，但完整实验和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>699</itunes:duration>
+    </item>
+<item>
+      <title>Step 3.5 Flash：11B 激活下的开放前沿 Agent 模型</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-10604-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-10604-dual-20261206.mp3" length="3494108" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Step 3.5 Flash 以196B总参数、11B激活的MoE、混合注意力、MTP-3和MIS-PO面向低延迟Agent推理；材料支持作者自报强基准与开源信号，但完整实验和独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-10604.html">https://daily.egguo.com/articles/rsi-2602-10604.html</a></blockquote>
+<p>Step 3.5 Flash 以196B总参数、11B激活的MoE、混合注意力、MTP-3和MIS-PO面向低延迟Agent推理；材料支持作者自报强基准与开源信号，但完整实验和独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>582</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
