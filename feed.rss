@@ -29,7 +29,7 @@
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">col-agent-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-agent-20261207.mp3" length="8257892" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-agent-20261207.mp3" length="5471540" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 年度路线图专栏速听 Agent</itunes:subtitle>
       <description>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</description>
       <content:encoded>
@@ -42,7 +42,7 @@
 <p>基于站内 62 篇真实 Agent 论文（36 篇顶会）的年度路线图口播速听：Harness/Memory/Eval 三方向 H1→H2 演进与 2027 可证伪预测清单。</p>
 <p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
       </content:encoded>
-      <itunes:duration>972</itunes:duration>
+      <itunes:duration>650</itunes:duration>
     </item>
     <item>
       <title>2026 RSI 自进化年度演进与 2027 路线图速听：从「能改自己」到「可验证、防过拟合的递归闭环」</title>
