@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-24597-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:59",
+    "title": "Qwen-AgentWorld：把语言模型变成通用 Agent 的世界引擎",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文提出跨七域语言世界模型 Qwen-AgentWorld，用 CPT/SFT/RL 训练环境模拟器并构建 AgentWorldBench；当前材料为摘要与局部页面，性能数值待完整核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2606-24597.html\">https://daily.egguo.com/articles/rsi-2606-24597.html</a></blockquote>\n<p>论文提出跨七域语言世界模型 Qwen-AgentWorld，用 CPT/SFT/RL 训练环境模拟器并构建 AgentWorldBench；当前材料为摘要与局部页面，性能数值待完整核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-14141-dual-20261207.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-07",

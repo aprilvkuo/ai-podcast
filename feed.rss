@@ -3202,6 +3202,21 @@
       </content:encoded>
       <itunes:duration>370</itunes:duration>
     </item>
+<item>
+      <title>Qwen-AgentWorld：把语言模型变成通用 Agent 的世界引擎</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-24597-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-24597-dual-20261206.mp3" length="4679660" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出跨七域语言世界模型 Qwen-AgentWorld，用 CPT/SFT/RL 训练环境模拟器并构建 AgentWorldBench；当前材料为摘要与局部页面，性能数值待完整核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-24597.html">https://daily.egguo.com/articles/rsi-2606-24597.html</a></blockquote>
+<p>论文提出跨七域语言世界模型 Qwen-AgentWorld，用 CPT/SFT/RL 训练环境模拟器并构建 AgentWorldBench；当前材料为摘要与局部页面，性能数值待完整核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>779</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
