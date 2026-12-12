@@ -2302,6 +2302,156 @@
       </content:encoded>
       <itunes:duration>687</itunes:duration>
     </item>
+<item>
+      <title>AREX：用约束验证驱动递归自我改进</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2607-21461-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-21461-dual-20261206.mp3" length="4439900" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>AREX 将 deep research 拆为内循环检索与外循环约束审计，并用自主上下文更新维持改进状态；材料缺完整实验数值与独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2607-21461.html">https://daily.egguo.com/articles/rsi-2607-21461.html</a></blockquote>
+<p>AREX 将 deep research 拆为内循环检索与外循环约束审计，并用自主上下文更新维持改进状态；材料缺完整实验数值与独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>739</itunes:duration>
+    </item>
+<item>
+      <title>VFlash：把视觉规划从逐词解码变成整块几何预测</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2611-08449-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2611-08449-dual-20261206.mp3" length="3627164" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>VFlash 用 schema 驱动的整块 primitive 解码替代坐标 token 逐个生成，在局部材料报告更快更准，但完整实验、独立复现与代码可核验性仍待确认。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2611-08449.html">https://daily.egguo.com/articles/rsi-2611-08449.html</a></blockquote>
+<p>VFlash 用 schema 驱动的整块 primitive 解码替代坐标 token 逐个生成，在局部材料报告更快更准，但完整实验、独立复现与代码可核验性仍待确认。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>604</itunes:duration>
+    </item>
+<item>
+      <title>RSIFlow 解读：让优化器先诊断瓶颈，再选择改进工作流</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsiflow-adaptive-workflows-evolving-meta-agent-2610-21791-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsiflow-adaptive-workflows-evolving-meta-agent-2610-21791-dual-20261104.mp3" length="2407052" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RSIFlow 根据执行轨迹选择针对代码、工具或搜索的优化流程，再从结果改进元代理自身；梳理六基准实验与泛化边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsiflow-adaptive-workflows-evolving-meta-agent-2610-21791.html">https://daily.egguo.com/articles/rsiflow-adaptive-workflows-evolving-meta-agent-2610-21791.html</a></blockquote>
+<p>RSIFlow 根据执行轨迹选择针对代码、工具或搜索的优化流程，再从结果改进元代理自身；梳理六基准实验与泛化边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>401</itunes:duration>
+    </item>
+<item>
+      <title>ABBEL：用自然语言信念状态重塑长程 Agent 记忆</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-02721-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-02721-dual-20261206.mp3" length="3466892" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ABBEL把长程交互摘要改造为可监督的自然语言信念状态，并用重构式belief grading缩小与full context的差距；当前证据主要来自局部官方页面，尚无独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-02721.html">https://daily.egguo.com/articles/rsi-2604-02721.html</a></blockquote>
+<p>ABBEL把长程交互摘要改造为可监督的自然语言信念状态，并用重构式belief grading缩小与full context的差距；当前证据主要来自局部官方页面，尚无独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>577</itunes:duration>
+    </item>
+<item>
+      <title>ReQAT：低熵Token决定FP4推理成败</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-15682-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-15682-dual-20261206.mp3" length="4226780" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>本文基于摘要与局部正文解读ReQAT的低熵Token FP4训练框架；其声称同预算超BF16并提升吞吐，但完整实验与独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-15682.html">https://daily.egguo.com/articles/rsi-2606-15682.html</a></blockquote>
+<p>本文基于摘要与局部正文解读ReQAT的低熵Token FP4训练框架；其声称同预算超BF16并提升吞吐，但完整实验与独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>704</itunes:duration>
+    </item>
+<item>
+      <title>MLEvolve 解读：Kaggle 搜索为什么需要跨分支共享经验</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">mlevolve-progressive-graph-search-2606-06473-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/mlevolve-progressive-graph-search-2606-06473-dual-20261104.mp3" length="2668844" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 MLEvolve 的 Progressive MCGS、回顾记忆和分层代码生成，区分 12 小时奖牌成绩与搜索策略的真实贡献。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/mlevolve-progressive-graph-search-2606-06473.html">https://daily.egguo.com/articles/mlevolve-progressive-graph-search-2606-06473.html</a></blockquote>
+<p>解读 MLEvolve 的 Progressive MCGS、回顾记忆和分层代码生成，区分 12 小时奖牌成绩与搜索策略的真实贡献。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>444</itunes:duration>
+    </item>
+<item>
+      <title>PonderLM-2：把思考嵌入每个 token 的连续空间</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2509-23184-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2509-23184-dual-20261206.mp3" length="3362204" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出在预训练中为每个 token 生成连续 latent thought，并用 Jacobi 迭代并行训练；作者称同推理成本下优于双倍参数模型，外部有 ICML Spotlight 与引用信号，但完整实验和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2509-23184.html">https://daily.egguo.com/articles/rsi-2509-23184.html</a></blockquote>
+<p>论文提出在预训练中为每个 token 生成连续 latent thought，并用 Jacobi 迭代并行训练；作者称同推理成本下优于双倍参数模型，外部有 ICML Spotlight 与引用信号，但完整实验和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>560</itunes:duration>
+    </item>
+<item>
+      <title>WeMM-Embedding-Omni：腾讯全模态嵌入模型的工程实践与边界</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2612-15097-dual-20261212.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2612-15097-dual-20261212.mp3" length="3362636" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>腾讯发布覆盖文本/图像/音频/音视频的统一 bi-encoder 嵌入模型系列，通过三阶段训练实现跨模态检索 SOTA，但缺乏同行评审与消融细节。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2612-15097.html">https://daily.egguo.com/articles/rsi-2612-15097.html</a></blockquote>
+<p>腾讯发布覆盖文本/图像/音频/音视频的统一 bi-encoder 嵌入模型系列，通过三阶段训练实现跨模态检索 SOTA，但缺乏同行评审与消融细节。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>560</itunes:duration>
+    </item>
+<item>
+      <title>Skill Self-Play：用技能库作为骨架，让 LLM 自进化同时兼顾「多样性」与「可验证性」</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2607-22529-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-22529-dual-20261206.mp3" length="2960732" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>阿里 Qwen 团队等提出 Skill Self-Play 框架，用可进化的技能库调和 LLM 自进化中任务多样性与验证可靠性的矛盾，在 API-Bank、BFCL、ZebraLogic 上对 Qwen3-4B-Ins 取得 +42.9 / +12.0 绝对提升。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2607-22529.html">https://daily.egguo.com/articles/rsi-2607-22529.html</a></blockquote>
+<p>阿里 Qwen 团队等提出 Skill Self-Play 框架，用可进化的技能库调和 LLM 自进化中任务多样性与验证可靠性的矛盾，在 API-Bank、BFCL、ZebraLogic 上对 Qwen3-4B-Ins 取得 +42.9 / +12.0 绝对提升。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>493</itunes:duration>
+    </item>
+<item>
+      <title>EvoForesight 解读：真正的 RSI，不只进化 Agent，还要进化任务环境</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">evoforesight-open-world-recursive-self-improvement-2610-29784-dual-20261029.mp3</guid>
+      <pubDate>Thu, 29 Oct 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/evoforesight-open-world-recursive-self-improvement-2610-29784-dual-20261029.mp3" length="4196684" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>EvoForesight 用真实未来事件建立可验证的 RSI 闭环，联合优化预测模型、可复用技能和任务生成环境；拆解其防未来信息泄漏设计、FutureX 实验及通用 RSI 工程启发。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/evoforesight-open-world-recursive-self-improvement-2610-29784.html">https://daily.egguo.com/articles/evoforesight-open-world-recursive-self-improvement-2610-29784.html</a></blockquote>
+<p>EvoForesight 用真实未来事件建立可验证的 RSI 闭环，联合优化预测模型、可复用技能和任务生成环境；拆解其防未来信息泄漏设计、FutureX 实验及通用 RSI 工程启发。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>699</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
