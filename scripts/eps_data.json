@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-12500-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:27",
+    "title": "SenseNova-U1：像素与词元的原生统一",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SenseNova-U1 以 near-lossless 视觉接口、pixel-space flow matching 与 Native MoT 统一多模态理解和生成，但现有材料缺少完整实验数值与消融核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-12500.html\">https://daily.egguo.com/articles/rsi-2605-12500.html</a></blockquote>\n<p>SenseNova-U1 以 near-lossless 视觉接口、pixel-space flow matching 与 Native MoT 统一多模态理解和生成，但现有材料缺少完整实验数值与消融核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-27538-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:07",
+    "title": "LongCat-Next：把视觉音频词表化的统一自回归",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "LongCat-Next 提出 DiNA，将文本、视觉、音频统一离散词表化并用单一自回归目标建模；当前仅局部材料，性能自报待完整核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-27538.html\">https://daily.egguo.com/articles/rsi-2603-27538.html</a></blockquote>\n<p>LongCat-Next 提出 DiNA，将文本、视觉、音频统一离散词表化并用单一自回归目标建模；当前仅局部材料，性能自报待完整核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-05706-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:28",
+    "title": "推理模型难以主动遮蔽 CoT：可控性作为安全金丝雀",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文/作者自报提出 CoT-Control，用 13,000+ 任务测评推理模型按指令改变 CoT 的能力；当前模型可控性低，作者认为短期利好 CoT 监控，但完整实验与外部复现仍待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-05706.html\">https://daily.egguo.com/articles/rsi-2603-05706.html</a></blockquote>\n<p>论文/作者自报提出 CoT-Control，用 13,000+ 任务测评推理模型按指令改变 CoT 的能力；当前模型可控性低，作者认为短期利好 CoT 监控，但完整实验与外部复现仍待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-23866-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:31",
+    "title": "SWE-rebench V2：语言无关的 SWE 任务工厂",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SWE-rebench V2 用交互式环境合成、fail-to-pass 测试与 LLM Judge 构建跨 20 语言的可执行 SWE 训练任务；价值在数据生产工业化，完整实验仍需核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-23866.html\">https://daily.egguo.com/articles/rsi-2602-23866.html</a></blockquote>\n<p>SWE-rebench V2 用交互式环境合成、fail-to-pass 测试与 LLM Judge 构建跨 20 语言的可执行 SWE 训练任务；价值在数据生产工业化，完整实验仍需核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-15922-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:50",
+    "title": "DreamZero：视频世界模型化身零样本机器人策略",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "DreamZero 把预训练视频扩散模型改造成联合预测视频与动作的 WAM，自报在真实机器人零样本泛化、跨具身迁移与实时闭环控制上显著提升；完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-15922.html\">https://daily.egguo.com/articles/rsi-2602-15922.html</a></blockquote>\n<p>DreamZero 把预训练视频扩散模型改造成联合预测视频与动作的 WAM，自报在真实机器人零样本泛化、跨具身迁移与实时闭环控制上显著提升；完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-10947-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:18",
+    "title": "随机奖励为何抬分：RLVR 训练信号再审视",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "该文发现 Qwen2.5-Math 在随机或错误等伪奖励下仍可大幅提升，归因于 GRPO clip 偏置放大预训练高先验行为，并强调跨模型验证与伪奖励基线。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2506-10947.html\">https://daily.egguo.com/articles/rsi-2506-10947.html</a></blockquote>\n<p>该文发现 Qwen2.5-Math 在随机或错误等伪奖励下仍可大幅提升，归因于 GRPO clip 偏置放大预训练高先验行为，并强调跨模型验证与伪奖励基线。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-26860-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:15",
+    "title": "OpenVLHarness：把多模态工具证据变成可复用记忆",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "OpenVLHarness用任务级工具接口、证据渲染与持久化多模态记忆，把异构感知、搜索和代码工具输出变成可复用工件；作者自报在22个基准和8个骨干模型上显著增益，但完整实验与独立复现待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-26860.html\">https://daily.egguo.com/articles/rsi-2610-26860.html</a></blockquote>\n<p>OpenVLHarness用任务级工具接口、证据渲染与持久化多模态记忆，把异构感知、搜索和代码工具输出变成可复用工件；作者自报在22个基准和8个骨干模型上显著增益，但完整实验与独立复现待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-18615-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:21",
+    "title": "VideoJev：视频理解的可缓存候选打分",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "VideoJev 将视频时间定位与多选题问答统一为候选打分，并借助共享视频前缀的 Cached/Joint 推理降低重复查询延迟；证据主要来自作者自报实验与有限交叉信号。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-18615.html\">https://daily.egguo.com/articles/rsi-2610-18615.html</a></blockquote>\n<p>VideoJev 将视频时间定位与多选题问答统一为候选打分，并借助共享视频前缀的 Cached/Joint 推理降低重复查询延迟；证据主要来自作者自报实验与有限交叉信号。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-08311-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:54",
+    "title": "Ouroboros：自演化 Agent Harness 的野心与证据边界",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "解读 Ouroboros 如何把 agent harness 变成受评审提交约束的可演化代码库，并审视其 SOTA 自报、开源信号与复现边界。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2608-08311.html\">https://daily.egguo.com/articles/rsi-2608-08311.html</a></blockquote>\n<p>解读 Ouroboros 如何把 agent harness 变成受评审提交约束的可演化代码库，并审视其 SOTA 自报、开源信号与复现边界。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-06574-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "07:41",
+    "title": "把 Transformer 层变成可调用程序：PoLar 动态推理解读",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "作者将 LLM 层视为可调用函数，用输入条件化程序生成跳过与重复路径；局部正文显示搜索发现更短或更准程序，但预测器训练与成本仍需全文核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2606-06574.html\">https://daily.egguo.com/articles/rsi-2606-06574.html</a></blockquote>\n<p>作者将 LLM 层视为可调用函数，用输入条件化程序生成跳过与重复路径；局部正文显示搜索发现更短或更准程序，但预测器训练与成本仍需全文核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-30280-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
