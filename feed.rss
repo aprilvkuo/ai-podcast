@@ -1402,6 +1402,156 @@
       </content:encoded>
       <itunes:duration>693</itunes:duration>
     </item>
+<item>
+      <title>OneVL：世界模型监督的一步潜在驾驶推理</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-18486-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-18486-dual-20261206.mp3" length="3208988" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>OneVL将自动驾驶VLA的显式CoT压缩为一步预填充latent tokens，并用语言与未来帧双辅助解码器约束语义和场景动态；材料显示其以answer-only延迟超过显式CoT，但完整实验与独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-18486.html">https://daily.egguo.com/articles/rsi-2604-18486.html</a></blockquote>
+<p>OneVL将自动驾驶VLA的显式CoT压缩为一步预填充latent tokens，并用语言与未来帧双辅助解码器约束语义和场景动态；材料显示其以answer-only延迟超过显式CoT，但完整实验与独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>534</itunes:duration>
+    </item>
+<item>
+      <title>SkillsVote：Agent Skill 的闭环治理框架</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-18401-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-18401-dual-20261206.mp3" length="3806444" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>SkillsVote 将 Agent Skill 从收集、推荐到执行归因与受控演化组织成闭环；当前材料仅为摘要和局部正文，性能数值与完整消融仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-18401.html">https://daily.egguo.com/articles/rsi-2605-18401.html</a></blockquote>
+<p>SkillsVote 将 Agent Skill 从收集、推荐到执行归因与受控演化组织成闭环；当前材料仅为摘要和局部正文，性能数值与完整消融仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>634</itunes:duration>
+    </item>
+<item>
+      <title>SpatialClaw：以持久代码工作台重构空间推理接口</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-13673-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-13673-dual-20261206.mp3" length="3356156" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解读 SpatialClaw 如何以 persistent Python kernel 作为 VLM agent 的空间推理 action interface，并核查其自报结果与外部信号。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-13673.html">https://daily.egguo.com/articles/rsi-2606-13673.html</a></blockquote>
+<p>解读 SpatialClaw 如何以 persistent Python kernel 作为 VLM agent 的空间推理 action interface，并核查其自报结果与外部信号。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>559</itunes:duration>
+    </item>
+<item>
+      <title>WMRL：用世界模型解除 AutoResearch 的执行瓶颈</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2608-12564-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-12564-dual-20261206.mp3" length="3327788" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>WMRL 将 AutoResearch RL 中昂贵的环境执行替换为可批处理的 World Model，并用在线去偏与逆方差降噪补偿奖励误差；材料显示加速与性能为作者自报，材料中未见独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2608-12564.html">https://daily.egguo.com/articles/rsi-2608-12564.html</a></blockquote>
+<p>WMRL 将 AutoResearch RL 中昂贵的环境执行替换为可批处理的 World Model，并用在线去偏与逆方差降噪补偿奖励误差；材料显示加速与性能为作者自报，材料中未见独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>554</itunes:duration>
+    </item>
+<item>
+      <title>RecreationWorld：把GUI与代码循环变成可验证训练场</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2609-22000-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-22000-dual-20261206.mp3" length="4552940" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RecreationWorld以运行中的参考应用作为oracle，构建跨五平台的GUI+代码混合计算机使用环境与隐藏行为测试，并用自生成轨迹训练；材料显示OOD提升，但仅局部页面可核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2609-22000.html">https://daily.egguo.com/articles/rsi-2609-22000.html</a></blockquote>
+<p>RecreationWorld以运行中的参考应用作为oracle，构建跨五平台的GUI+代码混合计算机使用环境与隐藏行为测试，并用自生成轨迹训练；材料显示OOD提升，但仅局部页面可核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>758</itunes:duration>
+    </item>
+<item>
+      <title>VLA-RL：在线RL如何增强通用VLA操作</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2505-18719-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-18719-dual-20261206.mp3" length="3244844" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>VLA-RL把自回归VLA轨迹建模为多模态多轮对话，并用过程奖励与工程技巧做在线PPO微调；材料显示LIBERO与真实机器人有提升，但完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2505-18719.html">https://daily.egguo.com/articles/rsi-2505-18719.html</a></blockquote>
+<p>VLA-RL把自回归VLA轨迹建模为多模态多轮对话，并用过程奖励与工程技巧做在线PPO微调；材料显示LIBERO与真实机器人有提升，但完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>540</itunes:duration>
+    </item>
+<item>
+      <title>Being-H0：用人类视频预训练灵巧 VLA</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2507-15597-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2507-15597-dual-20261206.mp3" length="3692252" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Being-H0 以人手视频为灵巧操作预训练数据，提出 physical instruction tuning、part-level motion tokenization 与 UniHand；材料仅含摘要/局部正文，实验数值和独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2507-15597.html">https://daily.egguo.com/articles/rsi-2507-15597.html</a></blockquote>
+<p>Being-H0 以人手视频为灵巧操作预训练数据，提出 physical instruction tuning、part-level motion tokenization 与 UniHand；材料仅含摘要/局部正文，实验数值和独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>615</itunes:duration>
+    </item>
+<item>
+      <title>SLDAgent：让 LLM 自动发现更准的 Scaling Law</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2507-21184-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2507-21184-dual-20261206.mp3" length="2819324" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>提出 SLDBench 与 SLDAgent，以代码演化联合搜索 scaling law 表达式和拟合器；作者称在给定变量设置下外推优于人类定律，但独立复现和变量发现能力仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2507-21184.html">https://daily.egguo.com/articles/rsi-2507-21184.html</a></blockquote>
+<p>提出 SLDBench 与 SLDAgent，以代码演化联合搜索 scaling law 表达式和拟合器；作者称在给定变量设置下外推优于人类定律，但独立复现和变量发现能力仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>469</itunes:duration>
+    </item>
+<item>
+      <title>熵自适应微调：用不确定性抑制灾难性遗忘</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-02151-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-02151-dual-20261206.mp3" length="2875052" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出用Top-K token熵为SFT损失做软门控，抑制低熵低概率冲突token的破坏性梯度，在局部材料中显示可保持下游并减轻通用能力退化，完整实验仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-02151.html">https://daily.egguo.com/articles/rsi-2601-02151.html</a></blockquote>
+<p>论文提出用Top-K token熵为SFT损失做软门控，抑制低熵低概率冲突token的破坏性梯度，在局部材料中显示可保持下游并减轻通用能力退化，完整实验仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>479</itunes:duration>
+    </item>
+<item>
+      <title>Terminal-Bench：把真实终端任务变成硬基准</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-11868-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-11868-dual-20261206.mp3" length="3748700" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Terminal-Bench 2.0 以 89 个真实终端任务、容器环境与可执行测试构建硬基准；材料显示前沿 Agent 完成率不足 65%，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-11868.html">https://daily.egguo.com/articles/rsi-2601-11868.html</a></blockquote>
+<p>Terminal-Bench 2.0 以 89 个真实终端任务、容器环境与可执行测试构建硬基准；材料显示前沿 Agent 完成率不足 65%，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>624</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
