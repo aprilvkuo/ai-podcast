@@ -352,6 +352,156 @@
       </content:encoded>
       <itunes:duration>716</itunes:duration>
     </item>
+<item>
+      <title>VBVR-Pro：让原生视觉推理可训练可验证</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2608-26105-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-26105-dual-20261206.mp3" length="3239516" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>VBVR-Pro 用 300 个程序化任务、任务级可验证奖励和受控模态比较，构建可训练可评估的原生视觉推理闭环；当前证据主要来自 arXiv 预印本与局部页面。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2608-26105.html">https://daily.egguo.com/articles/rsi-2608-26105.html</a></blockquote>
+<p>VBVR-Pro 用 300 个程序化任务、任务级可验证奖励和受控模态比较，构建可训练可评估的原生视觉推理闭环；当前证据主要来自 arXiv 预印本与局部页面。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>539</itunes:duration>
+    </item>
+<item>
+      <title>NeoHorse-1：把路由痕迹变成自我改进燃料</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2609-08183-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-08183-dual-20261206.mp3" length="3978236" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>NeoHorse-1 将 routing harness 轨迹、能力需求信号与评测反馈组织成后训练闭环；作者自报十基准宏观分提升，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2609-08183.html">https://daily.egguo.com/articles/rsi-2609-08183.html</a></blockquote>
+<p>NeoHorse-1 将 routing harness 轨迹、能力需求信号与评测反馈组织成后训练闭环；作者自报十基准宏观分提升，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>663</itunes:duration>
+    </item>
+<item>
+      <title>让模型编辑自己的上下文：Context Language Models 解读</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2609-37725-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-37725-dual-20261206.mp3" length="3627020" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出把长程 Agent 的 context 变成可编辑文件，由模型直接改写与学习管理；作者自报多任务准确率与FLOPs改善，但仅arXiv预印本且缺独立复现。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2609-37725.html">https://daily.egguo.com/articles/rsi-2609-37725.html</a></blockquote>
+<p>论文提出把长程 Agent 的 context 变成可编辑文件，由模型直接改写与学习管理；作者自报多任务准确率与FLOPs改善，但仅arXiv预印本且缺独立复现。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>604</itunes:duration>
+    </item>
+<item>
+      <title>mimic-video：用视频模型潜在规划替代 VLA 物理学习</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2512-15692-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2512-15692-dual-20261206.mp3" length="3370844" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>mimic-video 将预训练视频模型的潜在视觉计划接入 flow matching 动作解码器，用 IDM 降低机器人控制的样本与收敛成本；实验数值主要来自作者自报，完整表格待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2512-15692.html">https://daily.egguo.com/articles/rsi-2512-15692.html</a></blockquote>
+<p>mimic-video 将预训练视频模型的潜在视觉计划接入 flow matching 动作解码器，用 IDM 降低机器人控制的样本与收敛成本；实验数值主要来自作者自报，完整表格待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>561</itunes:duration>
+    </item>
+<item>
+      <title>RLM：把长提示变成可递归执行的环境</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2512-24601-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2512-24601-dual-20261206.mp3" length="4039292" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RLM 将长提示外部化为 REPL 变量，让 LLM 通过代码切片与递归子调用处理超长输入；作者自报多项长上下文基准提升，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2512-24601.html">https://daily.egguo.com/articles/rsi-2512-24601.html</a></blockquote>
+<p>RLM 将长提示外部化为 REPL 变量，让 LLM 通过代码切片与递归子调用处理超长输入；作者自报多项长上下文基准提升，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>673</itunes:duration>
+    </item>
+<item>
+      <title>Being-H0.5：以人类动作统一跨本体 VLA 预训练</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-12993-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-12993-dual-20261206.mp3" length="4167452" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>Being-H0.5 以 UniHand-2.0、统一动作空间和 MoT/MoF 构建跨本体 VLA；作者自报 LIBERO 98.9%、RoboCasa 53.9% 与五类真机结果。材料仅覆盖局部正文，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-12993.html">https://daily.egguo.com/articles/rsi-2601-12993.html</a></blockquote>
+<p>Being-H0.5 以 UniHand-2.0、统一动作空间和 MoT/MoF 构建跨本体 VLA；作者自报 LIBERO 98.9%、RoboCasa 53.9% 与五类真机结果。材料仅覆盖局部正文，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>694</itunes:duration>
+    </item>
+<item>
+      <title>自蒸馏把示范变成 on-policy 信号</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-19897-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-19897-dual-20261206.mp3" length="4952396" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出 SDFT：以示范条件化模型为教师、当前学生为采样器，把专家示范转成 on-policy 蒸馏信号以缓解持续学习遗忘；本文仅基于局部材料解读。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-19897.html">https://daily.egguo.com/articles/rsi-2601-19897.html</a></blockquote>
+<p>论文提出 SDFT：以示范条件化模型为教师、当前学生为采样器，把专家示范转成 on-policy 蒸馏信号以缓解持续学习遗忘；本文仅基于局部材料解读。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>825</itunes:duration>
+    </item>
+<item>
+      <title>RoboMME：机器人记忆能力的统一评测坐标</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-04639-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-04639-dual-20261206.mp3" length="4357244" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>RoboMME 用时间/空间/对象/程序四类任务统一评测历史依赖 VLA；材料显示有 ICML Oral、官方代码与高引用信号，但完整实验数值待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-04639.html">https://daily.egguo.com/articles/rsi-2603-04639.html</a></blockquote>
+<p>RoboMME 用时间/空间/对象/程序四类任务统一评测历史依赖 VLA；材料显示有 ICML Oral、官方代码与高引用信号，但完整实验数值待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>726</itunes:duration>
+    </item>
+<item>
+      <title>预训练权重周围的稠密专家：重新理解大模型后训练</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-12228-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-12228-dual-20261206.mp3" length="3258092" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文提出大模型预训练权重邻域密集分布任务专家，随机扰动、Top-K 筛选与多数投票可在部分后训练任务上接近 PPO、GRPO、ES；结论基于局部材料，完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-12228.html">https://daily.egguo.com/articles/rsi-2603-12228.html</a></blockquote>
+<p>论文提出大模型预训练权重邻域密集分布任务专家，随机扰动、Top-K 筛选与多数投票可在部分后训练任务上接近 PPO、GRPO、ES；结论基于局部材料，完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>542</itunes:duration>
+    </item>
+<item>
+      <title>TriAttention：用 RoPE 前 Q/K 中心重构 KV 压缩</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2604-04921-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2604-04921-dual-20261206.mp3" length="4535084" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>TriAttention 发现 RoPE 前 Q/K 向量集中在稳定中心，用三角级数预测位置偏好来筛选 KV，在 AIME/MATH 上报告等精度下 2.5 倍吞吐或 10.7 倍显存下降；结论仍待完整实验与独立复现核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2604-04921.html">https://daily.egguo.com/articles/rsi-2604-04921.html</a></blockquote>
+<p>TriAttention 发现 RoPE 前 Q/K 向量集中在稳定中心，用三角级数预测位置偏好来筛选 KV，在 AIME/MATH 上报告等精度下 2.5 倍吞吐或 10.7 倍显存下降；结论仍待完整实验与独立复现核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>755</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
