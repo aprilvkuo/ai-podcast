@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-00615-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:45",
+    "title": "ACON：把长程 Agent 的上下文压缩做成可优化准则",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "ACON针对长程Agent上下文膨胀，用失败驱动的压缩准则优化历史与观测，并蒸馏小模型降低开销；关键实验仍待全文核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2510-00615.html\">https://daily.egguo.com/articles/rsi-2510-00615.html</a></blockquote>\n<p>ACON针对长程Agent上下文膨胀，用失败驱动的压缩准则优化历史与观测，并蒸馏小模型降低开销；关键实验仍待全文核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-24119-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:42",
+    "title": "零和自博弈：把游戏胜负变成推理训练场",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "SPIRAL 用共享策略的多轮零和自博弈与 RAE 稳定训练，作者自报在 8 个推理基准上最高提升 10.5 个百分点；当前仅基于摘要与局部正文，完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2506-24119.html\">https://daily.egguo.com/articles/rsi-2506-24119.html</a></blockquote>\n<p>SPIRAL 用共享策略的多轮零和自博弈与 RAE 稳定训练，作者自报在 8 个推理基准上最高提升 10.5 个百分点；当前仅基于摘要与局部正文，完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2506-14770-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:54",
+    "title": "GMT：自适应采样与MoE驱动统一人形跟踪",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "GMT用自适应采样、Motion MoE与两阶段师生蒸馏训练单一策略跟踪多种人形全身动作；外部信号显示代码与IROS标注，但完整结果表待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2506-14770.html\">https://daily.egguo.com/articles/rsi-2506-14770.html</a></blockquote>\n<p>GMT用自适应采样、Motion MoE与两阶段师生蒸馏训练单一策略跟踪多种人形全身动作；外部信号显示代码与IROS标注，但完整结果表待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2505-19223-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:01",
+    "title": "LLaDA 1.5：用 VRPO 稳住扩散模型偏好对齐",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "解读 VRPO 如何通过 ELBO 偏好分数方差分析改进 MDM 对齐，并核查其自报实验、开源产物与外部引用信号。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2505-19223.html\">https://daily.egguo.com/articles/rsi-2505-19223.html</a></blockquote>\n<p>解读 VRPO 如何通过 ELBO 偏好分数方差分析改进 MDM 对齐，并核查其自报实验、开源产物与外部引用信号。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2502-01534-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:29",
+    "title": "偏好泄漏：LLM-as-a-judge 的隐性污染",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文提出 preference leakage：当合成数据生成器与 judge LLM 相关时，student model 可能因继承的风格或格式偏好获得虚高评分。材料仅含局部正文，完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2502-01534.html\">https://daily.egguo.com/articles/rsi-2502-01534.html</a></blockquote>\n<p>论文提出 preference leakage：当合成数据生成器与 judge LLM 相关时，student model 可能因继承的风格或格式偏好获得虚高评分。材料仅含局部正文，完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-39302-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:13",
+    "title": "好视图让柏拉图表示从假设变定理",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文把 PRH 在理想化 JEPA 下形式化为共享正样本导致谱嵌入同构的定理，并用文本 JEPA 自报以更少样本、更小模型获得更强跨模态对齐；结论仍受局部材料与复现边界限制。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-39302.html\">https://daily.egguo.com/articles/rsi-2610-39302.html</a></blockquote>\n<p>论文把 PRH 在理想化 JEPA 下形式化为共享正样本导致谱嵌入同构的定理，并用文本 JEPA 自报以更少样本、更小模型获得更强跨模态对齐；结论仍受局部材料与复现边界限制。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2610-22471-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "08:20",
+    "title": "GPT-6-Astra：能力跨阈值，落地未过关",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "该报告以统一ICL与扩展步数协议评估GPT-6-Astra的12项具身基准、harness和真机部署，认为其能力跨过阈值但尚未达到实用具身智能。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2610-22471.html\">https://daily.egguo.com/articles/rsi-2610-22471.html</a></blockquote>\n<p>该报告以统一ICL与扩展步数协议评估GPT-6-Astra的12项具身基准、harness和真机部署，认为其能力跨过阈值但尚未达到实用具身智能。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-39601-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:54",
+    "title": "GroundingPI：以视觉基元筑造具身感知底座",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "GroundingPI 将点框等视觉基元量化为共享词表，构建4B grounding基础模型，并在34个基准与机器人/驾驶下游任务上报告领先结果；代码与HF产物可用，但尚缺公开审稿和独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-39601.html\">https://daily.egguo.com/articles/rsi-2609-39601.html</a></blockquote>\n<p>GroundingPI 将点框等视觉基元量化为共享词表，构建4B grounding基础模型，并在34个基准与机器人/驾驶下游任务上报告领先结果；代码与HF产物可用，但尚缺公开审稿和独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-19969-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "07:59",
+    "title": "DeepSeek-V4.1-Flash：KV Cache 压到 890 字节/token",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "基于摘要与局部正文解读 DeepSeek-V4.1-Flash：以 CED、CSA2、FP4 KV 与有界重放把每 token 全局 KV 压到 890 字节；性能主张仍待完整实验核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-19969.html\">https://daily.egguo.com/articles/rsi-2609-19969.html</a></blockquote>\n<p>基于摘要与局部正文解读 DeepSeek-V4.1-Flash：以 CED、CSA2、FP4 KV 与有界重放把每 token 全局 KV 压到 890 字节；性能主张仍待完整实验核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2609-00111-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "11:26",
+    "title": "Qwen-Drive-1.0：统一 3D 感知、VQA 与规划的 VLM",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "Qwen-Drive-1.0在保持Qwen3.5-4B架构不变的前提下，用BEV感知探针与Planning Expert统一3D感知、driving VQA和轨迹生成；数值来自局部页面，需独立复现。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2609-00111.html\">https://daily.egguo.com/articles/rsi-2609-00111.html</a></blockquote>\n<p>Qwen-Drive-1.0在保持Qwen3.5-4B架构不变的前提下，用BEV感知探针与Planning Expert统一3D感知、driving VQA和轨迹生成；数值来自局部页面，需独立复现。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-12500-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",
