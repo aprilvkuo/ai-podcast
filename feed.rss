@@ -69,7 +69,7 @@
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">weekly-paper-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" length="11420732" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/weekly-paper-20261207.mp3" length="8303780" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 蛋播每周论文速听 第 1 期</itunes:subtitle>
       <description>基于 brief.egguo.com 本周 8 篇高分论文的中文口播速听：Claw-Eval、AgentLeak、Mobile-Agent-v3.5、LingBot-Map、ABot-M0、Harness VLA、OPD 奖励外推与 FrontierCS 2，三主题串讲加实操避坑总结。</description>
       <content:encoded>
@@ -160,7 +160,7 @@
 <p>[71分] FrontierCS 2：让 Agent 重写论文贡献并超越作者代码</p>
 <p>🔗 <a href="https://brief.egguo.com/articles/rsi-2610-29932.html">https://brief.egguo.com/articles/rsi-2610-29932.html</a></p>]]>
       </content:encoded>
-      <itunes:duration>1351</itunes:duration>
+      <itunes:duration>976</itunes:duration>
     </item>
     <item>
       <title>对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”</title>
