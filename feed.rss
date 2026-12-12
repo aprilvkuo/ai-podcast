@@ -49,7 +49,7 @@
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">col-rsi-20261207.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-rsi-20261207.mp3" length="7563692" type="audio/mpeg"/>
+      <enclosure url="https://aprilvkuo.github.io/ai-podcast/episodes/col-rsi-20261207.mp3" length="7058444" type="audio/mpeg"/>
       <itunes:subtitle>每日观察 · 年度路线图专栏速听 RSI</itunes:subtitle>
       <description>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</description>
       <content:encoded>
@@ -62,7 +62,7 @@
 <p>基于站内 62 篇真实 RSI 论文（34 篇顶会、12 篇 Oral/Spotlight）的年度路线图口播速听：Model/Harness/Data&amp;Env/Verifier 四方向 H1→H2 演进与 2027 可证伪预测清单。</p>
 <p>🎧 本期为专栏口播速听版（双人对话，free-pool 整理 + edge-tts 合成），完整表格与证据细节请看原文。</p>]]>
       </content:encoded>
-      <itunes:duration>893</itunes:duration>
+      <itunes:duration>840</itunes:duration>
     </item>
     <item>
       <title>AI 与 RSI 每周论文速听（2026 年 12 月第 1 期）：评测轨迹审计、具身动作流形与后训练闭环</title>
