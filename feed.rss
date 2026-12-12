@@ -3262,6 +3262,21 @@
       </content:encoded>
       <itunes:duration>748</itunes:duration>
     </item>
+<item>
+      <title>A-RSI 解读：AI 什么时候应该换题？从任务刷新到可验证自我改进</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">a-rsi-adaptive-task-refresh-zero-data-multimodal-2610-38568-dual-20261103.mp3</guid>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/a-rsi-adaptive-task-refresh-zero-data-multimodal-2610-38568-dual-20261103.mp3" length="3907964" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>A-RSI 通过训练日志判断何时刷新任务池，并用程序计算可核验答案。拆解 GRPO 学习信号、57.77→61.05 的实验、换题时机尚未独立证明的局限，以及对 Kaggle RSI 的启发。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/a-rsi-adaptive-task-refresh-zero-data-multimodal-2610-38568.html">https://daily.egguo.com/articles/a-rsi-adaptive-task-refresh-zero-data-multimodal-2610-38568.html</a></blockquote>
+<p>A-RSI 通过训练日志判断何时刷新任务池，并用程序计算可核验答案。拆解 GRPO 学习信号、57.77→61.05 的实验、换题时机尚未独立证明的局限，以及对 Kaggle RSI 的启发。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>651</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
