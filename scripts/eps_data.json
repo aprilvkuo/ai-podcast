@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-09312-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "12:48",
+    "title": "用计算图验证CoT：CRV机制解读",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "CRV把CoT步骤建模为可解释归因图，以结构指纹判定正误，并声称可用单特征干预纠错；材料仅覆盖摘要与局部正文，完整数值待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2510-09312.html\">https://daily.egguo.com/articles/rsi-2510-09312.html</a></blockquote>\n<p>CRV把CoT步骤建模为可解释归因图，以结构指纹判定正误，并声称可用单特征干预纠错；材料仅覆盖摘要与局部正文，完整数值待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-17074-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:55",
+    "title": "PRISM：Mid-Training 如何决定推理与 RL 上限",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "PRISM 自报用约27B高质量token的mid-training提升math/code/science并改善后续RL；多源信号支持ICML录用，但代码与独立复现仍缺。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2603-17074.html\">https://daily.egguo.com/articles/rsi-2603-17074.html</a></blockquote>\n<p>PRISM 自报用约27B高质量token的mid-training提升math/code/science并改善后续RL；多源信号支持ICML录用，但代码与独立复现仍缺。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-11510-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "10:40",
+    "title": "AgentLeak：多智能体隐私泄露藏在内部通道",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "AgentLeak构建七通道多智能体隐私泄露基准，发现最终输出泄露下降但内部消息与共享记忆使系统总暴露达68.9%，输出审计漏掉41.7%违规。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2602-11510.html\">https://daily.egguo.com/articles/rsi-2602-11510.html</a></blockquote>\n<p>AgentLeak构建七通道多智能体隐私泄露基准，发现最终输出泄露下降但内部消息与共享记忆使系统总暴露达68.9%，输出审计漏掉41.7%违规。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
+    "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-13301-dual-20261206.mp3",
+    "ep_num": "解",
+    "ep_date": "2026-12-06",
+    "dur": "09:57",
+    "title": "SU-01：统一 Scaling 打造奥赛级推理",
+    "source": "每日观察 · 重点论文解读",
+    "desc": "论文/作者提出三阶段统一配方：反向困惑度长 CoT SFT、可验证到证明级两阶段 RL，以及自验证 TTS，将 30B-A3B 模型推向 IMO/USAMO/IPhO 金牌级表现；外部证据确认代码与引用信号，但完整实验待核验。",
+    "note_inner": "<blockquote>原文：<a href=\"https://daily.egguo.com/articles/rsi-2605-13301.html\">https://daily.egguo.com/articles/rsi-2605-13301.html</a></blockquote>\n<p>论文/作者提出三阶段统一配方：反向困惑度长 CoT SFT、可验证到证明级两阶段 RL，以及自验证 TTS，将 30B-A3B 模型推向 IMO/USAMO/IPhO 金牌级表现；外部证据确认代码与引用信号，但完整实验待核验。</p>\n<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>"
+  },
+  {
     "url": "https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2607-15330-dual-20261206.mp3",
     "ep_num": "解",
     "ep_date": "2026-12-06",

@@ -3127,6 +3127,66 @@
       </content:encoded>
       <itunes:duration>780</itunes:duration>
     </item>
+<item>
+      <title>SU-01：统一 Scaling 打造奥赛级推理</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-13301-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-13301-dual-20261206.mp3" length="3582956" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文/作者提出三阶段统一配方：反向困惑度长 CoT SFT、可验证到证明级两阶段 RL，以及自验证 TTS，将 30B-A3B 模型推向 IMO/USAMO/IPhO 金牌级表现；外部证据确认代码与引用信号，但完整实验待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-13301.html">https://daily.egguo.com/articles/rsi-2605-13301.html</a></blockquote>
+<p>论文/作者提出三阶段统一配方：反向困惑度长 CoT SFT、可验证到证明级两阶段 RL，以及自验证 TTS，将 30B-A3B 模型推向 IMO/USAMO/IPhO 金牌级表现；外部证据确认代码与引用信号，但完整实验待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>597</itunes:duration>
+    </item>
+<item>
+      <title>AgentLeak：多智能体隐私泄露藏在内部通道</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-11510-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-11510-dual-20261206.mp3" length="3840284" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>AgentLeak构建七通道多智能体隐私泄露基准，发现最终输出泄露下降但内部消息与共享记忆使系统总暴露达68.9%，输出审计漏掉41.7%违规。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-11510.html">https://daily.egguo.com/articles/rsi-2602-11510.html</a></blockquote>
+<p>AgentLeak构建七通道多智能体隐私泄露基准，发现最终输出泄露下降但内部消息与共享记忆使系统总暴露达68.9%，输出审计漏掉41.7%违规。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>640</itunes:duration>
+    </item>
+<item>
+      <title>PRISM：Mid-Training 如何决定推理与 RL 上限</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-17074-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-17074-dual-20261206.mp3" length="3575756" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>PRISM 自报用约27B高质量token的mid-training提升math/code/science并改善后续RL；多源信号支持ICML录用，但代码与独立复现仍缺。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-17074.html">https://daily.egguo.com/articles/rsi-2603-17074.html</a></blockquote>
+<p>PRISM 自报用约27B高质量token的mid-training提升math/code/science并改善后续RL；多源信号支持ICML录用，但代码与独立复现仍缺。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>595</itunes:duration>
+    </item>
+<item>
+      <title>用计算图验证CoT：CRV机制解读</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2510-09312-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-09312-dual-20261206.mp3" length="4609100" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>CRV把CoT步骤建模为可解释归因图，以结构指纹判定正误，并声称可用单特征干预纠错；材料仅覆盖摘要与局部正文，完整数值待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2510-09312.html">https://daily.egguo.com/articles/rsi-2510-09312.html</a></blockquote>
+<p>CRV把CoT步骤建模为可解释归因图，以结构指纹判定正误，并声称可用单特征干预纠错；材料仅覆盖摘要与局部正文，完整数值待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>768</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
