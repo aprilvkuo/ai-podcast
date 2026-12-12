@@ -2947,6 +2947,36 @@
       </content:encoded>
       <itunes:duration>713</itunes:duration>
     </item>
+<item>
+      <title>HarnessMM 解读：Agent 不必重复思考，RSI 可以直接优化推理调用</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">harnessmm-recursive-self-improvement-2610-32813-dual-20261029.mp3</guid>
+      <pubDate>Thu, 29 Oct 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/harnessmm-recursive-self-improvement-2610-32813-dual-20261029.mp3" length="3351404" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>从 EDG 可执行决策图、GDR 条件复用和 CCS 回调替代解释 HarnessMM；核查 Codex/DeepSeek Harness 的 Token 节省、MBPP 消融与负面实验，并讨论通用 RSI 系统的适用边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/harnessmm-recursive-self-improvement-2610-32813.html">https://daily.egguo.com/articles/harnessmm-recursive-self-improvement-2610-32813.html</a></blockquote>
+<p>从 EDG 可执行决策图、GDR 条件复用和 CCS 回调替代解释 HarnessMM；核查 Codex/DeepSeek Harness 的 Token 节省、MBPP 消融与负面实验，并讨论通用 RSI 系统的适用边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>558</itunes:duration>
+    </item>
+<item>
+      <title>AmphionLive：开源全双工语音交互 Agent 的数据、模型与工程栈</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2612-13684-dual-20261210.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2612-13684-dual-20261210.mp3" length="4830140" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>提出全栈开源的全双工语音交互方案，包含 55.8k 小时合成数据集、三档 Thinker-Talker 模型（1.7B/4B/9B）及可嵌入编码 Agent 的语音 harness，通过 80ms 并行决策实现实时对话与异步工具调用的并发执行。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2612-13684.html">https://daily.egguo.com/articles/rsi-2612-13684.html</a></blockquote>
+<p>提出全栈开源的全双工语音交互方案，包含 55.8k 小时合成数据集、三档 Thinker-Talker 模型（1.7B/4B/9B）及可嵌入编码 Agent 的语音 harness，通过 80ms 并行决策实现实时对话与异步工具调用的并发执行。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>804</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
