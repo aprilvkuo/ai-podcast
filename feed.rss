@@ -1102,6 +1102,156 @@
       </content:encoded>
       <itunes:duration>525</itunes:duration>
     </item>
+<item>
+      <title>ACE：把上下文演进成自改进 playbook</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2510-04618-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2510-04618-dual-20261206.mp3" length="3779948" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ACE 将上下文做成可增量演进的 playbook，用 Reflector/Curator 与 grow-and-refine 缓解 brevity bias 和 context collapse，作者自报在 agent 与金融任务上提升并降低成本。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2510-04618.html">https://daily.egguo.com/articles/rsi-2510-04618.html</a></blockquote>
+<p>ACE 将上下文做成可增量演进的 playbook，用 Reflector/Curator 与 grow-and-refine 缓解 brevity bias 和 context collapse，作者自报在 agent 与金融任务上提升并降低成本。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>629</itunes:duration>
+    </item>
+<item>
+      <title>MiMo-V2-Flash：混合注意力与MOPD的效率路线</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-02780-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-02780-dual-20261206.mp3" length="3855980" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于摘要与局部页面解读 MiMo-V2-Flash 的 5:1 混合注意力、MTP 自投机解码与 MOPD 多教师蒸馏；作者报告强推理和软件工程成绩，外部信号显示高关注度，但完整实验与独立复现待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-02780.html">https://daily.egguo.com/articles/rsi-2601-02780.html</a></blockquote>
+<p>基于摘要与局部页面解读 MiMo-V2-Flash 的 5:1 混合注意力、MTP 自投机解码与 MOPD 多教师蒸馏；作者报告强推理和软件工程成绩，外部信号显示高关注度，但完整实验与独立复现待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>642</itunes:duration>
+    </item>
+<item>
+      <title>GDPO：拆解多奖励归一化，缓解GRPO信号坍缩</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2601-05242-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2601-05242-dual-20261206.mp3" length="3885356" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>论文指出多奖励GRPO先求和再归一化会压缩训练信号，GDPO改为逐奖励归一化后聚合并做batch归一化；交叉信号显示ICML 2026 regular与官方代码，但完整实验和公开审稿仍需核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2601-05242.html">https://daily.egguo.com/articles/rsi-2601-05242.html</a></blockquote>
+<p>论文指出多奖励GRPO先求和再归一化会压缩训练信号，GDPO改为逐奖励归一化后聚合并做batch归一化；交叉信号显示ICML 2026 regular与官方代码，但完整实验和公开审稿仍需核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>647</itunes:duration>
+    </item>
+<item>
+      <title>CVE-Factory：把稀疏CVE变成可执行Agent任务</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2602-03012-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2602-03012-dual-20261206.mp3" length="3332396" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>面向Code Agent安全评测，CVE-Factory用多代理与可执行验证把稀疏CVE元数据转为任务环境，并构建LiveCVEBench与训练数据；结论主要来自作者自报与索引信号。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2602-03012.html">https://daily.egguo.com/articles/rsi-2602-03012.html</a></blockquote>
+<p>面向Code Agent安全评测，CVE-Factory用多代理与可执行验证把稀疏CVE元数据转为任务环境，并构建LiveCVEBench与训练数据；结论主要来自作者自报与索引信号。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>555</itunes:duration>
+    </item>
+<item>
+      <title>ReBalance：在过度与不足思考间动态校准</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2603-12372-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2603-12372-dual-20261206.mp3" length="3339452" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>ReBalance 用置信度与方差识别过度/不足思考，并通过隐藏状态引导动态平衡推理长度与准确率；证据含 ICLR Poster 与开源信号，但完整实验表与公开审稿未见。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2603-12372.html">https://daily.egguo.com/articles/rsi-2603-12372.html</a></blockquote>
+<p>ReBalance 用置信度与方差识别过度/不足思考，并通过隐藏状态引导动态平衡推理长度与准确率；证据含 ICLR Poster 与开源信号，但完整实验表与公开审稿未见。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>556</itunes:duration>
+    </item>
+<item>
+      <title>Cola DLM：把扩散搬进连续语义潜空间</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2605-06548-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2605-06548-dual-20261206.mp3" length="3995372" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>基于局部正文解读Cola DLM：以Text VAE压缩文本，用Flow Matching学习连续潜先验，并通过块因果DiT与条件解码实现非自回归生成；外部有代码与引用信号，但完整实验和独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2605-06548.html">https://daily.egguo.com/articles/rsi-2605-06548.html</a></blockquote>
+<p>基于局部正文解读Cola DLM：以Text VAE压缩文本，用Flow Matching学习连续潜先验，并通过块因果DiT与条件解码实现非自回归生成；外部有代码与引用信号，但完整实验和独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>665</itunes:duration>
+    </item>
+<item>
+      <title>KVarN：用方差归一化抑制 KV-Cache 误差累积</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2606-03458-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2606-03458-dual-20261206.mp3" length="3082556" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>KVarN 将 Hadamard 旋转与双轴方差归一化结合，针对自回归解码中的 KV-cache token scale 误差与累积漂移，材料显示其在 2-bit 生成式基准上自称 SOTA，但完整实验与独立复现仍待核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2606-03458.html">https://daily.egguo.com/articles/rsi-2606-03458.html</a></blockquote>
+<p>KVarN 将 Hadamard 旋转与双轴方差归一化结合，针对自回归解码中的 KV-cache token scale 误差与累积漂移，材料显示其在 2-bit 生成式基准上自称 SOTA，但完整实验与独立复现仍待核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>513</itunes:duration>
+    </item>
+<item>
+      <title>SPADE：让环境设计成为可训练组件</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2608-19197-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2608-19197-dual-20261206.mp3" length="3639260" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>SPADE 让同一 LLM 生成 Gym 风格可执行环境，并用带提示与无提示回报差训练环境设计器；作者报告多类基准与工具调用任务提升，但当前仅局部材料可核验。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2608-19197.html">https://daily.egguo.com/articles/rsi-2608-19197.html</a></blockquote>
+<p>SPADE 让同一 LLM 生成 Gym 风格可执行环境，并用带提示与无提示回报差训练环境设计器；作者报告多类基准与工具调用任务提升，但当前仅局部材料可核验。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>606</itunes:duration>
+    </item>
+<item>
+      <title>纯仿真 RL 让开源 27B 模型原生用机器人</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">rsi-2611-18562-dual-20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/rsi-2611-18562-dual-20261206.mp3" length="3105740" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>作者用 PEAR 在仿真中以 RL 训练开源 27B 推理模型，无演示、无 harness 下实现 LIBERO 提升、跨机器人与真机迁移，并报告通用能力保持；证据主要来自作者自报与局部页面。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/rsi-2611-18562.html">https://daily.egguo.com/articles/rsi-2611-18562.html</a></blockquote>
+<p>作者用 PEAR 在仿真中以 RL 训练开源 27B 推理模型，无演示、无 harness 下实现 LIBERO 提升、跨机器人与真机迁移，并报告通用能力保持；证据主要来自作者自报与局部页面。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>517</itunes:duration>
+    </item>
+<item>
+      <title>Arbor 解读：一个研究负责人如何管理多条 AI 实验路线</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">arbor-hypothesis-tree-research-agent-2606-11926-dual-20261104.mp3</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/arbor-hypothesis-tree-research-agent-2606-11926-dual-20261104.mp3" length="2687996" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 重点论文解读（双人对话）</itunes:subtitle>
+      <description>解释 Arbor 的长期 Coordinator、隔离 Executor 和假设树验证门，结合六项研究任务与 MLE-Bench Lite 成绩分析优势与边界。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文：<a href="https://daily.egguo.com/articles/arbor-hypothesis-tree-research-agent-2606-11926.html">https://daily.egguo.com/articles/arbor-hypothesis-tree-research-agent-2606-11926.html</a></blockquote>
+<p>解释 Arbor 的长期 Coordinator、隔离 Executor 和假设树验证门，结合六项研究任务与 MLE-Bench Lite 成绩分析优势与边界。</p>
+<p>🎧 本期为双人对话解读版（free-pool 写稿 + edge-tts 合成），完整论证见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>447</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
