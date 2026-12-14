@@ -3921,6 +3921,20 @@
       </content:encoded>
       <itunes:duration>491</itunes:duration>
     </item>
+<item>
+      <title>每日观察｜2026-12-14 完整日报双人解读</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">daily-20261214-dual.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/daily-20261214-dual.mp3" length="3462428" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 完整日报双人解读</itunes:subtitle>
+      <description>2026-12-14 完整日报（金融、科技、AI 与 RSI、风险与行动）的双人对话解读。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文日报：<a href="https://daily.egguo.com/reports/2026-12-14.html">https://daily.egguo.com/reports/2026-12-14.html</a></blockquote>
+<p>🎧 本期为每日观察完整日报的双人对话解读版，文本与音频一一对应，完整数据与表格见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>577</itunes:duration>
+    </item>
   <item>
       <title>Fish Audio Drama 3：用 MoE + Codebook-MTP 解码器做可导演的开源语音生成</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
