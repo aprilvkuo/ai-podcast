@@ -8,6 +8,20 @@
     <description>Egg 的 AI 技术播客，用类比和原理剖析理解前沿技术</description>
     <itunes:image href="https://aprilvkuo.github.io/ai-podcast//cover.jpg"/>
 <item>
+      <title>每日观察｜2026-12-24 完整日报双人解读</title>
+      <link>https://aprilvkuo.github.io/ai-podcast/</link>
+      <guid isPermaLink="false">daily-20261224-dual.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://aprilvkuo.github.io/paper-podcast-audio-2026/episodes/daily-20261224-dual.mp3" length="3596492" type="audio/mpeg"/>
+      <itunes:subtitle>每日观察 · 完整日报双人解读</itunes:subtitle>
+      <description>2026-12-24 完整日报（金融、科技、AI 与 RSI、风险与行动）的双人对话解读。</description>
+      <content:encoded>
+<![CDATA[<blockquote>原文日报：<a href="https://daily.egguo.com/reports/2026-12-24.html">https://daily.egguo.com/reports/2026-12-24.html</a></blockquote>
+<p>🎧 本期为每日观察完整日报的双人对话解读版，文本与音频一一对应，完整数据与表格见原文。</p>]]>
+      </content:encoded>
+      <itunes:duration>599</itunes:duration>
+    </item>
+  <item>
       <title>每日观察｜2026-12-23 完整日报双人解读</title>
       <link>https://aprilvkuo.github.io/ai-podcast/</link>
       <guid isPermaLink="false">daily-20261223-dual.mp3</guid>
